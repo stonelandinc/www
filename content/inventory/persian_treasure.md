@@ -1,0 +1,5 @@
++++
+title = "persian treasure"
+modalname = "persian_treasure"
+stonetype = "granite"
++++
