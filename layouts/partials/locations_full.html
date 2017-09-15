@@ -1,0 +1,31 @@
+<div class="col-sm-6">
+  <div class="panel panel-primary centerme">
+    <div class="panel-heading centerme"><h3>Locations</h3></div>
+    <div class="panel-body">
+
+            {{ $location := index .Site.Params.Locations.Stlouismo }}
+            <p><strong>{{ $location.name }}</strong></p>
+            <p><a href="{{ $location.map }}" target="_blank">{{ $location.address }}</a></p>
+            <p>Phone: <a href="tel:{{ $location.phone }}">{{ $location.phone }}</a> | Fax: {{ $location.fax }}</p>
+            <p>{{ $location.week_hours }} | {{ $location.weekend_hours }}</p>
+
+            <br>
+
+            {{  $location := index .Site.Params.Locations.Springfieldmo }}
+            <p><strong>{{ $location.name }}</strong></p>
+            <p><a href="{{ $location.map }}" target="_blank">{{ $location.address }}</a></p>
+            <p>Phone: <a href="tel:{{ $location.phone }}">{{ $location.phone }}</a> | Fax: {{ $location.fax }}</p>
+            <p>{{ $location.week_hours }} | {{ $location.weekend_hours }}</p>
+
+            <br>
+
+            {{  $location := index .Site.Params.Locations.Iowacityia }}
+            <p><strong>{{ $location.name }}</strong></p>
+            <p><a href="{{ $location.map }}" target="_blank">{{ $location.address }}</a></p>
+            <p>Phone: <a href="tel:{{ $location.phone }}">{{ $location.phone }}</a> | Fax: {{ $location.fax }}</p>
+            <p class="nopadmar">{{ $location.week_hours }} | {{ $location.weekend_hours }}</p>
+
+
+    </div>
+  </div>
+</div>

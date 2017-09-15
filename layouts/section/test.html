@@ -1,0 +1,19 @@
+{{ $color := .Params.Nstitle }}
+
+{{ $jsonending := "index.json" }}
+
+{{ $urlPre := "https://i.stoneapi.org/f031e8dfe56dfc59ad76ad9877ff7ef7/" }}
+
+{{ $data := getJSON $urlPre $color }}
+
+
+
+<br>
+<br>
+<br>
+
+
+{{ range $data.images }}
+        <img src="{{ $urlPre }}{{ $color }}/{{ . }}" />
+{{ end }}
+

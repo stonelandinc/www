@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-US">
+
+  {{ partial "head.html" . }}
+  
+  <body>
+  	
+    {{ partial "navbar.html" . }}
+
+
+    <div class="bumpdowncenter">
+      <h1>{{ .Title }}</h1>
+    </div>
+
+
+    <div id="content">
+      <div class="container">
+
+        <div class="row">
+          <img class="img-responsive" id="teamphoto" src="{{ .Site.Params.Team.Url }}" />
+        </div>
+    
+    
+        <div class="row row-centered">
+          <div class="panel panel-primary">
+            <div class="panel-body">
+              {{ .Content }}
+            </div>
+          </div>
+        </div>
+
+        <div class="row bumpdowncenter">
+          <h2>Leadership</h2>
+        </div>
+    
+
+      <div class="container">
+        <div class="row row-centered overlay-centered">
+          {{ partial "employees.html" . }}
+        </div>
+      </div>
+      
+      </div>
+    </div>
+     
+    {{ partial "footer.html" . }}
+ 
+    {{ partial "scripts.html" . }}
+
+  </body>
+</html>

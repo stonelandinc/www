@@ -1,0 +1,103 @@
+languageCode = "en-us"
+title = "Stoneland"
+baseURL = "https://stoneland.netlify.com/"
+
+[params]
+
+[params.links]
+	
+  [params.links.home]
+    link = "/"
+    display = "Home"
+    order = "1"
+
+  [params.links.inventory]
+    link = "/inventory"
+    display = "Inventory"
+    order = "2"
+
+  
+  [params.links.contact]
+    link = "/contact/"
+    display = "Contact Us"
+    order = "4"
+  
+  [params.links.about]
+    link = "/about/"
+    display = "About"
+    order = "5"
+
+[params.logo]
+	url = "/img/full_logo.png"
+
+[params.social]
+	facebook = "https://www.facebook.com/stoneland.saintlouis"
+	linkedin = "https://www.linkedin.com/company/stoneland-inc-"
+	twitter = "https://twitter.com/stonelandinc"
+
+[params.copyright]
+	text = "© 2017 Stoneland Inc."
+
+[params.team]
+	url = "/img/team.jpg"
+
+[params.locations]
+	
+	[params.locations.stlouismo]
+		name = "St. Louis, MO"
+		phone = "314.291.2700"
+		fax = "314.291.1221"
+		address = "11631 Fairgrove Industrial Blvd. St. Louis, MO 63043"
+		week_hours = "Monday-Friday: 8a-5p"
+		weekend_hours = "Saturday: 9a-1p"
+		map = "https://goo.gl/maps/1LtN6QvxgZF2"
+
+	[params.locations.springfieldmo]
+		name = "Springfield, MO (Ozark)"
+		phone = "417.449.4150"
+		fax = "417.449.4009"
+		address = "2116 N Fox Hollow Dr. W Nixa, MO 65714"
+		week_hours = "Monday-Friday: 8a-4:30p"
+		weekend_hours = "Saturday: By Appointment"
+		map = "https://goo.gl/maps/ykDqXvoEyvR2"
+
+	[params.locations.iowacityia]
+		name = "Iowa City, IA"
+		phone = "319.248.5332"
+		fax = "319.248.3519"
+		address = "3515 Dolphin Dr. Iowa City, IA 52240"
+		week_hours = "Monday-Friday: 8a-4:30p"
+		weekend_hours = "Saturday: 10a-12p"
+		map = "https://goo.gl/maps/gCugD5191HM2"
+
+[params.employees]
+	
+	[params.employees.lalitkar]
+		name = "Lalit Kar"
+		title = "President"
+		linkedin = "https://www.linkedin.com/in/lalit-kar-a9577a40/"
+		order = 1
+
+	[params.employees.muthusundaram]
+		name = "Muthu Sundaram"
+		title = "VP"
+		linkedin = "https://www.linkedin.com/in/muthu-sundaram-88b30912b/"
+		order = 2
+
+	[params.employees.davidglee]
+		name = "David Glee"
+		title = "Iowa City"
+		linkedin = ""
+		order = 3
+
+
+	[params.employees.ronhagemann]
+		name = "Ron Hagemann"
+		title = "Nixa"
+		linkedin = "https://www.linkedin.com/in/ronald-hagemann-47b47539/"
+		order = 4
+
+
+
+
+

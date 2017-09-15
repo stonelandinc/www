@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-US">
+
+  {{ partial "head.html" . }}
+  
+  <body>
+
+    {{ partial "navbar.html" . }}
+
+    <div class="bumpdowncenter">
+      <h1>{{ .Title }}</h1>
+    </div>
+
+    <div id="content">
+      <div class="container text-center">
+        {{ partial "contactform.html" . }}
+        {{ partial "locations_full.html" . }}
+      </div>
+
+    </div>
+      {{ partial "footer.html" . }}
+   
+      {{ partial "scripts.html" . }}
+</body>
+</html>

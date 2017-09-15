@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-US">
+
+  {{ partial "head.html" . }}
+  
+  <body>
+    
+    <div class="content">
+      <div class="inner">
+      <header>
+  	    {{ partial "navbar.html" . }}
+  	  </header>
+      </div>
+    </div>	
+
+
+  <h1>{{ .Title }}</h1>
+  <h3>Type: {{ .Params.Stonetype }}</h3>
+
+    <footer class="footer">
+      <div class="inner container">
+
+      {{ partial "footer.html" . }}
+
+      </div>
+    </footer>
+
+ 
+    {{ partial "scripts.html" . }}
+
+  </body>
+</html>
