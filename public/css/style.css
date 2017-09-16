@@ -2,6 +2,7 @@
   margin-bottom: 50px;
 }
 
+
 /* Create an extra large button*/
 .btn-xl {
   padding: 10px 20px;
@@ -10,7 +11,14 @@
   width:60%;    //Specify your width here
 }
 
+.thumbnail{
+  margin-bottom:6px;
+}
 
+.thumbnailcolor {
+  width: 350px;
+  height: 201.25px;
+}
 
 .thumbnail-employees {
   min-height: 125px;
@@ -35,9 +43,7 @@
   text-align: center;
 }
 
-.thumbnailcolor {
-  max-width: 700px;
-}
+
 
 .caption {
   text-align: center;
@@ -227,7 +233,6 @@ html {
   height: 100%;
 
 }
-
 
 
 #teamphoto {
