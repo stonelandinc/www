@@ -19,16 +19,19 @@
             </div>
           </div>
        
-          <div class="list">
+       
             <div class="container">
+              <div class="list">
 
             {{ range .Data.Pages }}
       
               {{ partial "color.html" . }}
       
             {{ end }}
+              </div>
             </div>
-          </div> 
+        
+        
         </div>
       </div>
  
@@ -38,6 +41,13 @@
    
     {{ partial "scripts.html" . }}
 
+    <script type="text/javascript">
+      var options = {
+        valueNames: [ 'name', 'stonetype' ]
+      };
+
+      var inventorylist = new List('colors', options);
+    </script>
 
 
   </body>
