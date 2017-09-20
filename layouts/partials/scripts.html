@@ -1,14 +1,34 @@
 <div id="scripts">
     <!--Bootstrap JS -->
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
-
-    <!-- bxSlider Javascript file -->
-    <script src="/js/jquery.bxslider.min.js"></script>
     
     <!--custom JS-->
     <script type="text/javascript" src="/js/custom.js"></script>
+
+    <!--responsive slides js -->
+    <script src="/js/responsiveslides.min.js"></script>
     
     <!--Font Awesome -->
     <script src="https://use.fontawesome.com/c2042bfccd.js"></script>
+
+    <!--Blazy JS -->
+    <script type="text/javascript">
+        ;(function() {
+        // Initialize
+        var bLazy = new Blazy();
+        })();
+    </script>
+
+    <script>
+    $(function() {
+    $(".rslides").responsiveSlides({
+        auto: false,
+        pager: true,
+        nav: true,
+        maxwidth: 900,
+        namespace: "centered-btns",
+        });
+    });
+    </script>
     
 </div>

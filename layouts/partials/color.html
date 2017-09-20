@@ -5,11 +5,16 @@
   <a href="#" data-toggle="modal" data-target="#{{ .Params.Modalname }}">
     {{ $color := .Params.Modalname }}
     {{ $urlPre := "https://i.stoneapi.org/f031e8dfe56dfc59ad76ad9877ff7ef7/" }}
-    {{ $data := getJSON $urlPre $color }}
-    {{ range first 1 $data.images }}
+    {{ $jsonending := "/index.json"}}
+    {{ $data := getJSON $urlPre $color $jsonending }}
 
-      <img class="thumbnail img-responsive thumbnailcolor" src="{{ $urlPre }}{{ $color }}/{{ . }}" alt="{{ . }}" /> 
-    
+    {{ range $data }}
+      {{ range .images }}
+        {{ if eq . "1_thumbnail.jpg" }}
+      
+      <img class="thumbnail img-responsive thumbnailcolor" src="{{ $urlPre }}{{ $color }}/{{ . }}" alt="{{ $color }}" /> 
+        {{ end }}
+      {{ end }}
     {{ end }}
 
     <div class="caption" style="text-align: center;">
@@ -23,38 +28,35 @@
 <!--- ===================================== MODAL ======================================= -->
 
 <div class="modal fade" id="{{ .Params.Modalname }}" tabindex="-1" role="dialog" aria-labelledby="color">
-  <div class="modal-dialog" role="document">
+  <div class="modal-dialog modal-lg" role="document">
     <div class="modal-content">
 
       <!--Modal Header -->
       <div class="modal-header">
         <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-        <h4 class="modal-title" id="color">{{ title .Title }}</h4>
+        <h4 class="modal-title" id="color"><strong>{{ title .Title }}</strong></h4>
       </div>
-
+   
       <!--Modal Body -->
-      <div class="modal-body">
-        <ul class="bxslider">
+     
+        
+          <div class="rslides_container">   
+            <ul class="rslides large-btns">
           {{ $color := .Params.Modalname }}
           {{ $urlPre := "https://i.stoneapi.org/f031e8dfe56dfc59ad76ad9877ff7ef7/" }}
           {{ $data := getJSON $urlPre $color }}
           {{ range $index, $element := first 5 $data.images }}
-          
-            <li><img class="img-responsive" src="{{ $urlPre }}{{ $color }}/{{ $element }}" alt="{{ $element }}" /> </li>
-          
+            {{ if ne $element "1_thumbnail.jpg" }}
+            <li><img class="img-responsive" style="max-height: 600px;" src="{{ $urlPre }}{{ $color }}/{{ $element }}" alt="{{ $element }}" /></li>
+            {{ end }}
           {{ end }}
-        </ul>
-        
-        <p><strong>{{ title .Params.Stonetype }}</strong> | In Stock <i class="fa fa-check-circle" aria-hidden="true"></i> </p>
-      </div>
+            </ul>
+          </div>
 
-      
-      <script type="text/javascript">
-        $(document).ready(function(){
-        $('.bxslider').bxSlider();
-        });
-      </script>
-    
+
+        <!-- Modal Footer -->
+        <div class="modal-footer">
+        <p style="text-align: center;"> <strong>{{ title .Params.Stonetype }}</strong> | In Stock <i class="fa fa-check-circle" aria-hidden="true"></i></p></div>
+      </div>
     </div>
-  </div>
 </div>

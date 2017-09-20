@@ -14,17 +14,20 @@
   integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="
   crossorigin="anonymous"></script>
 
+
   
   <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/list.js/1.5.0/list.min.js"></script>
 
+  
+  <script src="/js/blazy.js"></script>
 
   
-  <link href="/css/jquery.bxslider.min.css" rel="stylesheet" />
-  
   <link rel="stylesheet" href="/css/style.css">
+
+
 
   
     <title>white ravine | Stoneland</title>
@@ -164,15 +167,35 @@
     <div id="scripts">
     
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
-
-    
-    <script src="/js/jquery.bxslider.min.js"></script>
     
     
     <script type="text/javascript" src="/js/custom.js"></script>
+
+    
+    <script src="/js/responsiveslides.min.js"></script>
     
     
     <script src="https://use.fontawesome.com/c2042bfccd.js"></script>
+
+    
+    <script type="text/javascript">
+        ;(function() {
+        
+        var bLazy = new Blazy();
+        })();
+    </script>
+
+    <script>
+    $(function() {
+    $(".rslides").responsiveSlides({
+        auto: false,
+        pager: true,
+        nav: true,
+        maxwidth: 900,
+        namespace: "centered-btns",
+        });
+    });
+    </script>
     
 </div>
 
