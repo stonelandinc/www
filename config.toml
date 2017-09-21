@@ -6,10 +6,6 @@ baseURL = "https://stoneland.netlify.com/"
 
 [params.links]
 	
-  [params.links.home]
-    link = "/"
-    display = "Home"
-    order = "1"
 
   [params.links.inventory]
     link = "/inventory"
@@ -50,7 +46,7 @@ baseURL = "https://stoneland.netlify.com/"
 		address = "11631 Fairgrove Industrial Blvd. St. Louis, MO 63043"
 		week_hours = "Monday-Friday: 8a-5p"
 		weekend_hours = "Saturday: 9a-1p"
-		map = "https://goo.gl/maps/1LtN6QvxgZF2"
+		map = "https://goo.gl/maps/wQwk6pcS2p62"
 
 	[params.locations.springfieldmo]
 		name = "Springfield, MO (Ozark)"
