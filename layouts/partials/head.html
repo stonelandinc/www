@@ -20,9 +20,6 @@
   <!--Mailerlite-->
   {{ partial "mailerlite.html" . }}
 
-  <!--Blazy.js (lazy loading) -->
-  <script src="/js/blazy.js"></script>
-
   <!--Import Style.CSS -->
   <link rel="stylesheet" href="/css/style.css">
 
@@ -30,7 +27,7 @@
   {{ if eq .Title "Stoneland" }}
     <title>Home | Stoneland</title>
   {{ else }}
-    <title>{{ .Title }} | Stoneland</title>
+    <title>{{ title .Title }} | Stoneland</title>
   {{ end }}
 
   <meta name="author" content="{{ .Site.Author.name }}" />

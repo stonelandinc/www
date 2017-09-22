@@ -3,23 +3,24 @@
 
   {{ partial "head.html" . }}
 
-<body>
+<body class="site">
 
+
+<div class="site-content">
   {{ partial "navbar.html" . }}
 
-  <div class="site-wrap">
+
+	{{ partial "overlay.html" . }}
+
+	{{ partial "carousel.html" . }}
+
+</div>
 
 
-	  {{ partial "overlay.html" . }}
+  {{ partial "footer.html" .}}
 
-	  {{ partial "carousel.html" . }}
+  {{ partial "scripts.html" . }}
 
-
-  </div>
-
-{{ partial "footer.html" .}}
-
-{{ partial "scripts.html" . }}
 </body>
 
 </html>

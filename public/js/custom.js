@@ -4,13 +4,6 @@ $(function () {
 })
 
 
-//filter inventory
-var options = {
-  valueNames: ['stone_name', 'stone_type']
-};
-
-var userList = new List('colors', options);
-
 
 //full screen photo carousel
 var $item = $('.carousel .item'); 
