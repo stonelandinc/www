@@ -12,7 +12,7 @@
       {{ range .images }}
         {{ if eq . "1_thumbnail.jpg" }}
       
-      <img class="thumbnail img-responsive thumbnailcolor" src="{{ $urlPre }}{{ $color }}/{{ . }}" alt="{{ $color }}" /> 
+      <img class="b-lazy thumbnail img-responsive thumbnailcolor" src="/img/loading.gif" data-src="{{ $urlPre }}{{ $color }}/{{ . }}" alt="{{ $color }}" /> 
         {{ end }}
       {{ end }}
     {{ end }}
