@@ -8,7 +8,7 @@ baseURL = "https://stoneland.netlify.com/"
 	
 
   [params.links.inventory]
-    link = "/inventory"
+    link = "/inventory/"
     display = "Inventory"
     order = "2"
 
