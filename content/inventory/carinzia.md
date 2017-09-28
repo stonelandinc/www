@@ -1,5 +1,5 @@
 +++
 title = "carinzia"
 modalname = "carinzia"
-stonetype = "granite"
+stonetype = "quartz"
 +++
