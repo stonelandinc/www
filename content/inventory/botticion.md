@@ -1,6 +1,6 @@
 +++
 title = "botticion"
 modalname = "botticion"
-stonetype = "granite"
+stonetype = "quartz"
 draft = "True"
 +++

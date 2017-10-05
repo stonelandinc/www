@@ -1,6 +1,6 @@
 +++
-title = "enigma"
-modalname = "enigma"
+title = "vagli"
+modalname = "vagli"
 stonetype = "quartz"
 draft = "True"
 +++
