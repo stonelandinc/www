@@ -22,6 +22,7 @@
   
   <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
 
+  
   <link rel="stylesheet" href="https://stoneland.netlify.com/css/font-awesome.min.css">
 
   
@@ -41,6 +42,35 @@ var ml_account = ml('accounts', '481105', 'm0a5k3z6p1', 'load');
 
 
   
+  
+
+<script>
+(function() {
+  if (window.location.hostname === "localhost") {
+    console.log("Analytics not running on local dev.");
+    return;
+  } else {
+    (function(i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r;
+      i[r] = i[r] || function() {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date();
+      a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0];
+      a.async = 1;
+      a.src = g;
+      m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+    ga('create', 'test', 'auto');
+    ga('send', 'pageview');
+    ga('create', 'test', {
+      'siteSpeedSampleRate': 100
+    });
+  }
+})();
+</script>
+
+  
   <link rel="stylesheet" href="/css/style.css">
 
 
@@ -49,8 +79,8 @@ var ml_account = ml('accounts', '481105', 'm0a5k3z6p1', 'load');
   
 
   <meta name="author" content="" />
-  <meta name="keywords" content="granite, stone, marble, distributor, midwest, st. louis, missouri">
-  <meta name="description" content="Stoneland is a premier distributor of granite, marble and quartzite based in St. Louis, covering most of the Midwest." />
+  <meta name="keywords" content="granite, stone, marble, distributor, midwest, st. louis, missouri, iowa, iowa city">
+  <meta name="description" content="Stoneland is a premier distributor of granite, quartz, marble, dolomite and quartzite based in St. Louis, covering most of the Midwest." />
 
   
   <!--[if lt IE 9]>
@@ -66,10 +96,10 @@ var ml_account = ml('accounts', '481105', 'm0a5k3z6p1', 'load');
 
 
 
-<body class="site">
+<body>
 
 
-<div class="site-content">
+
   <nav class="navbar navbar-mod" style="z-index: 110">
   <div class="container">
     <div class="row">
@@ -182,7 +212,6 @@ var ml_account = ml('accounts', '481105', 'm0a5k3z6p1', 'load');
 
 
 
-</div>
 
 
   <div id="footer">
@@ -268,6 +297,9 @@ var ml_account = ml('accounts', '481105', 'm0a5k3z6p1', 'load');
     </script>
     
 </div>
+
+
+
 
 
 </body>

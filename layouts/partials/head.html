@@ -18,6 +18,7 @@
   <!--Bootstrap CSS -->
   <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
 
+  <!--Font Awesome -->
   <link rel="stylesheet" href="{{ .Site.BaseURL }}css/font-awesome.min.css">
 
   <!--List.js for search/filter -->
@@ -25,6 +26,9 @@
 
   <!--Mailerlite-->
   {{ partial "mailerlite.html" . }}
+
+  <!--Google Analytics-->
+  {{ partial "ga.html" . }}
 
   <!--Import Style.CSS -->
   <link rel="stylesheet" href="/css/style.css">
@@ -37,8 +41,8 @@
   {{ end }}
 
   <meta name="author" content="{{ .Site.Author.name }}" />
-  <meta name="keywords" content="granite, stone, marble, distributor, midwest, st. louis, missouri">
-  <meta name="description" content="Stoneland is a premier distributor of granite, marble and quartzite based in St. Louis, covering most of the Midwest." />
+  <meta name="keywords" content="granite, stone, marble, distributor, midwest, st. louis, missouri, iowa, iowa city">
+  <meta name="description" content="Stoneland is a premier distributor of granite, quartz, marble, dolomite and quartzite based in St. Louis, covering most of the Midwest." />
 
   <!-- Responsivity for older IE -->
   {{ "<!--[if lt IE 9]>" | safeHTML }}

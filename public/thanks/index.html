@@ -21,6 +21,7 @@
   
   <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
 
+  
   <link rel="stylesheet" href="https://stoneland.netlify.com/css/font-awesome.min.css">
 
   
@@ -40,6 +41,35 @@ var ml_account = ml('accounts', '481105', 'm0a5k3z6p1', 'load');
 
 
   
+  
+
+<script>
+(function() {
+  if (window.location.hostname === "localhost") {
+    console.log("Analytics not running on local dev.");
+    return;
+  } else {
+    (function(i, s, o, g, r, a, m) {
+      i['GoogleAnalyticsObject'] = r;
+      i[r] = i[r] || function() {
+        (i[r].q = i[r].q || []).push(arguments)
+      }, i[r].l = 1 * new Date();
+      a = s.createElement(o),
+        m = s.getElementsByTagName(o)[0];
+      a.async = 1;
+      a.src = g;
+      m.parentNode.insertBefore(a, m)
+    })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+    ga('create', 'test', 'auto');
+    ga('send', 'pageview');
+    ga('create', 'test', {
+      'siteSpeedSampleRate': 100
+    });
+  }
+})();
+</script>
+
+  
   <link rel="stylesheet" href="/css/style.css">
 
 
@@ -48,8 +78,8 @@ var ml_account = ml('accounts', '481105', 'm0a5k3z6p1', 'load');
   
 
   <meta name="author" content="" />
-  <meta name="keywords" content="granite, stone, marble, distributor, midwest, st. louis, missouri">
-  <meta name="description" content="Stoneland is a premier distributor of granite, marble and quartzite based in St. Louis, covering most of the Midwest." />
+  <meta name="keywords" content="granite, stone, marble, distributor, midwest, st. louis, missouri, iowa, iowa city">
+  <meta name="description" content="Stoneland is a premier distributor of granite, quartz, marble, dolomite and quartzite based in St. Louis, covering most of the Midwest." />
 
   
   <!--[if lt IE 9]>
@@ -65,12 +95,9 @@ var ml_account = ml('accounts', '481105', 'm0a5k3z6p1', 'load');
 
 
   
-  <body class="darken">
-    
-    <div>
-      <div class="inner">
-      <header>
-  	    <nav class="navbar navbar-mod" style="z-index: 110">
+  <body>
+
+    <nav class="navbar navbar-mod" style="z-index: 110">
   <div class="container">
     <div class="row">
     
@@ -113,101 +140,21 @@ var ml_account = ml('accounts', '481105', 'm0a5k3z6p1', 'load');
   </div>
   </div>
 </nav>
-  	  </header>
-     </div>
+
+    <div class="bumpdowncenter">
+      <h1>Thanks</h1>
     </div>
 
-  <div class="col-sm-12 centerme">
-      <span class="sl-white"><h1>Thanks</h1></span>
-  </div>
-
-  <div class="container">
-
-  <h3 class="sl-white centerme"><p>We&rsquo;ve received your message, and we&rsquo;ll reach back out to you shortly!</p>
-</h3>
-
-  </div>
-
-  <div class="locations">
-    <div class="inner">
-
-         	<div class="col-lg-4 col-sm-12 text-center">
-      <p class="text-muted">
-        <a href="/contact/">St. Louis, MO</a> | 314.291.2700
-  	  </p>
-	</div>
-	
-	<div class="col-lg-4 col-sm-12 text-center">
-	  <p class="text-muted">
-        <a href="/contact/">Springfield, MO (Ozark)</a> | 417.449.4150
-  	  </p>
-	</div>
-	
-	<div class="col-lg-4 col-sm-12 text-center">
-      <p class="text-muted">
-        <a href="/contact/">Iowa City, IA</a> | 319.248.5332
-  	  </p>
-	</div>
-
-        
-    </div>
-  </div>
-    
-
-  <footer class="footer">
-    <div class="inner container">
-
-      <div id="footer">
-  <div class="container"><strong>
-
-    <div class="row">
-   	<div class="col-lg-4 col-sm-12 text-center">
-      <p class="text-muted">
-        <a href="/contact/">St. Louis, MO</a> | 314.291.2700
-  	  </p>
-	  </div>
-	
-	  <div class="col-lg-4 col-sm-12 text-center">
-	  <p class="text-muted">
-        <a href="/contact/">Springfield, MO (Ozark)</a> | 417.449.4150
-  	  </p>
-	  </div>
-	
-	  <div class="col-lg-4 col-sm-12 text-center">
-      <p class="text-muted">
-        <a href="/contact/">Iowa City, IA</a> | 319.248.5332
-  	  </p>
-	  </div>
-    </div>
-  
-
-    <div class="row">
-    
-    <div class="col-md-4 col-xs-12 text-center">
-      <span class="text-muted">© 2017 Stoneland Inc.</span>  
-    </div>
-
-    <div class="col-md-4 col-xs-12 text-center">
-      <strong><span><a href="mailto:welcome@stonelandinc.com">welcome@stonelandinc.com</a></span></strong>
-	  </div>
-
-    <div class="col-md-4 col-xs-12 text-center">
-      <ul class="list-inline bottomcorner">
-  	    <li><a href= "https://www.facebook.com/stoneland.saintlouis" target="_blank"><i class="fa fa-facebook fa-lg sl-blue" aria-hidden="true"></i></a></li>
-  	    <li><a href="https://www.linkedin.com/company/stoneland-inc-" target="_blank"><i class="fa fa-linkedin fa-lg sl-blue" aria-hidden="true"></i></a></li>
-  	    <li><a href="https://twitter.com/stonelandinc" target="_blank"><i class="fa fa-twitter fa-lg sl-blue" aria-hidden="true"></i></a></li>
-      </ul>
-    </div>
-    
-    </strong></div>
-  </div>
-</div>
-
+    <div id="content">
+      <div class="container text-center">
+        <h2>Got your message, we'll reach back out to you shortly!</h2>
+        <h3><a href="https://stoneland.netlify.com/">Home</a></h3>
+      </div>
 
     </div>
-  </footer>
- 
-  <div id="scripts">
+      
+   
+      <div id="scripts">
     
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
     
@@ -244,6 +191,5 @@ var ml_account = ml('accounts', '481105', 'm0a5k3z6p1', 'load');
     
 </div>
 
-
-  </body>
+</body>
 </html>
