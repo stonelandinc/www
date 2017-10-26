@@ -1,6 +1,6 @@
 languageCode = "en-us"
 title = "Stoneland Inc."
-baseURL = "https://www.stonelandinc.com"
+baseURL = "https://www.stonelandinc.com/"
 googleAnalytics = "UA-80606144-2"
 
 [params]

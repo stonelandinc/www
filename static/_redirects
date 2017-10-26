@@ -1,0 +1,13 @@
+# Redirect with a 301
+/products/                      /inventory/     301
+/products/*                     /inventory/     301
+
+
+# Redirect with a 302
+#/my-redirect  /              302
+
+# Rewrite a path
+#/pass-through /index.html    200
+
+# Show a custom 404 for this path
+#/ecommerce    /store-closed  404
