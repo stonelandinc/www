@@ -53,10 +53,10 @@ googleAnalytics = "UA-80606144-2"
 		name = "Springfield, MO (Ozark)"
 		phone = "417.449.4150"
 		fax = "417.449.4009"
-		address = "2116 N Fox Hollow Dr. W Nixa, MO 65714"
+		address = "2166 N Fox Hollow Dr. W Nixa, MO 65714"
 		week_hours = "Monday-Friday: 8a-4:30p"
 		weekend_hours = "Saturday: By Appointment"
-		map = "https://goo.gl/maps/ykDqXvoEyvR2"
+		map = "https://goo.gl/maps/t2KboehqwpN2"
 
 	[params.locations.iowacityia]
 		name = "Iowa City, IA"
