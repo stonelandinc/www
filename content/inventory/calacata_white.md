@@ -1,6 +1,6 @@
 +++
 title = "calacata white"
 modalname = "calacata_white"
-stonetype = "quartz"
+stonetype = "qtz"
 draft = "True"
 +++

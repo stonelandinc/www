@@ -1,5 +1,5 @@
 +++
 title = "morengo"
 modalname = "morengo"
-stonetype = "quartz"
+stonetype = "qtz"
 +++

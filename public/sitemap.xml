@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
     <loc>https://www.stonelandinc.com/about/</loc>
@@ -35,6 +34,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/thanks/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/inventory/absolute_black/</loc>
   </url>
   
   <url>
@@ -142,10 +145,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/inventory/bordeaux_river/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/inventory/brown_fantasy/</loc>
   </url>
   
@@ -222,6 +221,10 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/inventory/desert_brown/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/inventory/elegance/</loc>
   </url>
   
@@ -259,6 +262,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/ganashe/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/inventory/giallo_arctic/</loc>
   </url>
   
   <url>
@@ -531,6 +538,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/verde_butterfly/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/inventory/waterfall/</loc>
   </url>
   
   <url>

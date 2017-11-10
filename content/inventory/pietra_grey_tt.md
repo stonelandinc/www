@@ -1,6 +1,6 @@
 +++
 title = "pietra grey tt"
 modalname = "pietra_grey_tt"
-stonetype = "quartz"
+stonetype = "qtz"
 draft = "True"
 +++

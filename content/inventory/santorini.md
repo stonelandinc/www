@@ -1,5 +1,5 @@
 +++
 title = "santorini"
 modalname = "santorini"
-stonetype = "quartz"
+stonetype = "qtz"
 +++

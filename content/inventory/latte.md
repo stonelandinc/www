@@ -1,6 +1,6 @@
 +++
 title = "latte"
 modalname = "latte"
-stonetype = "quartz"
+stonetype = "qtz"
 draft = "True"
 +++
