@@ -1,6 +1,6 @@
 +++
 title = "montclair tt"
 modalname = "montclair_tt"
-stonetype = "quartz"
+stonetype = "qtz"
 draft = "True"
 +++

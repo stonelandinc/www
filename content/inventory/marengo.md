@@ -1,6 +1,6 @@
 +++
 title = "marengo"
 modalname = "marengo"
-stonetype = "quartz"
+stonetype = "qtz"
 draft = "True"
 +++

@@ -1,6 +1,6 @@
 +++
 title = "beach sand"
 modalname = "beach_sand"
-stonetype = "quartz"
+stonetype = "qtz"
 draft = "True"
 +++

@@ -1,6 +1,6 @@
 +++
 title = "solar canyon"
 modalname = "solar_canyon"
-stonetype = "quartz"
+stonetype = "qtz"
 draft = "True"
 +++

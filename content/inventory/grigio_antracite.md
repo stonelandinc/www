@@ -1,6 +1,6 @@
 +++
 title = "grigio antracite"
 modalname = "grigio_antracite"
-stonetype = "quartz"
+stonetype = "qtz"
 draft = "True"
 +++

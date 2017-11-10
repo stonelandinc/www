@@ -1,6 +1,6 @@
 +++
 title = "maple white"
 modalname = "maple_white"
-stonetype = "quartz"
+stonetype = "qtz"
 draft = "True"
 +++

@@ -1,6 +1,6 @@
 +++
 title = "landscape"
 modalname = "landscape"
-stonetype = "quartz"
+stonetype = "qtz"
 draft = "True"
 +++

@@ -1,5 +1,5 @@
 +++
 title = "carara"
 modalname = "carara"
-stonetype = "quartz"
+stonetype = "qtz"
 +++
