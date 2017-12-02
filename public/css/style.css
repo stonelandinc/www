@@ -1,3 +1,11 @@
+
+
+.stickme {
+  position: -webkit-sticky;  // required for Safari
+  position: sticky;
+  top: 15px; 
+}
+
 .row.is-flex {
     display: flex;
     flex-wrap: wrap;
@@ -358,7 +366,17 @@ body {
   /*overflow-y: hidden;*/
   /* Margin bottom by footer height */
   background-color: white;
+  font-size: 16px;
+}
 
+p, ul, li{
+  font-size: 110%;
+  line-height:1.6em;
+}
+ul{line-height:200%;}
+
+h1 {
+  font-size: 250%;
 }
 
 html {
@@ -369,7 +387,7 @@ html {
 
 
 #teamphoto {
-  border-radius: 4px;
+  border-radius: 8px;
   margin-bottom: 15px;
   /*max-width: 1200px;*/
 

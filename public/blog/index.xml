@@ -1,14 +1,25 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Blog on Stoneland Inc.</title>
+    <title>Blog on Stoneland Granite &amp; Marble | Natural Stone and Quartz</title>
     <link>https://www.stonelandinc.com/blog/</link>
-    <description>Recent content in Blog on Stoneland Inc.</description>
+    <description>Recent content in Blog on Stoneland Granite &amp; Marble | Natural Stone and Quartz</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
+    <lastBuildDate>Sat, 02 Dec 2017 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://www.stonelandinc.com/blog/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Quartz vs Granite</title>
+      <link>https://www.stonelandinc.com/blog/2017.12.02/quartzvsgranite/</link>
+      <pubDate>Sat, 02 Dec 2017 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.stonelandinc.com/blog/2017.12.02/quartzvsgranite/</guid>
+      <description>&lt;p&gt;Looking for granite or quartz countertops, but don’t know which to choose? Are you curious if quartz is a better choice than granite? Here we explain the differences between granite and quartz and how they can be used in different applications.&lt;br /&gt;
+&lt;/p&gt;</description>
+    </item>
     
   </channel>
 </rss>

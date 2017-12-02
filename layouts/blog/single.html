@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+
+<head>
+  {{ partial "head.html" . }}
+  {{ partial "fbpixel.html" . }}
+</head>
+
+
+<body>
+  {{ partial "navbar.html" . }}
+
+
+<div class="container">
+
+  <div class="row">
+
+    <div class="col-md-9">
+
+        <div class="text-center">
+        <h1>{{ .Title }}</h1>
+        {{ partial "social.html" . }}
+        </div>
+
+        <div style="margin-bottom: 50px;">
+            <img class="img img-responsive center-block" style="border-radius:8px;" src="{{ .Site.BaseURL }}{{ .Params.Img }}" />
+        </div>
+        
+        <p>{{ .Content }}</p>
+        
+    </div>
+
+    <div class="col-md-3" style="position: sticky; top:150px;">
+      {{ partial "blogsignupform.html" . }}
+    </div>
+
+
+    
+  </div>
+</div>
+
+
+
+
+
+</body>
+
+</html>

@@ -1,5 +1,7 @@
 +++
 title = "About"
+description = "About Us. Stoneland's been around since 1999, supplying high quality natural stone to the Midwest. Stop by at one of our locations to how our team can help! :)"
+img = "img/team.jpg"
 +++
 
 Stoneland has been supplying the finest Natural Stone – high-quality granite, quartz, marble and quartzite – to the countertop industry since 1999. Originally forming in Fairfield, IA, Stoneland’s first warehouse location opened up in St. Louis, MO in May of 2004. As demand grew, Stoneland responded with two more locations in Springfield, MO in 2008 and then Iowa City, IA in 2010. 

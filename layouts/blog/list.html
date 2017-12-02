@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-US">
+
+<head>
+  {{ partial "head.html" . }}
+  {{ partial "fbpixel.html" . }}
+</head>
+
+<body>
+  {{ partial "navbar.html" . }}
+
+   <div class="bumpdowncenter">
+      <h1>{{ .Title }}</h1>
+    </div>
+
+
+  <div class="container">
+
+    
+    <div class="row">
+
+
+    <!--SHOWCASE LATEST POST ONLY-->
+{{ range first 1 .Data.Pages }}
+  <div class="panel panel-primary">
+  <div class="panel-body">
+    
+    <div class="col-md-4">
+      <a href="{{ .Permalink }}"><img class="img-responsive" src="{{ .Site.BaseURL }}{{ .Params.Img }}"/></a>
+    </div>
+    <div class="col-md-8">
+    <a href="{{ .Permalink }}"><h3>{{ .Title }}</h3></a>
+    <br>
+    {{ .Summary }}
+  </div>
+
+  </div>
+    {{ end }} 
+</div>
+  
+
+
+
+</body>
+
+</html>

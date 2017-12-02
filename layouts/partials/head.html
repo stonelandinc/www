@@ -34,21 +34,38 @@
   <link rel="stylesheet" href="/css/style.css">
 
 
-  {{ if eq .Title "Stoneland" }}
-    <title>Home | Stoneland</title>
+  {{ if eq .Title "Stoneland Granite & Marble | Natural Stone and Quartz" }}
+    <title>Home | {{ .Site.Title }}</title>
+  {{ else if eq .Type "inventory" }}
+    <title>{{ title .Title}} {{ title .Params.Stonetype }} | {{ .Site.Title }}</title>
   {{ else }}
-    <title>{{ title .Title }} | Stoneland</title>
+    <title>{{ title .Title }} | {{ .Site.Title }}</title>
   {{ end }}
 
-  <meta name="author" content="{{ .Site.Author.name }}" />
-  <meta name="keywords" content="granite, stone, marble, distributor, midwest, st. louis, missouri, iowa, iowa city">
-  <meta name="description" content="Stoneland is a premier distributor of granite, quartz, marble, dolomite and quartzite based in St. Louis, covering most of the Midwest." />
+  <meta name="keywords" content="granite, quartz, natural stone, marble, quartzite, distributor, midwest, saint louis, missouri, iowa, iowa city">
+  <meta name="description" content="{{ .Description | default .Site.Params.SiteDescription}}" />
 
   <!-- Responsivity for older IE -->
   {{ "<!--[if lt IE 9]>" | safeHTML }}
     <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
     <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
   {{ "<![endif]-->" | safeHTML }}
+
+
+  <!-- Facebook OpenGraph tags -->
+  <meta property="og:title"       content="{{ .Title }}" />
+  <meta property="og:type"        content="website" />
+  <meta property="og:url"         content="{{ .Permalink }}" />
+  <meta property="og:image"       content="{{ .Site.BaseURL }}{{ .Params.Img | default .Site.Params.Img}}" />
+  <meta property="og:description" content="{{.Description | default .Site.Params.SiteDescription}}" />
+
+
+  <!-- Twitter Tags -->
+  <meta name="twitter:card"         content="summary" />
+  <meta name="twitter:site"         content="@stonelandinc" />
+  <meta name="twitter:title"        content="{{ .Title }}" />
+  <meta name="twitter:image"        content="{{ .Site.BaseURL }}{{ .Params.Img | default .Site.Params.Img}}" />
+  <meta name="twitter:description"  content="{{ .Description | default .Site.Params.SiteDescription}}" />
 
 
  

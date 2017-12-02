@@ -1,18 +1,34 @@
 languageCode = "en-us"
-title = "Stoneland Inc."
+title = "Stoneland Granite & Marble | Natural Stone and Quartz"
 baseURL = "https://www.stonelandinc.com/"
 googleAnalytics = "UA-80606144-2"
 
+[blackfriday]
+  plainIDAnchors = true
+  hrefTargetBlank = true
+  extensions = ["hardLineBreak"]
+
+[permalinks]
+  blog = "/blog/:year.:month.:day/:slug/"
+
 [params]
 
+sitedescription = "Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 2 other locations in Iowa City, IA and Springfield, MO."
+
+img = "img/social.jpg"
+
+
 [params.links]
-	
 
   [params.links.inventory]
     link = "/inventory/"
     display = "Inventory"
     order = "2"
 
+  [params.links.blog]
+    link = "/blog/"
+    display = "Blog"
+    order = "3"
   
   [params.links.contact]
     link = "/contact/"

@@ -1,0 +1,6 @@
+  <!--LIST POSTS 2 through 5 AFTER FIRST POST-->
+    {{ range first 4 (after 1 .Data.Pages) }}
+        <ul>
+        <li>{{ .Title }} | {{ .Type }} | <a href="{{ .Permalink }}">link</a></li>
+        </ul>
+    {{ end }}

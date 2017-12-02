@@ -9,6 +9,7 @@
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
       </button>
 
       
@@ -19,11 +20,11 @@
     <!-- Collect the nav links, forms, and other content for toggling -->
     <div class="collapse navbar-collapse" id="main-navbar-collapse">
 
-      <ul class="nav navbar-nav navbar-right">  
+      <ul class="nav navbar-nav navbar-right" >  
 
           {{ range sort $.Site.Params.Links "order"}}   
           
-            <li><a type="button" class="mainmenu" href="{{ .link }}">{{ .display }}</a></li>
+            <li style="font-size: 15px;"><a type="button" class="mainmenu" href="{{ .link }}">{{ .display }}</a></li>
             
           {{ end }}   
           
