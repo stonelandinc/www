@@ -1,6 +1,6 @@
 +++
 title = "ice berg"
 modalname = "ice_berg"
-stonetype = "granite"
+stonetype = "marble"
 draft = "True"
 +++
