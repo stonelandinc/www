@@ -1,7 +1,8 @@
 languageCode = "en-us"
-title = "Stoneland Granite & Marble | Natural Stone and Quartz"
+title = "Stoneland Granite & Quartz | St. Louis, Iowa City & Springfield"
 baseURL = "https://www.stonelandinc.com/"
 googleAnalytics = "UA-80606144-2"
+disableHugoGeneratorInject =  false
 
 [blackfriday]
   plainIDAnchors = true

@@ -3,10 +3,10 @@
     <div class="panel-heading"><h3>Send Us a Note</h3></div>
     <div class="panel-body">
 
-    <form method="POST" action="http://formspree.io/welcome@stonelandinc.com">
+    <form method="POST" action="https://formspree.io/welcome@stonelandinc.com">
 
       <input type="hidden" name="_subject" value="New submission!" />
-      <input type="hidden" name="_next" value="/thanks/" />
+      <input type="hidden" name="_next" value="{{ .Site.BaseURL }}thanks/" />
       <input type="hidden" name="_format" value="plain" />
       <input type="text" name="_gotcha" style="display:none" />
 
