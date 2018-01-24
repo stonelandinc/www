@@ -19,29 +19,31 @@
 
     
     <div class="row">
-
-
-    <!--SHOWCASE LATEST POST ONLY-->
-{{ range first 1 .Data.Pages }}
-  <div class="panel panel-primary">
-  <div class="panel-body">
+      <!--SHOWCASE LATEST POST ONLY-->
+      {{ range first 1 .Data.Pages }}
+      <div class="panel panel-primary">
+        <div class="panel-body">
     
-    <div class="col-md-4">
-      <a href="{{ .Permalink }}"><img class="img-responsive" src="{{ .Site.BaseURL }}{{ .Params.Img }}"/></a>
+          <div class="col-md-4">
+           <a href="{{ .Permalink }}"><img class="img-responsive" src="{{ .Site.BaseURL }}{{ .Params.Img }}"/></a>
+          </div>
+          <div class="col-md-8">
+            <a href="{{ .Permalink }}"><h3>{{ .Title }}</h3></a>
+            <br>
+            {{ .Summary }}
+          </div>
+
+        </div>
+      {{ end }} 
+      </div>
     </div>
-    <div class="col-md-8">
-    <a href="{{ .Permalink }}"><h3>{{ .Title }}</h3></a>
-    <br>
-    {{ .Summary }}
   </div>
 
-  </div>
-    {{ end }} 
-</div>
+
   
-
-
-
+      {{ partial "footer.html" . }}
+      {{ partial "scripts.html" . }}
+  
 </body>
 
 </html>

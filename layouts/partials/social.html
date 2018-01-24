@@ -1,25 +1,41 @@
-  <div class="row">
-    <div class="col-lg-12">
-
-        <ul class="list-inline">
-
-            <li class="text-muted"><small>Share</small></li>
-            <li>
-              <a href="https://www.facebook.com/sharer/sharer.php?u={{ .Permalink }}" target="_blank">
-                <i class="fa fa-facebook-square fa-lg" aria-hidden="true"></i>
-              </a>
-            </li>
-
-
-            <li>
-              <a href="https://twitter.com/home?status={{ .Permalink }}%20via%20%40stonelandinc" target="_blank">
-                <i class="fa fa-twitter-square fa-lg" aria-hidden="true"></i>
-              </a>
-            </li>
 
 
 
+<!--Social rectangle (with text icons) 
+<a href="//www.facebook.com/sharer/sharer.php?u={{ .Permalink }}" target="_blank" class="dsb-btn dsb-facebook-bg dsb-white"><i class="fa fa-facebook"></i> Share</a>
 
-        </ul>
-    </div>
-  </div>
+<a href="//twitter.com/intent/tweet/?text={{.Description | default .Site.Params.SiteDescription}}&amp;url={{ .Permalink }}&amp;via=stonelandinc" target="_blank" class="dsb-btn dsb-twitter-bg dsb-white"><i class="fa fa-twitter"></i> Tweet</a>
+
+<a href="//plus.google.com/share?url={{ .Permalink }}" target="_blank" class="dsb-btn dsb-googleplus-bg dsb-white"><i class="fa fa-google-plus"></i> Share</a>
+
+<a href="javascript:void((function()%7Bvar%20e=document.createElement(&apos;script&apos;);e.setAttribute(&apos;type&apos;,&apos;text/javascript&apos;);e.setAttribute(&apos;charset&apos;,&apos;UTF-8&apos;);e.setAttribute(&apos;src&apos;,&apos;//assets.pinterest.com/js/pinmarklet.js?r=&apos;+Math.random()*99999999);document.body.appendChild(e)%7D)());" target="_blank" class="dsb-btn dsb-pinterest-bg dsb-white"><i class="fa fa-pinterest-p"></i> Pin It</a>
+
+<a href="//www.linkedin.com/shareArticle?url={{ .Permalink }}&amp;title={{ .Title }}&amp;summary={{.Description | default .Site.Params.SiteDescription}}" target="_blank" class="dsb-btn dsb-linkedin-bg dsb-white"><i class="fa fa-linkedin"></i> Share</a>
+-->
+
+
+<!-- Round icons (no text) -->
+<a href="//www.facebook.com/sharer/sharer.php?u={{ .Permalink }}" target="_blank" class="fa-stack fa-lg">
+  <i class="fa fa-circle dsb-facebook fa-stack-2x"></i>
+  <i class="fa fa-facebook fa-stack-1x dsb-white"></i>
+</a>
+
+<a href="//twitter.com/intent/tweet/?text={{.Description | default .Site.Params.SiteDescription}}&amp;url={{ .Permalink }}&amp;via=stonelandinc" target="_blank" class="fa-stack fa-lg">
+  <i class="fa fa-circle dsb-twitter fa-stack-2x"></i>
+  <i class="fa fa-twitter fa-stack-1x dsb-white"></i>
+</a>
+
+<a href="//plus.google.com/share?url={{ .Permalink }}" target="_blank" class="fa-stack fa-lg">
+  <i class="fa fa-circle dsb-googleplus fa-stack-2x"></i>
+  <i class="fa fa-google-plus fa-stack-1x dsb-white"></i>
+</a>
+
+<a href="javascript:void((function()%7Bvar%20e=document.createElement(&apos;script&apos;);e.setAttribute(&apos;type&apos;,&apos;text/javascript&apos;);e.setAttribute(&apos;charset&apos;,&apos;UTF-8&apos;);e.setAttribute(&apos;src&apos;,&apos;//assets.pinterest.com/js/pinmarklet.js?r=&apos;+Math.random()*99999999);document.body.appendChild(e)%7D)());" target="_blank" class="fa-stack fa-lg">
+  <i class="fa fa-circle dsb-pinterest fa-stack-2x"></i>
+  <i class="fa fa-pinterest-p fa-stack-1x dsb-white"></i>
+</a>
+
+<a href="//www.linkedin.com/shareArticle?url={{ .Permalink }}&amp;title={{ .Title }}&amp;summary={{.Description | default .Site.Params.SiteDescription}}" target="_blank" class="fa-stack fa-lg">
+   <i class="fa fa-circle dsb-linkedin fa-stack-2x"></i>
+   <i class="fa fa-linkedin fa-stack-1x dsb-white"></i>
+</a>
