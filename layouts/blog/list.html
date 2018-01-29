@@ -4,7 +4,6 @@
 <head>
   {{ partial "head.html" . }}
   {{ partial "fbpixel.html" . }}
-  {{ partial "sumo.html" . }}
 </head>
 
 <body>
@@ -19,8 +18,8 @@
 
     
     <div class="row">
-      <!--SHOWCASE LATEST POST ONLY-->
-      {{ range first 1 .Data.Pages }}
+      <!--SHOWCASE LATEST 5 POSTS ONLY-->
+      {{ range first 5 .Data.Pages }}
       <div class="panel panel-primary">
         <div class="panel-body">
     
@@ -32,11 +31,13 @@
             <br>
             {{ .Summary }}
           </div>
-
         </div>
-      {{ end }} 
       </div>
+
+      {{ end }} 
+    
     </div>
+
   </div>
 
 
