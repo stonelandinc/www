@@ -1,5 +1,8 @@
 +++
 title = "cement sand"
 modalname = "cement_sand"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = ""
+description = ""
+color = ""
 +++

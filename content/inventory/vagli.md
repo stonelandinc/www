@@ -1,6 +1,9 @@
 +++
 title = "vagli"
 modalname = "vagli"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = ""
+description = ""
 draft = "True"
+color = ""
 +++

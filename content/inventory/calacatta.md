@@ -1,5 +1,8 @@
 +++
 title = "calacatta"
 modalname = "calacatta"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = ""
+description = ""
+color = ""
 +++

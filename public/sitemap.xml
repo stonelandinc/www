@@ -8,8 +8,18 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/test/</loc>
+    <lastmod>2018-01-01T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/blog/2017.12.02/quartzvsgranite/</loc>
     <lastmod>2017-12-02T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/stonetype/</loc>
+    <priority>0</priority>
   </url>
   
   <url>
@@ -22,7 +32,7 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/categories/</loc>
+    <loc>https://www.stonelandinc.com/colors/</loc>
     <priority>0</priority>
   </url>
   
@@ -31,7 +41,32 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/stonetype/dolomite/</loc>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/stonetype/granite/</loc>
+    <priority>0</priority>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/inventory/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/stonetype/marble/</loc>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/stonetype/quartz/</loc>
+    <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/stonetype/quartzite/</loc>
+    <priority>0</priority>
   </url>
   
   <url>
@@ -41,7 +76,7 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/tags/</loc>
+    <loc>https://www.stonelandinc.com/stonetype/</loc>
     <priority>0</priority>
   </url>
   
@@ -75,6 +110,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/angola_black/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/inventory/antique_white/</loc>
   </url>
   
   <url>
@@ -126,6 +165,10 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/inventory/black_beauty/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/inventory/black_galaxy/</loc>
   </url>
   
@@ -158,6 +201,10 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/inventory/bordeaux_river/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/inventory/brown_fantasy/</loc>
   </url>
   
@@ -174,11 +221,19 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/inventory/caramelo_ornamental/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/inventory/carara/</loc>
   </url>
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/carara_gold/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/inventory/carinzia/</loc>
   </url>
   
   <url>
@@ -402,11 +457,19 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/inventory/nevada/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/inventory/nilo_river/</loc>
   </url>
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/normandy/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/inventory/ouro_brasil/</loc>
   </url>
   
   <url>
@@ -438,6 +501,14 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/inventory/rosa_porrino/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/inventory/royal_white/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/inventory/salinas_white/</loc>
   </url>
   
@@ -462,7 +533,15 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/inventory/sienna_beige/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/inventory/silver_pearl/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/inventory/silver_sparkle/</loc>
   </url>
   
   <url>

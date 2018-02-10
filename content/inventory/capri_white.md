@@ -1,6 +1,9 @@
 +++
 title = "capri white"
 modalname = "capri_white"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = ""
+description = ""
 draft = "True"
+color = ""
 +++

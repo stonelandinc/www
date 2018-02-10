@@ -1,6 +1,9 @@
 +++
 title = "calacata white"
 modalname = "calacata_white"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = ""
+description = ""
 draft = "True"
+color = ""
 +++

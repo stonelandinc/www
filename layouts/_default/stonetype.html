@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-US">
+
+<body>
+<main>
+  <div class="container">
+    <div class="row">
+      <h1>Article {{ .Title }}</h1>
+      {{ range .Data.Pages }}
+      <div class="col s12 m3 l4">
+        <div class="label-box">
+          <a href="">{{ .Title }}</a>
+        </div>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</main>
+
+test
+</body>
+
+
+
+</html>

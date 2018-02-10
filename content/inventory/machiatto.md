@@ -1,6 +1,9 @@
 +++
 title = "machiatto"
 modalname = "machiatto"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = ""
+description = ""
 draft = "True"
+color = ""
 +++

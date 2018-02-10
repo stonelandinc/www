@@ -1,5 +1,8 @@
 +++
 title = "bianco palladio"
 modalname = "bianco_palladio"
-stonetype = "qtz"
+origin = ""
+description = ""
+stonetype = "quartz"
+color = "white"
 +++

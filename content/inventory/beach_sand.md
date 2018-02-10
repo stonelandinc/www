@@ -1,6 +1,9 @@
 +++
 title = "beach sand"
 modalname = "beach_sand"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = "teltos"
+description = ""
 draft = "True"
+color = "beige"
 +++

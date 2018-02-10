@@ -1,6 +1,9 @@
 +++
 title = "tarrazu"
 modalname = "tarrazu"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = ""
+description = ""
 draft = "True"
+color = ""
 +++

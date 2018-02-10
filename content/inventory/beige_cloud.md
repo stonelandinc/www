@@ -1,5 +1,8 @@
 +++
 title = "beige cloud"
 modalname = "beige_cloud"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = "teltos"
+description = ""
+color = "beige"
 +++

@@ -1,6 +1,9 @@
 +++
 title = "botticino"
 modalname = "botticino"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = ""
+description = ""
 draft = "True"
+color = ""
 +++

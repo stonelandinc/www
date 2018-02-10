@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Dolomite on Stoneland Granite &amp; Quartz | St. Louis, Iowa City &amp; Springfield</title>
+    <link>https://www.stonelandinc.com/stonetype/dolomite/</link>
+    <description>Recent content in Dolomite on Stoneland Granite &amp; Quartz | St. Louis, Iowa City &amp; Springfield</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    
+	<atom:link href="https://www.stonelandinc.com/stonetype/dolomite/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>avalanche</title>
+      <link>https://www.stonelandinc.com/inventory/avalanche/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.stonelandinc.com/inventory/avalanche/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>grigio monet</title>
+      <link>https://www.stonelandinc.com/inventory/grigio_monet/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.stonelandinc.com/inventory/grigio_monet/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>tephra</title>
+      <link>https://www.stonelandinc.com/inventory/tephra/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://www.stonelandinc.com/inventory/tephra/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

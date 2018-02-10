@@ -1,5 +1,8 @@
 +++
 title = "super white"
 modalname = "super_white"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = ""
+description = ""
+color = ""
 +++

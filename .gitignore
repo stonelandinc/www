@@ -3,3 +3,4 @@
 *.swp
 Icon*
 *.log
+__pycache__

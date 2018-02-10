@@ -1,6 +1,9 @@
 +++
 title = "celeste"
 modalname = "celeste"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = ""
+description = ""
 draft = "True"
+color = ""
 +++

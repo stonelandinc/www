@@ -1,5 +1,8 @@
 +++
 title = "bianco absoluto"
 modalname = "bianco_absoluto"
-stonetype = "qtz"
+stonetype = "quartz"
+origin = "teltos"
+description = ""
+color = "white"
 +++

@@ -1,0 +1,284 @@
+#!/usr/local/bin/python3
+
+import json
+import os
+import re
+import sys
+
+import click
+import requests
+import toml
+
+import pandas as pd
+
+from bs4 import BeautifulSoup as bs
+from datetime import datetime as dt
+
+STONEAPI = "https://i.stoneapi.org/f031e8dfe56dfc59ad76ad9877ff7ef7/"
+FINISHES = ['suede', 'leather', 'honed', 'polished', 'brushed', 'standard', 'dual', 'gui']
+INVENTORYMDFILES = os.path.join(os.path.dirname(os.path.abspath('__file__')), 'content', 'inventory')
+COLOR_CONTENT = '''+++
+title = "{0}"
++++
+'''
+
+class MDInventoryFile(object):
+
+    def __init__(self, rawname):
+        if os.path.isdir("content/inventory"):
+            inventory_files = os.path.abspath("content/inventory/")
+        else:
+            print ("inventory folder not found")
+            sys.exit()
+       
+        self.name = rawname.replace("_", " ").lower()
+        filename = rawname.replace(" ", "_").lower()        # the norm is to write stone names with underscores
+        if not filename.endswith(".md"):
+            filename = filename+".md"                       # adds '.md' to refer to markdown file
+        
+        
+
+        if filename in os.listdir(inventory_files):
+            self.filename = filename        
+        else:
+            with open(os.path.join(inventory_files, filename), "w+") as f:
+                f.write(COLOR_CONTENT.format(self.name))
+            self.filename = filename
+        
+        self.filepath = os.path.join(inventory_files, self.filename)
+        
+        # load frontmatter into a dictionary
+        self.frontmatter = {}
+        with open(self.filepath) as f:
+            for line in f:
+                if not line.startswith("++"):
+                    self.frontmatter.update(toml.loads(line))
+       
+       
+    # writes to file also
+    def add_key(self, key, *value):
+        if len(value) == 1:
+            self.frontmatter[key] = value[0]
+        else:
+            self.frontmatter[key] = ""
+        
+        with open(self.filepath,'w') as f:
+            f.write("+++\n")
+            f.write(toml.dumps(self.frontmatter))
+            f.write("+++")
+
+        return self.frontmatter
+
+
+    def delete_key(self, key):
+        self.frontmatter.pop(key, None)
+        with open(self.filepath,'w') as f:
+            f.write("+++\n")
+            f.write(toml.dumps(self.frontmatter))
+            f.write("+++")
+        return self.frontmatter
+
+
+
+class XLSInventory(object):
+
+    def __init__(self, xlfile):
+        with open(xlfile) as f:
+            soup = bs(f.read(), 'lxml')
+        tables = soup.find_all("table")
+        self.df = pd.read_html(str(tables[2]), header=0)[0]
+
+        self._clean_frame()
+    
+    def _clean_frame(self):
+        pat1 = re.compile('\d.*|t*\d.*|tt\s+\d*|aka:.*|:.*')
+        pat2 = re.compile('\(.*\)')
+        rp = []
+
+        self.df = self.df.dropna(axis=1, how='all')
+        self.df = self.df.ix[self.df.Category.notna()]                                                          # drop rows in which Category is NaN
+        self.df = self.df.loc[~(self.df['Type/Form'] == 'Tile')]                                                # drop rows in which Type/Form is Tile
+        self.df = self.df.drop(['SKU', 'Kind', "Type/Form", 'Status', "Pref.Supplier", "Notes", "Unnamed: 9"], axis=1)   # drop columns we don't need
+        self.df = self.df.replace(["Qtz"], ["Quartz"])                                                          
+        
+        self.df.rename(columns={"Item Name": "name", "Category":"stonetype"}, inplace=True) # change names
+        
+        newdf = pd.DataFrame(columns=('name', 'stonetype'))
+        
+        for row in self.df.itertuples():
+            dict1 = {}
+            if isinstance(row.stonetype, str):       
+                stonetype = row.stonetype.lower()
+                pname = row.name.lower()
+                pname = re.sub(pat1, '', pname).strip()
+                pname = re.sub(pat2, '', pname).strip()
+
+            new_pname = []
+            split_pname = re.split("-| ", pname)
+            for pn in split_pname:
+                if pn and not pn.startswith("-") and pn not in FINISHES:
+                    new_pname.append(pn)
+            
+            dict1 = {'name':"_".join(new_pname), 'stonetype':stonetype}
+            rp.append(dict1)
+
+
+        self.df = pd.DataFrame.from_records(rp, columns={"stonetype","name"})
+
+        self.df = self.df.drop_duplicates()
+
+        return self.df
+
+####################
+# Internal functions
+####################
+
+# returns all inventory files in content/inventory
+def _discover_mdfiles(without_file_extension=False):
+    inventory_files = []
+    if os.path.isdir(INVENTORYMDFILES):
+        inventory_filepath = INVENTORYMDFILES
+        for f in os.listdir(inventory_filepath):
+            if f != "_index.md" and f.endswith(".md"):
+                if without_file_extension:
+                    inventory_files.append(f[:-3])
+                else:
+                    inventory_files.append(f)
+
+    return inventory_files
+
+
+def _discover_pictures():
+    r = requests.get(STONEAPI)
+    pictures = json.loads(r.content)['colors']
+    return pictures
+
+def _compare(allxls, pictures, mdfiles):
+      
+
+    sall = set(allxls)
+    spic = set(pictures)
+    smdf = set(mdfiles)
+    
+    # 110 - need a webpage
+    need_webpages = sall.difference(smdf).intersection(spic)
+
+    # 101 - need pictures
+    need_pictures = sall.difference(spic).intersection(smdf)
+
+    # 010, 011, 001 - investigate why webpage/picture exists but not in all.xls
+    investigate1 = spic.difference(sall).difference(smdf)
+    investigate2 = spic.intersection(smdf).difference(sall)
+    investigate3 = smdf.difference(spic).difference(sall)
+
+    need_investigation = investigate1.union(investigate2).union(investigate3)
+
+    # 100 - investigate why there is no picture or webpage for a stone
+    need_both = sall.difference(spic).difference(smdf)
+    
+    return {'need_webpages':need_webpages, 'need_pictures':need_pictures, 'need_investigation':need_investigation, 'need_both':need_both}
+
+
+
+######################
+# CLI Commands
+######################
+
+@click.group()
+def cli():
+    pass
+    
+
+@cli.command()
+@click.argument('xls_file', default="All.xls", required=True)
+@click.option('--output', '-o', default=None, type=click.File('w'), help="File to store output.")
+def nb(xls_file, output):
+    """Stones that Need Both (webpages & pictures) (stonelandinc.com | stoneapi.org)"""
+
+    allxls = XLSInventory(xls_file)
+    inv = allxls.df['name'].tolist()
+    pictures = _discover_pictures()
+    mdfiles = _discover_mdfiles(without_file_extension=True)
+    
+    res = _compare(inv, pictures, mdfiles)
+    click.echo("# {0}".format(str(dt.now())), file=output)
+    click.echo("# Need Both (Pictures & Webpages): {} colors".format(len(res['need_both']), file=output))
+    click.echo("", file=output)
+    for r in sorted(res['need_both']):
+        click.echo(r, file=output)
+
+
+
+@cli.command()
+@click.argument('xls_file', default="All.xls", required=True)
+@click.option('--output', '-o', default=None, type=click.File('w'), help="File to store output.")
+@click.option('--generate', '-g', is_flag=True, default=False, help="Create MD file for stones.")
+def nw(xls_file, output, generate):
+    """Stones that Need Webpages (stonelandinc.com)"""
+
+    allxls = XLSInventory(xls_file)
+    inv = allxls.df['name'].tolist()
+    pictures = _discover_pictures()
+    mdfiles = _discover_mdfiles(without_file_extension=True)
+   
+    res = _compare(inv, pictures, mdfiles)
+
+        
+    click.echo("# {0}".format(str(dt.now())), file=output)
+    click.echo("# Need Webpages: {} colors".format(len(res['need_webpages']), file=output))
+    if generate:
+        click.echo("Added MD files for these colors", file=output)
+    click.echo("", file=output)
+    
+    for r in sorted(res['need_webpages']):
+        if generate:
+            gen_r = MDInventoryFile(r)
+            gen_r.add_key("modalname", r)
+            gen_r.add_key("stonetype")
+            gen_r.add_key("origin")
+            gen_r.add_key("description")
+            gen_r.add_key("color")
+            gen_r.add_key("draft", "True")
+        click.echo(r, file=output)
+
+
+@cli.command()
+@click.argument('xls_file', default="All.xls", required=True)
+@click.option('--output', '-o', default=None, type=click.File('w'), help="File to store output.")
+def np(xls_file, output):
+    """Stones that Need Pictures (stoneapi.org)"""
+
+    allxls = XLSInventory(xls_file)
+    inv = allxls.df['name'].tolist()
+    pictures = _discover_pictures()
+    mdfiles = _discover_mdfiles(without_file_extension=True)
+    
+    res = _compare(inv, pictures, mdfiles)
+    click.echo("# {0}".format(str(dt.now())), file=output)
+    click.echo("# Need Pictures: {} colors".format(len(res['need_pictures']), file=output))
+    click.echo("", file=output)
+    for r in sorted(res['need_pictures']):
+        click.echo(r, file=output)
+
+
+@cli.command()
+@click.argument('xls_file', default="All.xls", required=True)
+@click.option('--output', '-o', default=None, type=click.File('w'), help="File to store output.")
+def ni(xls_file, output):
+    """Stones that Need Investigation"""
+
+    allxls = XLSInventory(xls_file)
+    inv = allxls.df['name'].tolist()
+    pictures = _discover_pictures()
+    mdfiles = _discover_mdfiles(without_file_extension=True)
+    
+    res = _compare(inv, pictures, mdfiles)
+    click.echo("# {0}".format(str(dt.now())), file=output)
+    click.echo("# Need Investigation: {} colors".format(len(res['need_investigation']), file=output))
+    click.echo("", file=output)
+    for r in sorted(res['need_investigation']):
+        click.echo(r, file=output)
+
+
+if __name__ == "__main__":
+    cli()
