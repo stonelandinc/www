@@ -1,7 +1,7 @@
 +++
 title = "sienna beige"
 modalname = "sienna_beige"
-stonetype = ""
+stonetype = "granite"
 origin = ""
 description = ""
 color = ""

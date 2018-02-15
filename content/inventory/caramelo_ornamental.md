@@ -1,7 +1,7 @@
 +++
 title = "caramelo ornamental"
 modalname = "caramelo_ornamental"
-stonetype = ""
+stonetype = "granite"
 origin = ""
 description = ""
 color = ""

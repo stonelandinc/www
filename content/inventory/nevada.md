@@ -1,8 +1,8 @@
 +++
 title = "nevada"
 modalname = "nevada"
-stonetype = ""
-origin = ""
+stonetype = "granite"
+origin = "spain"
 description = ""
 color = ""
 +++

@@ -1,8 +1,8 @@
 +++
 title = "bordeaux river"
 modalname = "bordeaux_river"
-stonetype = ""
-origin = ""
+stonetype = "granite"
+origin = "brazil"
 description = ""
 color = ""
 +++

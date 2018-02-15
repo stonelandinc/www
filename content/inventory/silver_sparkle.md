@@ -1,7 +1,7 @@
 +++
 title = "silver sparkle"
 modalname = "silver_sparkle"
-stonetype = ""
+stonetype = "granite"
 origin = ""
 description = ""
 color = ""

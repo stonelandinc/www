@@ -1,8 +1,9 @@
 +++
 title = "carinzia"
 modalname = "carinzia"
-stonetype = ""
+stonetype = "quartz"
 origin = ""
 description = ""
 color = ""
+brand = ["teltos"]
 +++
