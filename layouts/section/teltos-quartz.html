@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-US">
+
+  <head>
+  {{ partial "head.html" . }}
+  
+  </head>
+  
+  <body>
+    
+
+    {{ partial "navbar.html" . }}
+  
+    <div class="bumpdowncenter" id="colors">
+      <h1>{{ .Title }}</h1>
+    
+
+      <div id="content" class="site-content">
+        <div class="container">
+      
+          <div class="row">
+            <div class="col-lg-4 col-lg-offset-4 searchbar">
+              <input class="search form-control fuzzy-search" type="text" placeholder="Search" />
+            </div>
+          </div>
+       
+       
+            <div class="container">
+              <div class="list">
+
+          
+                {{ range $key, $taxonomy := .Site.Taxonomies.brands }}
+                 
+                
+                    {{ range $taxonomy.Pages }}
+
+                      {{ partial "color.html" . }}
+                    
+                    {{ end }}
+                
+                {{ end }}
+ 
+
+
+            <script>
+                var options = {
+                  valueNames: [ 'name', 'stonetype' ]
+                    };
+                var inventorylist = new List('colors', options);
+              </script>
+              </div>
+              
+
+            </div>
+        
+        
+        </div>
+            
+      </div>
+      </div>
+ 
+    
+
+    {{ partial "footer.html" . }}
+    {{ partial "scripts.html" . }}   
+
+
+
+  </body>
+</html>
+

@@ -21,7 +21,7 @@
 
     <div class="row">
     <div class="col-lg-12 bumpdowncenter">
-      <h1><strong>{{ title .Title }} | {{ title .Params.Stonetype }}</strong></h1>
+      <h1><strong>{{ title .Title }} | {{ range .Params.brands }} {{ title . }} {{ end }}{{ title .Params.Stonetype }}</strong></h1>
       <br>
       <h4><a href="{{ .Site.BaseURL }}inventory"><--Back to Inventory</a></h4>
     </div>

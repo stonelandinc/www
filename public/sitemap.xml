@@ -8,18 +8,8 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/test/</loc>
-    <lastmod>2018-01-01T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/blog/2017.12.02/quartzvsgranite/</loc>
     <lastmod>2017-12-02T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/stonetype/</loc>
-    <priority>0</priority>
   </url>
   
   <url>
@@ -32,7 +22,7 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/colors/</loc>
+    <loc>https://www.stonelandinc.com/brands/</loc>
     <priority>0</priority>
   </url>
   
@@ -41,32 +31,7 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/stonetype/dolomite/</loc>
-    <priority>0</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/stonetype/granite/</loc>
-    <priority>0</priority>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/inventory/</loc>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/stonetype/marble/</loc>
-    <priority>0</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/stonetype/quartz/</loc>
-    <priority>0</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/stonetype/quartzite/</loc>
-    <priority>0</priority>
   </url>
   
   <url>
@@ -76,8 +41,12 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/stonetype/</loc>
+    <loc>https://www.stonelandinc.com/brands/teltos/</loc>
     <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/teltos-quartz/</loc>
   </url>
   
   <url>

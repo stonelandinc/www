@@ -1,0 +1,61 @@
+<!-- NEED TO MODIFY - TAKEN FROM KETO.FM-->
+
+<script type="text/javascript">
+  var options = { valueNames: [ 'storyname', 'storystartage', 'storyweightloss', 'storytimespan', 'storymetric'] };
+  var storyList = new List('stories', options);
+
+  var updateList = function(){
+    var value_age = $("#storystartage_select").val()
+    var value_weightloss = $("#storyweightloss_select").val()
+    var value_timespan = $("#storytimespan_select").val()
+    var value_metric = $("#storymetric_select").val()
+
+
+    storyList.filter(function(item) {
+      return  (_(value_weightloss).contains(item.values().storyweightloss) || !value_weightloss)
+            && (_(value_age).contains(item.values().storystartage) || !value_age)
+            && (_(value_timespan).contains(item.values().storytimespan) || !value_timespan)
+            && (_(value_metric).contains(item.values().storymetric) || !value_metric)
+    });
+  }
+
+  $(function(){
+    updateList();
+
+    $("#storyweightloss_select").change(updateList);
+    $("#storystartage_select").change(updateList);
+    $("#storytimespan_select").change(updateList);
+    $("#storymetric_select").change(updateList);
+
+
+    var all_storyweightloss = [];
+    var all_storystartage = [];
+    var all_storytimespan = [];
+    var all_storymetric = [];
+
+    _(storyList.items).each(function(item){
+
+      all_storyweightloss.push(item.values().storyweightloss)
+      all_storystartage.push(item.values().storystartage)
+      all_storytimespan.push(item.values().storytimespan)
+      all_storymetric.push(item.values().storymetric)
+    });
+
+
+    _(all_storyweightloss).uniq().each(function(item){
+      $("#storyweightloss_select").append('<option value="'+item+'">'+ item +'</option>')
+    });
+    _(all_storystartage).uniq().each(function(item){
+      $("#storystartage_select").append('<option value="'+item+'">'+ item +'</option>')
+    });
+    _(all_storytimespan).uniq().each(function(item){
+      $("#storytimespan_select").append('<option value="'+item+'">'+ item +'</option>')
+    });
+    _(all_storymetric).uniq().each(function(item){
+      $("#storymetric_select").append('<option value="'+item+'">'+ item +'</option>')
+    });
+
+
+
+  });
+</script>

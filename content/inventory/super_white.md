@@ -5,4 +5,5 @@ stonetype = "quartz"
 origin = ""
 description = ""
 color = ""
+brands = ["teltos"]
 +++

@@ -2,7 +2,8 @@
 title = "beige cloud"
 modalname = "beige_cloud"
 stonetype = "quartz"
-origin = "teltos"
+origin = ""
 description = ""
 color = "beige"
+brands = ["teltos"]
 +++

@@ -5,8 +5,7 @@ googleAnalytics = "UA-80606144-2"
 disableHugoGeneratorInject = "true"
 
 [taxonomies]
-  stonetype = "stonetype"
-  color = "colors"
+  brand = "brands"
 
 
 [blackfriday]
