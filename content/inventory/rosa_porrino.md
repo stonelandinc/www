@@ -1,8 +1,8 @@
 +++
 title = "rosa porrino"
 modalname = "rosa_porrino"
-stonetype = ""
-origin = ""
+stonetype = "granite"
+origin = "spain"
 description = ""
 color = ""
 +++

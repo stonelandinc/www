@@ -35,6 +35,11 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/quartz/</loc>
+    <priority>0</priority>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/</loc>
     <lastmod>2018-01-31T00:00:00+00:00</lastmod>
     <priority>0</priority>
@@ -46,7 +51,7 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/teltos-quartz/</loc>
+    <loc>https://www.stonelandinc.com/quartz/teltos/</loc>
   </url>
   
   <url>

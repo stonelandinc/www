@@ -1,4 +1,4 @@
 +++
 title = "Teltos Quartz Countertops"
-slug = "teltos-quartz"
+layout = "teltos"
 +++
