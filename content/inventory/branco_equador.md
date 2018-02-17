@@ -2,8 +2,7 @@
 title = "branco equador"
 modalname = "branco_equador"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

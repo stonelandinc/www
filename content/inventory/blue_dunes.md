@@ -2,8 +2,7 @@
 title = "blue dunes"
 modalname = "blue_dunes"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

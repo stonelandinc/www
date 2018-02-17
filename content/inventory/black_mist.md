@@ -2,7 +2,7 @@
 title = "black mist"
 modalname = "black_mist"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "black"
 +++

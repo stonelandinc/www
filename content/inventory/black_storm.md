@@ -2,7 +2,7 @@
 title = "black storm"
 modalname = "black_storm"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "black"
 +++

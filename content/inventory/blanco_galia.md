@@ -2,7 +2,7 @@
 title = "blanco galia"
 modalname = "blanco_galia"
 stonetype = "granite"
-origin = ""
+origin = "spain"
 description = ""
-color = ""
+color = "white"
 +++

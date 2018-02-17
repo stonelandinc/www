@@ -2,8 +2,8 @@
 title = "bianco stella"
 modalname = "bianco_stella"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-color = ""
+color = "white"
 brands = ["teltos"]
 +++

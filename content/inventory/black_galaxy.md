@@ -2,7 +2,7 @@
 title = "black galaxy"
 modalname = "black_galaxy"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "black"
 +++

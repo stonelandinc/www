@@ -2,7 +2,7 @@
 title = "brown pearl"
 modalname = "brown_pearl"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

@@ -2,7 +2,7 @@
 title = "brown fantasy"
 modalname = "brown_fantasy"
 stonetype = "marble"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "brown"
 +++

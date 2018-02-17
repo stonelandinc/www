@@ -2,8 +2,7 @@
 title = "black forest"
 modalname = "black_forest"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "black"
 +++

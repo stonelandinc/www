@@ -2,7 +2,7 @@
 title = "blue nile"
 modalname = "blue_nile"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

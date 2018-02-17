@@ -2,7 +2,7 @@
 title = "black antique"
 modalname = "black_antique"
 stonetype = "granite"
-origin = ""
+origin = "angola"
 description = ""
-color = ""
+color = "black"
 +++

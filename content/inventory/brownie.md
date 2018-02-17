@@ -2,8 +2,7 @@
 title = "brownie"
 modalname = "brownie"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

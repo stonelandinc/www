@@ -2,8 +2,8 @@
 title = "beach sand"
 modalname = "beach_sand"
 stonetype = "quartz"
-origin = "teltos"
+origin = "china"
 description = ""
-draft = "True"
 color = "beige"
+brand = ["teltos"]
 +++

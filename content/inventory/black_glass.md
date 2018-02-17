@@ -2,8 +2,8 @@
 title = "black glass"
 modalname = "black_glass"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-draft = "True"
-color = ""
+color = "black"
+brands = ["teltos"]
 +++

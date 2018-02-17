@@ -1,6 +1,9 @@
 # Redirect with a 301
-/products/                      /inventory/     301
-/products/*                     /inventory/     301
+/products/                      /inventory/       301
+/products/*                     /inventory/       301
+
+# Redirect with a 302
+/quartz/                        /quartz/teltos/   302
 
 
 # Redirect with a 302

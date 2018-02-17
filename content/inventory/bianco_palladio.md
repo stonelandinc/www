@@ -1,9 +1,9 @@
 +++
 title = "bianco palladio"
 modalname = "bianco_palladio"
-origin = ""
+origin = "china"
 description = ""
 stonetype = "quartz"
-color = "white"
+color = "beige"
 brands = ["teltos"]
 +++
