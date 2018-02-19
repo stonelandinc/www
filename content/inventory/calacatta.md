@@ -2,8 +2,8 @@
 title = "calacatta"
 modalname = "calacatta"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-color = ""
+color = "white"
 brands = ["teltos"]
 +++
