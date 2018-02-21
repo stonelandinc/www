@@ -2,8 +2,7 @@
 title = "giallo napoli"
 modalname = "giallo_napoli"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "yellow"
 +++

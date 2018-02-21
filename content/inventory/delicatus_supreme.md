@@ -2,7 +2,7 @@
 title = "delicatus supreme"
 modalname = "delicatus_supreme"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

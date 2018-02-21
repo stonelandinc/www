@@ -2,7 +2,7 @@
 title = "gris tragal"
 modalname = "gris_tragal"
 stonetype = "granite"
-origin = ""
+origin = "spain"
 description = ""
-color = ""
+color = "gray"
 +++

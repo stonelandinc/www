@@ -2,8 +2,7 @@
 title = "crazy horse"
 modalname = "crazy_horse"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "beige"
 +++

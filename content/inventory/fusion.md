@@ -2,7 +2,7 @@
 title = "fusion"
 modalname = "fusion"
 stonetype = "quartzite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "blue"
 +++

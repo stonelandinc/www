@@ -2,8 +2,8 @@
 title = "carinzia"
 modalname = "carinzia"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-color = ""
+color = "brown"
 brand = ["teltos"]
 +++

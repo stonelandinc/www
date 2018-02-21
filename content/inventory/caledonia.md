@@ -2,7 +2,7 @@
 title = "caledonia"
 modalname = "caledonia"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "gray"
 +++

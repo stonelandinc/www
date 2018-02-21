@@ -2,7 +2,7 @@
 title = "dallas white"
 modalname = "dallas_white"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

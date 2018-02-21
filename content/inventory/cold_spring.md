@@ -2,7 +2,7 @@
 title = "cold spring"
 modalname = "cold_spring"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

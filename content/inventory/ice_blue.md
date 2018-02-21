@@ -2,7 +2,7 @@
 title = "ice blue"
 modalname = "ice_blue"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

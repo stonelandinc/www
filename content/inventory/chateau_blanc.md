@@ -2,7 +2,7 @@
 title = "chateau blanc"
 modalname = "chateau_blanc"
 stonetype = "quartzite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "beige"
 +++

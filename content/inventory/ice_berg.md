@@ -2,8 +2,7 @@
 title = "ice berg"
 modalname = "ice_berg"
 stonetype = "marble"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

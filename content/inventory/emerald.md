@@ -2,8 +2,7 @@
 title = "emerald"
 modalname = "emerald"
 stonetype = "marble"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

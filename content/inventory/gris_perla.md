@@ -2,7 +2,7 @@
 title = "gris perla"
 modalname = "gris_perla"
 stonetype = "granite"
-origin = ""
+origin = "spain"
 description = ""
-color = ""
+color = "gray"
 +++

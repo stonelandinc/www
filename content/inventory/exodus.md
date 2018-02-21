@@ -2,7 +2,7 @@
 title = "exodus"
 modalname = "exodus"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "beige"
 +++

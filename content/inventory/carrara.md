@@ -2,8 +2,7 @@
 title = "carrara"
 modalname = "carrara"
 stonetype = "marble"
-origin = ""
+origin = "italy"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

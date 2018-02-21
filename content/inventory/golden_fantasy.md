@@ -2,8 +2,7 @@
 title = "golden fantasy"
 modalname = "golden_fantasy"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

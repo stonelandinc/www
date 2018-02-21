@@ -2,7 +2,7 @@
 title = "golden crystal"
 modalname = "golden_crystal"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

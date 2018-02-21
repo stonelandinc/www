@@ -2,8 +2,7 @@
 title = "hawaii"
 modalname = "hawaii"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "yellow"
 +++

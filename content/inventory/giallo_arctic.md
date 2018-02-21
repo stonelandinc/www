@@ -2,7 +2,7 @@
 title = "giallo arctic"
 modalname = "giallo_arctic"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "gray"
 +++

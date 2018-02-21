@@ -2,8 +2,7 @@
 title = "imperial gold"
 modalname = "imperial_gold"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

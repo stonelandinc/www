@@ -2,7 +2,7 @@
 title = "colonial cream"
 modalname = "colonial_cream"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "beige"
 +++

@@ -2,8 +2,8 @@
 title = "carara"
 modalname = "carara"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-color = ""
+color = "white"
 brands = ["teltos"]
 +++

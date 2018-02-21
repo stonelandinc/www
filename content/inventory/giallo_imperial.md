@@ -2,8 +2,7 @@
 title = "giallo imperial"
 modalname = "giallo_imperial"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "beige"
 +++

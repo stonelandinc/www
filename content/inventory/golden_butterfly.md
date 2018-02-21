@@ -2,8 +2,7 @@
 title = "golden butterfly"
 modalname = "golden_butterfly"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "yellow"
 +++

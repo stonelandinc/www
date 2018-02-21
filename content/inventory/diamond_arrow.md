@@ -2,8 +2,7 @@
 title = "diamond arrow"
 modalname = "diamond_arrow"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

@@ -2,7 +2,7 @@
 title = "crema caramel"
 modalname = "crema_caramel"
 stonetype = "granite"
-origin = ""
+origin = "spain"
 description = ""
-color = ""
+color = "white"
 +++

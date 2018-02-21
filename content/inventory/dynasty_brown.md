@@ -2,8 +2,7 @@
 title = "dynasty brown"
 modalname = "dynasty_brown"
 stonetype = "granite"
-origin = ""
+origin = "china"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

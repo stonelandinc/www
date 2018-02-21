@@ -2,7 +2,7 @@
 title = "copenhagen"
 modalname = "copenhagen"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "beige"
 +++

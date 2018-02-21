@@ -2,7 +2,7 @@
 title = "cristalita blue"
 modalname = "cristalita_blue"
 stonetype = "marble"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "blue"
 +++

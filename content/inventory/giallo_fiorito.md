@@ -2,7 +2,7 @@
 title = "giallo fiorito"
 modalname = "giallo_fiorito"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "yellow"
 +++

@@ -2,7 +2,7 @@
 title = "desert brown"
 modalname = "desert_brown"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

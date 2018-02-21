@@ -2,8 +2,7 @@
 title = "coffee brown"
 modalname = "coffee_brown"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

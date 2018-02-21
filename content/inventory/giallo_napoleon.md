@@ -2,8 +2,7 @@
 title = "giallo napoleon"
 modalname = "giallo_napoleon"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

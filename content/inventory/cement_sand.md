@@ -2,8 +2,8 @@
 title = "cement sand"
 modalname = "cement_sand"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-color = ""
+color = "gray"
 brands = ["teltos"]
 +++

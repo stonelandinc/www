@@ -2,8 +2,8 @@
 title = "capri white"
 modalname = "capri_white"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-draft = "True"
-color = ""
+color = "beige"
+brands = ["teltos"]
 +++

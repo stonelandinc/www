@@ -2,7 +2,7 @@
 title = "golden beach"
 modalname = "golden_beach"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

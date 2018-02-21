@@ -2,8 +2,8 @@
 title = "grigio antracite"
 modalname = "grigio_antracite"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-draft = "True"
-color = ""
+color = "gray"
+brands = ["teltos"]
 +++

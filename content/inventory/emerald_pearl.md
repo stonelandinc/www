@@ -2,7 +2,7 @@
 title = "emerald pearl"
 modalname = "emerald_pearl"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "green"
 +++

@@ -2,7 +2,7 @@
 title = "grigio monet"
 modalname = "grigio_monet"
 stonetype = "dolomite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "gray"
 +++

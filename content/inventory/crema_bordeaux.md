@@ -2,8 +2,7 @@
 title = "crema bordeaux"
 modalname = "crema_bordeaux"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

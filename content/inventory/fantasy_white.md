@@ -2,7 +2,7 @@
 title = "fantasy white"
 modalname = "fantasy_white"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "white"
 +++

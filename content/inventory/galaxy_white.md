@@ -2,7 +2,7 @@
 title = "galaxy white"
 modalname = "galaxy_white"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

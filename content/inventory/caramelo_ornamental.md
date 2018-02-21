@@ -2,7 +2,7 @@
 title = "caramelo ornamental"
 modalname = "caramelo_ornamental"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

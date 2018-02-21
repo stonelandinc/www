@@ -2,8 +2,7 @@
 title = "delicatus cream"
 modalname = "delicatus_cream"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "beige"
 +++

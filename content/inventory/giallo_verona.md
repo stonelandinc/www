@@ -2,8 +2,7 @@
 title = "giallo verona"
 modalname = "giallo_verona"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

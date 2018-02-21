@@ -2,8 +2,7 @@
 title = "cygnus"
 modalname = "cygnus"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

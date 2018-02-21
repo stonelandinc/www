@@ -2,7 +2,7 @@
 title = "giallo west"
 modalname = "giallo_west"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

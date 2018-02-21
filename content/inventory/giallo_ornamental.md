@@ -2,7 +2,7 @@
 title = "giallo ornamental"
 modalname = "giallo_ornamental"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

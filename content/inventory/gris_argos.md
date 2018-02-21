@@ -2,7 +2,7 @@
 title = "gris argos"
 modalname = "gris_argos"
 stonetype = "granite"
-origin = ""
+origin = "spain"
 description = ""
-color = ""
+color = "gray"
 +++

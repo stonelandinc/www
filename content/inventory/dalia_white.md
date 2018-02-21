@@ -2,8 +2,7 @@
 title = "dalia white"
 modalname = "dalia_white"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

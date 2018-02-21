@@ -2,7 +2,7 @@
 title = "fiesta gold"
 modalname = "fiesta_gold"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

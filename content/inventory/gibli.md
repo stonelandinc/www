@@ -2,7 +2,7 @@
 title = "gibli"
 modalname = "gibli"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "white"
 +++

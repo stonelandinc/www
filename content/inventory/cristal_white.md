@@ -2,8 +2,8 @@
 title = "cristal white"
 modalname = "cristal_white"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-color = ""
+color = "white"
 brands = ["teltos"]
 +++

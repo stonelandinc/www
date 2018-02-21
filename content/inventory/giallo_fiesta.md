@@ -2,7 +2,7 @@
 title = "giallo fiesta"
 modalname = "giallo_fiesta"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "beige"
 +++

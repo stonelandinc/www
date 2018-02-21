@@ -2,7 +2,7 @@
 title = "carnival"
 modalname = "carnival"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

@@ -2,7 +2,7 @@
 title = "ganashe"
 modalname = "ganashe"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "gray"
 +++

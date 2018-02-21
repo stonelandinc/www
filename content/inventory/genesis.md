@@ -2,8 +2,7 @@
 title = "genesis"
 modalname = "genesis"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "yellow"
 +++

@@ -2,8 +2,7 @@
 title = "delicatus"
 modalname = "delicatus"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++
