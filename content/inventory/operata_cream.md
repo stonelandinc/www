@@ -2,8 +2,7 @@
 title = "operata cream"
 modalname = "operata_cream"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "yellow"
 +++

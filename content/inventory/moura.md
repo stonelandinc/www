@@ -2,7 +2,7 @@
 title = "moura"
 modalname = "moura"
 stonetype = "marble"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

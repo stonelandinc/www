@@ -2,8 +2,8 @@
 title = "landscape"
 modalname = "landscape"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-draft = "True"
-color = ""
+color = "beige"
+brands = ["teltos"]
 +++

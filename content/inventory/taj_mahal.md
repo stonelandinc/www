@@ -2,8 +2,7 @@
 title = "taj mahal"
 modalname = "taj_mahal"
 stonetype = "quartzite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "beige"
 +++

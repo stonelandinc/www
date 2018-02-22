@@ -2,7 +2,7 @@
 title = "juparana bahamas"
 modalname = "juparana_bahamas"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "gray"
 +++

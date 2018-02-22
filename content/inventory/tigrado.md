@@ -2,7 +2,7 @@
 title = "tigrado"
 modalname = "tigrado"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "black"
 +++

@@ -2,8 +2,7 @@
 title = "piracema white"
 modalname = "piracema_white"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "gray"
 +++

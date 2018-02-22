@@ -2,7 +2,7 @@
 title = "tephra"
 modalname = "tephra"
 stonetype = "dolomite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "gray"
 +++

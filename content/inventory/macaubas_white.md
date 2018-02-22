@@ -2,8 +2,7 @@
 title = "macaubas white"
 modalname = "macaubas_white"
 stonetype = "quartzite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

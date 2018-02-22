@@ -2,8 +2,7 @@
 title = "sucuri"
 modalname = "sucuri"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

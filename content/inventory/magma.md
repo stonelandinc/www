@@ -2,8 +2,7 @@
 title = "magma"
 modalname = "magma"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "yellow"
 +++

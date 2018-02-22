@@ -2,8 +2,7 @@
 title = "monte cristo"
 modalname = "monte_cristo"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

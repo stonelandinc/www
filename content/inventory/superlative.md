@@ -2,8 +2,7 @@
 title = "superlative"
 modalname = "superlative"
 stonetype = "quartzite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

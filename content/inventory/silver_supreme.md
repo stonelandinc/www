@@ -2,7 +2,7 @@
 title = "silver supreme"
 modalname = "silver_supreme"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "gray"
 +++

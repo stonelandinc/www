@@ -2,8 +2,7 @@
 title = "platinum nuvolato"
 modalname = "platinum_nuvolato"
 stonetype = "dolomite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

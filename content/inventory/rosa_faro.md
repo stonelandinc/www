@@ -2,8 +2,7 @@
 title = "rosa faro"
 modalname = "rosa_faro"
 stonetype = "granite"
-origin = ""
+origin = "spain"
 description = ""
-draft = "True"
-color = ""
+color = "pink"
 +++

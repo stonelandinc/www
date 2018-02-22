@@ -2,8 +2,7 @@
 title = "kalahari"
 modalname = "kalahari"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "gray"
 +++

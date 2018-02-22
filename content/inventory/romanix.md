@@ -2,7 +2,7 @@
 title = "romanix"
 modalname = "romanix"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

@@ -2,7 +2,7 @@
 title = "platinum white"
 modalname = "platinum_white"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

@@ -2,8 +2,7 @@
 title = "juparana persa"
 modalname = "juparana_persa"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

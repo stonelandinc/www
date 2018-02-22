@@ -2,8 +2,7 @@
 title = "shadow storm"
 modalname = "shadow_storm"
 stonetype = "marble"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

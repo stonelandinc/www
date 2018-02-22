@@ -2,8 +2,7 @@
 title = "nevasca"
 modalname = "nevasca"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

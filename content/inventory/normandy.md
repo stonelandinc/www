@@ -2,7 +2,7 @@
 title = "normandy"
 modalname = "normandy"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

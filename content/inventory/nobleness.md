@@ -2,8 +2,7 @@
 title = "nobleness"
 modalname = "nobleness"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

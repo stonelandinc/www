@@ -2,7 +2,7 @@
 title = "marron cohiba"
 modalname = "marron_cohiba"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "brown"
 +++

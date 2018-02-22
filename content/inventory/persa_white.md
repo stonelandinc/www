@@ -2,8 +2,7 @@
 title = "persa white"
 modalname = "persa_white"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

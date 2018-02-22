@@ -2,8 +2,7 @@
 title = "labrador antique"
 modalname = "labrador_antique"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

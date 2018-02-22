@@ -2,7 +2,7 @@
 title = "mandala"
 modalname = "mandala"
 stonetype = "marble"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "gray"
 +++

@@ -2,8 +2,7 @@
 title = "juparana casablanca"
 modalname = "juparana_casablanca"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "yellow"
 +++

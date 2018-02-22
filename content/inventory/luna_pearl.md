@@ -2,7 +2,7 @@
 title = "luna pearl"
 modalname = "luna_pearl"
 stonetype = "granite"
-origin = ""
+origin = "china"
 description = ""
-color = ""
+color = "gray"
 +++

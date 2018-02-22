@@ -2,8 +2,7 @@
 title = "solarius"
 modalname = "solarius"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "yellow"
 +++

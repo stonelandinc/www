@@ -2,8 +2,7 @@
 title = "pretoria"
 modalname = "pretoria"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "black"
 +++

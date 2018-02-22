@@ -2,7 +2,7 @@
 title = "nilo river"
 modalname = "nilo_river"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

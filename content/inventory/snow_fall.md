@@ -2,7 +2,7 @@
 title = "snow fall"
 modalname = "snow_fall"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

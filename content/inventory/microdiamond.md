@@ -2,7 +2,7 @@
 title = "microdiamond"
 modalname = "microdiamond"
 stonetype = "granite"
-origin = ""
+origin = "spain"
 description = ""
-color = ""
+color = "gray"
 +++

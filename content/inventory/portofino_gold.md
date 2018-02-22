@@ -2,7 +2,7 @@
 title = "portofino gold"
 modalname = "portofino_gold"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "yellow"
 +++

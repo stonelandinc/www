@@ -2,7 +2,7 @@
 title = "millennium cream"
 modalname = "millennium_cream"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "yellow"
 +++

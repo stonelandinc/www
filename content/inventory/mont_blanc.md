@@ -2,8 +2,7 @@
 title = "mont blanc"
 modalname = "mont_blanc"
 stonetype = "marble"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

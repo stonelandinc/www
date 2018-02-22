@@ -1,8 +1,8 @@
 +++
 title = "salinas white"
 modalname = "salinas_white"
-origin = ""
+origin = "brazil"
 description = ""
 stonetype = "granite"
-color = ""
+color = "white"
 +++

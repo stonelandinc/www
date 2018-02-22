@@ -2,8 +2,7 @@
 title = "silver cloud"
 modalname = "silver_cloud"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

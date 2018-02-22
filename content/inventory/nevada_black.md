@@ -2,8 +2,7 @@
 title = "nevada black"
 modalname = "nevada_black"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "black"
 +++

@@ -2,8 +2,7 @@
 title = "new alaska white"
 modalname = "new_alaska_white"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

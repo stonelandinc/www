@@ -2,8 +2,8 @@
 title = "montclair"
 modalname = "montclair"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-draft = "True"
-color = ""
+color = "white"
+brands = ["teltos"]
 +++

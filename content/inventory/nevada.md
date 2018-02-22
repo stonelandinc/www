@@ -4,5 +4,5 @@ modalname = "nevada"
 stonetype = "granite"
 origin = "spain"
 description = ""
-color = ""
+color = "white"
 +++

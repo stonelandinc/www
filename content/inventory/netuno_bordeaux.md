@@ -2,8 +2,7 @@
 title = "netuno bordeaux"
 modalname = "netuno_bordeaux"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

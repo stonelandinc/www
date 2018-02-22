@@ -2,8 +2,7 @@
 title = "rocky mountain"
 modalname = "rocky_mountain"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

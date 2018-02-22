@@ -2,7 +2,7 @@
 title = "silver pearl"
 modalname = "silver_pearl"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "gray"
 +++

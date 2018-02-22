@@ -2,7 +2,7 @@
 title = "star beach"
 modalname = "star_beach"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

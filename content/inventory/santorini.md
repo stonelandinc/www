@@ -2,8 +2,8 @@
 title = "santorini"
 modalname = "santorini"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-color = ""
+color = "white"
 brands = ["teltos"]
 +++

@@ -1,8 +1,8 @@
 +++
 title = "river white"
 modalname = "river_white"
-origin = ""
+origin = "india"
 description = ""
 stonetype = "granite"
-color = ""
+color = "white"
 +++

@@ -2,8 +2,7 @@
 title = "pegasus"
 modalname = "pegasus"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

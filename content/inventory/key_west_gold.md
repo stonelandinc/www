@@ -2,8 +2,7 @@
 title = "key west gold"
 modalname = "key_west_gold"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

@@ -2,7 +2,7 @@
 title = "typhoon bordeaux"
 modalname = "typhoon_bordeaux"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "beige"
 +++

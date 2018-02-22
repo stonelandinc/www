@@ -2,8 +2,7 @@
 title = "san mamede"
 modalname = "san_mamede"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "beige"
 +++

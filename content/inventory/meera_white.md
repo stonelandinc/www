@@ -2,7 +2,7 @@
 title = "meera white"
 modalname = "meera_white"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "white"
 +++

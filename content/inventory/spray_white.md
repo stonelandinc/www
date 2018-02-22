@@ -2,7 +2,7 @@
 title = "spray white"
 modalname = "spray_white"
 stonetype = "granite"
-origin = ""
+origin = "china"
 description = ""
-color = ""
+color = "gray"
 +++

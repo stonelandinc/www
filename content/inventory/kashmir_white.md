@@ -2,7 +2,7 @@
 title = "kashmir white"
 modalname = "kashmir_white"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "white"
 +++

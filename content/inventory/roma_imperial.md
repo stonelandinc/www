@@ -1,8 +1,8 @@
 +++
 title = "roma imperial"
 modalname = "roma_imperial"
-origin = ""
+origin = "brazil"
 description = ""
 stonetype = "granite"
-color = ""
+color = "yellow"
 +++

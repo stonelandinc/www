@@ -2,7 +2,7 @@
 title = "uba tuba"
 modalname = "uba_tuba"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "green"
 +++

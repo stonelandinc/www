@@ -2,8 +2,7 @@
 title = "ocean pearl"
 modalname = "ocean_pearl"
 stonetype = "quartzite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "gray"
 +++

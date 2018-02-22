@@ -2,7 +2,7 @@
 title = "santa cecilia light"
 modalname = "santa_cecilia_light"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "beige"
 +++

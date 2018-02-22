@@ -2,8 +2,7 @@
 title = "spanish star"
 modalname = "spanish_star"
 stonetype = "granite"
-origin = ""
+origin = "spain"
 description = ""
-draft = "True"
-color = ""
+color = "beige"
 +++

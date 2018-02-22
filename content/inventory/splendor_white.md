@@ -2,7 +2,7 @@
 title = "splendor white"
 modalname = "splendor_white"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

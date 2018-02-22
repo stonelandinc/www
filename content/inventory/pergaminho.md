@@ -2,8 +2,7 @@
 title = "pergaminho"
 modalname = "pergaminho"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

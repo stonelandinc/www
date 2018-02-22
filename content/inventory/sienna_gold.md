@@ -2,8 +2,7 @@
 title = "sienna gold"
 modalname = "sienna_gold"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++

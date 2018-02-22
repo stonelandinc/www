@@ -2,7 +2,7 @@
 title = "lorena white"
 modalname = "lorena_white"
 stonetype = "marble"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

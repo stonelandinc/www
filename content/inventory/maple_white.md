@@ -2,8 +2,8 @@
 title = "maple white"
 modalname = "maple_white"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-draft = "True"
-color = ""
+color = "white"
+brands = ["teltos"]
 +++

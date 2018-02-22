@@ -2,7 +2,7 @@
 title = "mont blue"
 modalname = "mont_blue"
 stonetype = "marble"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "gray"
 +++

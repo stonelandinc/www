@@ -2,7 +2,7 @@
 title = "santa cecilia amber"
 modalname = "santa_cecilia_amber"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "beige"
 +++

@@ -1,9 +1,8 @@
 +++
 title = "super white"
 modalname = "super_white"
-stonetype = "quartz"
-origin = ""
+stonetype = "quartzite"
+origin = "brazil"
 description = ""
-color = ""
-brands = ["teltos"]
+color = "white"
 +++

@@ -2,8 +2,8 @@
 title = "marengo"
 modalname = "marengo"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-draft = "True"
-color = ""
+color = "gray"
+brands = ["teltos"]
 +++

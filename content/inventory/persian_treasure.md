@@ -2,7 +2,7 @@
 title = "persian treasure"
 modalname = "persian_treasure"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

@@ -2,7 +2,7 @@
 title = "lennon"
 modalname = "lennon"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "brown"
 +++

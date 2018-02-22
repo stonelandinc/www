@@ -2,7 +2,7 @@
 title = "sienna beige"
 modalname = "sienna_beige"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "beige"
 +++

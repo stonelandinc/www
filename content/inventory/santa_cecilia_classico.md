@@ -2,8 +2,7 @@
 title = "santa cecilia classico"
 modalname = "santa_cecilia_classico"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "brown"
 +++
