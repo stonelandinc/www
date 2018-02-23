@@ -3,6 +3,6 @@ title = "kashmir cream"
 modalname = "kashmir_cream"
 stonetype = "granite"
 origin = "india"
-description = ""
+description = "Kashmir Cream is a beautiful white granite from India. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Kashmir Cream's pictures or order a sample."
 color = "white"
 +++

@@ -3,6 +3,6 @@ title = "golden crystal"
 modalname = "golden_crystal"
 stonetype = "granite"
 origin = "brazil"
-description = ""
+description = "Golden Crystal is a beautiful brown granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Golden Crystal's pictures or order a sample."
 color = "brown"
 +++

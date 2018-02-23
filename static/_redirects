@@ -1,9 +1,12 @@
 # Redirect with a 301
 /products/                      /inventory/       301
 /products/*                     /inventory/       301
+/viewgallery.php                /inventory/       301
+/teltos-quartz/                 /quartz/teltos/   301
 
 # Redirect with a 302
 /quartz/                        /quartz/teltos/   302
+
 
 
 # Redirect with a 302
@@ -14,3 +17,5 @@
 
 # Show a custom 404 for this path
 #/ecommerce    /store-closed  404
+
+

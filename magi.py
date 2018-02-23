@@ -21,6 +21,11 @@ COLOR_CONTENT = '''+++
 title = "{0}"
 +++
 '''
+DESCRIPTION = "{0} is a beautiful {1} {2} from {3}. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out {0}'s pictures or order a sample."
+
+DESCRIPTION_QUARTZ = "{0} is a premium {1} quartz manufactured by Teltos. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out {0}'s pictures or order a sample."
+
+
 
 class MDInventoryFile(object):
 
@@ -132,6 +137,17 @@ class XLSInventory(object):
 ####################
 # Internal functions
 ####################
+    
+def _add_description(name):
+    fn = MDInventoryFile(name)
+    if "brands" in fn.frontmatter:
+        description = DESCRIPTION_QUARTZ.format(fn.frontmatter['title'].title(), fn.frontmatter['color'])
+    else:
+        description = DESCRIPTION.format(fn.frontmatter['title'].title(), fn.frontmatter['color'], fn.frontmatter['stonetype'], fn.frontmatter['origin'].title())
+
+    fn.add_key("description", description)
+    
+    return description
 
 # returns all inventory files in content/inventory
 def _discover_mdfiles(without_file_extension=False):
@@ -278,6 +294,7 @@ def ni(xls_file, output):
     click.echo("", file=output)
     for r in sorted(res['need_investigation']):
         click.echo(r, file=output)
+
 
 
 if __name__ == "__main__":
