@@ -2,7 +2,7 @@
 title = "verde brown"
 modalname = "verde_brown"
 stonetype = "granite"
-origin = ""
+origin = "china"
 description = ""
-color = ""
+color = "brown"
 +++

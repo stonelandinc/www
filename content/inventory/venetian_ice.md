@@ -2,7 +2,7 @@
 title = "venetian ice"
 modalname = "venetian_ice"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "gray"
 +++

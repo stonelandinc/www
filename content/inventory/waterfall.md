@@ -2,7 +2,7 @@
 title = "waterfall"
 modalname = "waterfall"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "gray"
 +++

@@ -2,8 +2,7 @@
 title = "venetian gold"
 modalname = "venetian_gold"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "yellow"
 +++

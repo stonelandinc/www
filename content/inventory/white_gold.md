@@ -2,8 +2,7 @@
 title = "white gold"
 modalname = "white_gold"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "beige"
 +++

@@ -2,7 +2,7 @@
 title = "valle nevado"
 modalname = "valle_nevado"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

@@ -2,8 +2,7 @@
 title = "white tropical"
 modalname = "white_tropical"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "beige"
 +++

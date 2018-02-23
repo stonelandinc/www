@@ -2,8 +2,7 @@
 title = "white rose"
 modalname = "white_rose"
 stonetype = "granite"
-origin = ""
+origin = "spain"
 description = ""
-draft = "True"
-color = ""
+color = "pink"
 +++

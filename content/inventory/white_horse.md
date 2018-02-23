@@ -2,7 +2,7 @@
 title = "white horse"
 modalname = "white_horse"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

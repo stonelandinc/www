@@ -2,8 +2,7 @@
 title = "white tulum"
 modalname = "white_tulum"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

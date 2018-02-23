@@ -2,7 +2,7 @@
 title = "wild honey"
 modalname = "wild_honey"
 stonetype = "granite"
-origin = ""
+origin = "spain"
 description = ""
-color = ""
+color = "yellow"
 +++

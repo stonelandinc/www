@@ -2,7 +2,7 @@
 title = "white ornamental"
 modalname = "white_ornamental"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

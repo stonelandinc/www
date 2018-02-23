@@ -2,8 +2,7 @@
 title = "winter white"
 modalname = "winter_white"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "white"
 +++

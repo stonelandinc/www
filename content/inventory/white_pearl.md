@@ -2,8 +2,8 @@
 title = "white pearl"
 modalname = "white_pearl"
 stonetype = "quartz"
-origin = ""
+origin = "china"
 description = ""
-color = ""
+color = "white"
 brands = ["teltos"]
 +++

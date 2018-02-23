@@ -2,7 +2,7 @@
 title = "venetian pearl"
 modalname = "venetian_pearl"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

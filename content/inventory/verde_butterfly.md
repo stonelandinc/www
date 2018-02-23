@@ -2,7 +2,7 @@
 title = "verde butterfly"
 modalname = "verde_butterfly"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "green"
 +++

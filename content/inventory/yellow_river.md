@@ -2,8 +2,7 @@
 title = "yellow river"
 modalname = "yellow_river"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "yellow"
 +++

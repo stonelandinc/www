@@ -2,7 +2,7 @@
 title = "white ravine"
 modalname = "white_ravine"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-color = ""
+color = "white"
 +++

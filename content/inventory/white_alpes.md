@@ -2,7 +2,7 @@
 title = "white alpes"
 modalname = "white_alpes"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "white"
 +++

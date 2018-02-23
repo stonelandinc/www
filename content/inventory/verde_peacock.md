@@ -2,8 +2,7 @@
 title = "verde peacock"
 modalname = "verde_peacock"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-draft = "True"
-color = ""
+color = "green"
 +++

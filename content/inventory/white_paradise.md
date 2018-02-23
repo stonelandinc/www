@@ -2,7 +2,7 @@
 title = "white paradise"
 modalname = "white_paradise"
 stonetype = "granite"
-origin = ""
+origin = "brazil"
 description = ""
-color = ""
+color = "gray"
 +++

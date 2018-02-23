@@ -2,8 +2,7 @@
 title = "volga blue"
 modalname = "volga_blue"
 stonetype = "granite"
-origin = ""
+origin = "india"
 description = ""
-draft = "True"
-color = ""
+color = "blue"
 +++
