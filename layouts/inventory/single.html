@@ -4,7 +4,6 @@
   <head>
   {{ partial "head.html" . }}
   {{ partial "fbpixel.html" . }}
-  {{ partial "tawk.html" . }}
   </head>
 
   
@@ -22,15 +21,15 @@
     <div class="row">
     <div class="col-lg-12 bumpdowncenter">
       <h1><strong>{{ title .Title }} | {{ range .Params.brands }} {{ title . }} {{ end }}{{ title .Params.Stonetype }}</strong></h1>
-      <br>
-      <h4><a href="{{ .Site.BaseURL }}inventory"><--Back to Inventory</a></h4>
+      <a href="{{ .Site.BaseURL }}inventory" class="btn btn-primary" style="margin: 15px;">Back to Inventory</a>
+        <div class="sharethis-inline-share-buttons"></div>
     </div>
     </div>
 
 
     <div class="row">
-    <div class="col-lg-12">
-    <div class="rslides_container" style="margin-bottom:50px;">   
+    <div class="col-lg-8">
+    <div class="rslides_container" style="margin-bottom:50px; margin-left: 25px;">   
       <ul class="rslides large-btns">
         {{ $color := .Params.Modalname }}
         {{ $alttitle := printf "%s%s%s" (title .Title) " " (title .Params.Stonetype) }}
@@ -51,12 +50,24 @@
       </ul>
 
     </div>  
-    <div class="bumpdowncenter">
-    {{ partial "social.html" . }}
-  </div>
+      <div class="bumpdowncenter">
+        {{ partial "sharethis.html" . }}
+      </div>
     </div>
+    <div class="col-lg-4">
+      <div class="container-fluid">
+        <ul class="list-group">
+        <li class="list-group-item"><i class="fa fa-globe fa-3x" aria-hidden="true"></i> Origin: {{ title .Params.Origin }}</li>
+        <li class="list-group-item"><i class="fa fa-paint-brush fa-3x" aria-hidden="true"></i> Primary Color: {{ title .Params.Color }}</li>
+        
+      </ul>
+      </div>
 
     </div>
+ 
+
+    </div>
+
 
   </div>
   </div>
