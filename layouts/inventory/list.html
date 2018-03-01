@@ -18,7 +18,7 @@
       <div id="content" class="site-content">
         <div class="container">
       
-          <div class="row">
+          <div class="row justify-content-center" style="margin-top: 45px;">
             <div class="col-lg-4 col-lg-offset-4 searchbar">
               <input class="search form-control fuzzy-search" type="text" placeholder="Search" />
             </div>
@@ -26,13 +26,14 @@
        
        
             <div class="container">
-              <div class="list">
-
-            {{ range .Data.Pages }}
+              
+              <div class="row text-center list">
+              
+                {{ range .Data.Pages }}
       
-              {{ partial "color.html" . }}
+                  {{ partial "color.html" . }}
       
-            {{ end }}
+                {{ end }}
 
             <script>
                 var options = {
@@ -42,7 +43,7 @@
               </script>
               </div>
               
-
+              
             </div>
         
         

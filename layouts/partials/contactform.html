@@ -1,7 +1,8 @@
 <div class="col-lg-6">
-  <div class="panel panel-primary" style="min-height: 551px;">
-    <div class="panel-heading"><h3>Send Us a Note</h3></div>
-    <div class="panel-body">
+  <div class="card" style="min-height: 730px; margin-bottom: 10px;">
+    <div class="card-body">
+      <div class="card-header" style="margin-bottom: 50px;"><div class="card-title"><h3>Send Us a Note</h3></div></div>
+   
 
     <form method="POST" action="https://formspree.io/welcome@stonelandinc.com">
 
@@ -10,26 +11,20 @@
       <input type="hidden" name="_format" value="plain" />
       <input type="text" name="_gotcha" style="display:none" />
 
-    <div class="row">
-      <span class="text-left">I am a:</span>
-      <div class="radio-inline">
-        <label><input type="radio" name="I am a" value="Homeowner" checked="checked">Homeowner</label>
-      </div>
+    <div class="row justify-content-center">
+      <span class="text-left">I am a:&nbsp&nbsp&nbsp&nbsp</span>
+      
+      <div class="radio-inline"><label><input type="radio" name="I am a" value="Homeowner" checked="checked">&nbspHomeowner&nbsp&nbsp&nbsp&nbsp</label></div>
 
-      <div class="radio-inline">
-        <label><input type="radio" name="I am a" value="Fabricator">Fabricator</label>
-      </div>
+      <div class="radio-inline"><label><input type="radio" name="I am a" value="Fabricator">&nbspFabricator&nbsp&nbsp&nbsp&nbsp</label></div>
 
-      <div class="radio-inline">
-        <label><input type="radio" name="I am a" value="Supplier">Supplier</label>
-      </div> 
+      <div class="radio-inline"><label><input type="radio" name="I am a" value="Supplier">&nbspSupplier&nbsp&nbsp&nbsp&nbsp</label></div> 
 
-      <div class="radio-inline">
-        <label><input type="radio" name="I am a" value="Other">Other</label>
-      </div>
+      <div class="radio-inline"><label><input type="radio" name="I am a" value="Other">&nbspOther</label></div>
+
     </div>
       
-    <div class="row">
+    <div class="row justify-content-center">
       <div class="form-group col-sm-offset-1 col-sm-5">
         <label for="fname"></label>
         <input type="text" class="form-control" id="fname" name="first_name" required="required" placeholder="First Name*">
@@ -42,7 +37,7 @@
     </div>
 
       
-    <div class="row">
+    <div class="row justify-content-center">
       <div class="form-group col-sm-offset-1 col-sm-10">
         <label for="email"></label>
         <input type="email" class="form-control" id="email" name="email" required="required" placeholder="Email*">
@@ -50,7 +45,7 @@
     </div>
     
     
-    <div class="row">
+    <div class="row justify-content-center">
       <div class="form-group col-sm-offset-1 col-sm-10">
         <label for="name"></label>
         <textarea name="message" id="message" class="form-control" rows="5" required="required"
@@ -60,26 +55,26 @@
     
     <br>
 
-    <div class="row">
-      <span class="text-left">Send to: </span>
+    <div class="row justify-content-center" style="padding-top: 15px;">
+      <span class="text-left">Send to:&nbsp&nbsp&nbsp</span>
       
       <div class="radio-inline">
-        <label><input type="radio" name="sendto" checked="checked" value="St. Louis, MO">St. Louis, MO</label>
+        <label><input type="radio" name="sendto" checked="checked" value="St. Louis, MO">&nbspSt. Louis, MO&nbsp&nbsp&nbsp&nbsp</label>
       </div>
 
       <div class="radio-inline">
-        <label><input type="radio" name="sendto" value="Nixa, MO">Nixa, MO (Ozark)</label>
+        <label><input type="radio" name="sendto" value="Nixa, MO">&nbspNixa, MO (Ozark)&nbsp&nbsp&nbsp&nbsp</label>
       </div>
 
       <div class="radio-inline">
-        <label><input type="radio" name="sendto" value="Iowa City, IA">Iowa City, IA</label>
+        <label><input type="radio" name="sendto" value="Iowa City, IA">&nbspIowa City, IA</label>
       </div> 
     </div>
 
     <br>
 
-    <div class="row">
-      <button type="submit" class="btn btn-default">Submit</button>
+    <div class="row justify-content-center" style="padding-top: 30px;">
+      <button type="submit" class="btn-lg btn-primary">Submit</button>
     </div>
   
   </form>

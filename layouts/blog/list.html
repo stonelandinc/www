@@ -20,24 +20,17 @@
     <div class="row">
       <!--SHOWCASE LATEST 5 POSTS ONLY-->
       {{ range first 5 .Data.Pages }}
-      <div class="panel panel-primary">
-        <div class="panel-body">
+      <div class="card" style="margin-bottom: 20px;">
+        <div class="card-body">
     
-          <div class="col-md-4">
-           <a href="{{ .Permalink }}"><img class="img-responsive" src="{{ .Site.BaseURL }}{{ .Params.Img }}"/></a>
+          <div class="row">
+            <div class="col-5"><a href="{{ .Permalink }}"><img style="border-radius:5px;" class="img-fluid" src="{{ .Site.BaseURL }}{{ .Params.Img }}"/></a></div>         
+          
+            <div class="col-7"><a href="{{ .Permalink }}"><h3>{{ .Title }}</h3></a>{{ .Summary }}</div>          
           </div>
-          <div class="col-md-8">
-            <a href="{{ .Permalink }}"><h3>{{ .Title }}</h3></a>
-            <br>
-            {{ .Summary }}
-          </div>
-        </div>
       </div>
-
-      {{ end }} 
-    
     </div>
-
+ {{ end }}
   </div>
 
 

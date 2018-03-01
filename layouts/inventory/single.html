@@ -30,7 +30,7 @@
     <div class="row">
     <div class="col-lg-8">
     <div class="rslides_container" style="margin-bottom:50px; margin-left: 25px;">   
-      <ul class="rslides large-btns">
+      <ul class="rslides transparent-btns">
         {{ $color := .Params.Modalname }}
         {{ $alttitle := printf "%s%s%s" (title .Title) " " (title .Params.Stonetype) }}
         {{ $urlPre := "https://i.stoneapi.org/f031e8dfe56dfc59ad76ad9877ff7ef7/" }}
@@ -38,7 +38,7 @@
         {{ range $index, $element := first 5 $data.images }}
           {{ if ne $element "1_thumbnail.jpg" }}
           <li><img 
-            class="img-responsive" 
+            class="img-fluid" 
             style="max-height: 600px;" 
             src="{{ $urlPre }}{{ $color }}/{{ $element }}" 
             alt="Stoneland carries {{ $alttitle }}!"
@@ -57,16 +57,15 @@
     <div class="col-lg-4">
       <div class="container-fluid">
         <ul class="list-group">
-        <li class="list-group-item"><i class="fa fa-globe fa-3x" aria-hidden="true"></i> Origin: {{ title .Params.Origin }}</li>
-        <li class="list-group-item"><i class="fa fa-paint-brush fa-3x" aria-hidden="true"></i> Primary Color: {{ title .Params.Color }}</li>
-        
+        <li class="list-group-item"><i class="fa fa-globe fa-2x" aria-hidden="true"></i> Origin: {{ title .Params.Origin }}</li>
+        <li class="list-group-item"><i class="fa fa-paint-brush fa-2x" aria-hidden="true"></i> Primary Color: {{ title .Params.Color }}</li>
       </ul>
       </div>
 
     </div>
- 
+  </div>
 
-    </div>
+
 
 
   </div>

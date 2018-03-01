@@ -19,20 +19,19 @@
     <div id="content">
       <div class="container">
 
+        
+          <img class="img-fluid" id="teamphoto" src="{{ .Site.Params.Team.Url }}" />
+        
+    
         <div class="row">
-          <img class="img-responsive" id="teamphoto" src="{{ .Site.Params.Team.Url }}" />
-        </div>
-    
-    
-        <div class="row row-centered">
-          <div class="panel panel-primary">
-            <div class="panel-body">
+          <div class="card">
+            <div class="card-body">
               {{ .Content }}
             </div>
           </div>
         </div>
 
-        <div class="row bumpdowncenter">
+        <div class="row bumpdowncenter justify-content-center">
           <h2>Team</h2>
         </div>
     

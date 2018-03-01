@@ -27,7 +27,7 @@ img = "img/social.jpg"
 
   [params.links.inventory]
     link = "/inventory/"
-    display = "Inventory"
+    display = "Catalog"
     order = "2"
 
   [params.links.blog]
@@ -49,7 +49,7 @@ img = "img/social.jpg"
 	url = "/img/full_logo.png"
 
 [params.social]
-	facebook = "https://www.facebook.com/stoneland.saintlouis"
+	facebook = "https://www.facebook.com/stonelandinc"
 	linkedin = "https://www.linkedin.com/company/stoneland-inc-"
 	twitter = "https://twitter.com/stonelandinc"
 
@@ -104,14 +104,14 @@ img = "img/social.jpg"
 
 	[params.employees.davidglee]
 		name = "David Glee"
-		title = "Iowa City"
-		linkedin = ""
+		title = "Iowa City, IA"
+		linkedin = "https://www.linkedin.com/company/stoneland-inc-"
 		order = 3
 
 
 	[params.employees.ronhagemann]
 		name = "Ron Hagemann"
-		title = "Nixa"
+		title = "Nixa, MO"
 		linkedin = "https://www.linkedin.com/in/ronald-hagemann-47b47539/"
 		order = 4
 

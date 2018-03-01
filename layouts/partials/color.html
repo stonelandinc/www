@@ -1,8 +1,8 @@
 
 <!--- ===================================== THUMBNAIL ======================================= -->
 
-<div class="col-12 col-md-4 col-sm-6">
-  <a href="{{ .Site.BaseURL }}inventory/{{ .Params.Modalname }}">
+<div class="col-lg-3 col-md-4 col-xs-6">
+  <a href="{{ .Site.BaseURL }}inventory/{{ .Params.Modalname }}" class="d-block mb-4 h-100">
     {{ $color := .Params.Modalname }}
     {{ $urlPre := "https://i.stoneapi.org/f031e8dfe56dfc59ad76ad9877ff7ef7/" }}
     {{ $jsonending := "/index.json"}}
@@ -12,7 +12,7 @@
       
         {{ if eq . "1_thumbnail.jpg" }}
       
-      <img class="b-lazy thumbnail img-responsive thumbnailcolor" src="/img/loading.gif" data-src="{{ $urlPre }}{{ $color }}/{{ . }}" alt="{{ $.Title }}" /> 
+      <img class="b-lazy img-fluid img-thumbnail thumbnailcolor" src="/img/loading.gif" data-src="{{ $urlPre }}{{ $color }}/{{ . }}" alt="{{ $.Title }}" /> 
      
       {{ end }}
     {{ end }}
