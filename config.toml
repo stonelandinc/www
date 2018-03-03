@@ -98,7 +98,7 @@ img = "img/social.jpg"
 
 	[params.employees.muthusundaram]
 		name = "Muthu Sundaram"
-		title = "VP"
+		title = "Vice President"
 		linkedin = "https://www.linkedin.com/in/muthu-sundaram-88b30912b/"
 		order = 2
 

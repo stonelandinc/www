@@ -17,16 +17,34 @@
 
       <div id="content" class="site-content">
         <div class="container">
-      
-          <div class="row justify-content-center" style="margin-top: 45px;">
-            <div class="col-lg-4 col-lg-offset-4 searchbar">
-              <input class="search form-control fuzzy-search" type="text" placeholder="Search" />
-            </div>
-          </div>
-       
+ 
        
             <div class="container">
               
+            
+              <form class="form-inline sticky-top justify-content-center" style="background-color: white;">
+                <div class="form-group form-control-sm">
+
+                  <input class="search form-control d-none d-sm-block fuzzy-search my-3 mx-2" type="search" placeholder="Search" /> 
+
+                  <select class="form-control  my-3 mx-2" id="stonetype_select">
+                    <option value="">All Types&nbsp;</option>
+                  </select>
+
+                  <select class="form-control  my-3 mx-2" id="stoneorigin_select">
+                    <option value="">All Origins&nbsp;</option>
+                  </select>
+
+                  <select class="form-control my-3 mx-2" id="stonecolor_select">
+                    <option value="">All Colors&nbsp;</option>
+
+                  </select>   
+
+                </div>
+              </form>
+            
+       
+             
               <div class="row text-center list">
               
                 {{ range .Data.Pages }}
@@ -35,14 +53,14 @@
       
                 {{ end }}
 
-            <script>
-                var options = {
-                  valueNames: [ 'name', 'stonetype' ]
-                    };
-                var inventorylist = new List('colors', options);
-              </script>
+            
+                {{ partial "filter_inventory.html" . }}
+
+
               </div>
-              
+              <script type="text/javascript">
+                
+              </script>              
               
             </div>
         
@@ -53,7 +71,9 @@
       </div>
  
     
-
+      <script type="text/javascript">
+        var LazyLoad = new LazyLoad();
+      </script>
     {{ partial "footer.html" . }}
     {{ partial "scripts.html" . }}   
 

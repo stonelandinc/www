@@ -12,19 +12,15 @@
       
         {{ if eq . "1_thumbnail.jpg" }}
       
-      <img class="b-lazy img-fluid img-thumbnail thumbnailcolor" src="/img/loading.gif" data-src="{{ $urlPre }}{{ $color }}/{{ . }}" alt="{{ $.Title }}" /> 
+      <img class="img-fluid img-thumbnail thumbnailcolor" src="/img/loading.gif" data-src="{{ $urlPre }}{{ $color }}/{{ . }}" alt="{{ $.Title }}" /> 
      
       {{ end }}
     {{ end }}
 
     <div class="caption" style="text-align: center;">
-      <p>
-        <strong class="name">{{ title .Title }}</strong> | 
-        <i class="stonetype">
-          
-
-          {{ title .Params.Stonetype }}</i>
-      </p>
+      <p><strong class="stonename">{{ title .Title }}</strong> | <i class="stonetype">{{ title .Params.Stonetype }}</i></p>
+        <p class="stoneorigin", style="display: none;">{{ title .Params.Origin }}</p>
+        <p><span class="stonecolor", style="display: none;">{{ title .Params.Color }}</p>
     </div>
   </a>
 

@@ -1,61 +1,111 @@
-<!-- NEED TO MODIFY - TAKEN FROM KETO.FM-->
-
-<script type="text/javascript">
-  var options = { valueNames: [ 'storyname', 'storystartage', 'storyweightloss', 'storytimespan', 'storymetric'] };
-  var storyList = new List('stories', options);
+<script>
+  var options = { valueNames: [ 'stonename', 'stonetype', 'stonecolor', 'stoneorigin']};
+  var inventoryList = new List('colors', options);
 
   var updateList = function(){
-    var value_age = $("#storystartage_select").val()
-    var value_weightloss = $("#storyweightloss_select").val()
-    var value_timespan = $("#storytimespan_select").val()
-    var value_metric = $("#storymetric_select").val()
-
-
-    storyList.filter(function(item) {
-      return  (_(value_weightloss).contains(item.values().storyweightloss) || !value_weightloss)
-            && (_(value_age).contains(item.values().storystartage) || !value_age)
-            && (_(value_timespan).contains(item.values().storytimespan) || !value_timespan)
-            && (_(value_metric).contains(item.values().storymetric) || !value_metric)
+    var value_stonetype = $("#stonetype_select").val()
+    var value_stoneorigin = $("#stoneorigin_select").val()
+    var value_stonecolor = $("#stonecolor_select").val()
+    
+    inventoryList.filter(function(item) {
+      return  (_(value_stonetype).contains(item.values().stonetype) || !value_stonetype)
+        && (_(value_stoneorigin).contains(item.values().stoneorigin) || !value_stoneorigin)
+        && (_(value_stonecolor).contains(item.values().stonecolor) || !value_stonecolor)
     });
   }
 
-  $(function(){
-    updateList();
+    $(function(){
+      updateList();
 
-    $("#storyweightloss_select").change(updateList);
-    $("#storystartage_select").change(updateList);
-    $("#storytimespan_select").change(updateList);
-    $("#storymetric_select").change(updateList);
+      $("#stonetype_select").change(updateList);
+      $("#stoneorigin_select").change(updateList);
+      $("#stonecolor_select").change(updateList);
+     
+
+      var all_stonetype = [];
+      var all_stoneorigin = [];
+      var all_stonecolor = [];
+     
+      _(inventoryList.items).each(function(item){
+
+        all_stonetype.push(item.values().stonetype)
+        all_stoneorigin.push(item.values().stoneorigin)
+        all_stonecolor.push(item.values().stonecolor)               
+      });
 
 
-    var all_storyweightloss = [];
-    var all_storystartage = [];
-    var all_storytimespan = [];
-    var all_storymetric = [];
+      _(all_stonetype).uniq().each(function(item){
+        if (item != ''){
+          $("#stonetype_select").append('<option value="'+item+'">'+ item +'</option>')
+          }
+      });
+      _(all_stoneorigin).uniq().each(function(item){
+        if (item != ''){
+          $("#stoneorigin_select").append('<option value="'+item+'">'+ item +'</option>')
+          }
+      });
+      _(all_stonecolor).uniq().each(function(item){
+        if (item != ''){
+        $("#stonecolor_select").append('<option value="'+item+'">'+ item +'</option>')
+        }
+      });
+      
 
-    _(storyList.items).each(function(item){
-
-      all_storyweightloss.push(item.values().storyweightloss)
-      all_storystartage.push(item.values().storystartage)
-      all_storytimespan.push(item.values().storytimespan)
-      all_storymetric.push(item.values().storymetric)
+      
     });
 
-
-    _(all_storyweightloss).uniq().each(function(item){
-      $("#storyweightloss_select").append('<option value="'+item+'">'+ item +'</option>')
+    /* SORT ALL VALUES IN EACH DROPDOWN LIST */
+    $(function() {
+    var options = $('select#stonetype_select option');
+    var arr = options.map(function(_, o) {
+        return {
+            t: $(o).text(),
+            v: o.value
+        };
+    }).get();
+    arr.sort(function(o1, o2) {
+        return o1.t > o2.t ? 1 : o1.t < o2.t ? -1 : 0;
     });
-    _(all_storystartage).uniq().each(function(item){
-      $("#storystartage_select").append('<option value="'+item+'">'+ item +'</option>')
+    options.each(function(i, o) {
+        o.value = arr[i].v;
+        $(o).text(arr[i].t);
     });
-    _(all_storytimespan).uniq().each(function(item){
-      $("#storytimespan_select").append('<option value="'+item+'">'+ item +'</option>')
-    });
-    _(all_storymetric).uniq().each(function(item){
-      $("#storymetric_select").append('<option value="'+item+'">'+ item +'</option>')
-    });
-
-
-
   });
+
+    $(function() {
+    var options = $('select#stonecolor_select option');
+    var arr = options.map(function(_, o) {
+        return {
+            t: $(o).text(),
+            v: o.value
+        };
+    }).get();
+    arr.sort(function(o1, o2) {
+        return o1.t > o2.t ? 1 : o1.t < o2.t ? -1 : 0;
+    });
+    options.each(function(i, o) {
+        o.value = arr[i].v;
+        $(o).text(arr[i].t);
+    });
+  });
+
+    $(function() {
+    var options = $('select#stoneorigin_select option');
+    var arr = options.map(function(_, o) {
+        return {
+            t: $(o).text(),
+            v: o.value
+        };
+    }).get();
+    arr.sort(function(o1, o2) {
+        return o1.t > o2.t ? 1 : o1.t < o2.t ? -1 : 0;
+    });
+    options.each(function(i, o) {
+        
+        o.value = arr[i].v;
+        $(o).text(arr[i].t);
+    });
+  });
+
 </script>
+              

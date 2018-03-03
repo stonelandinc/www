@@ -1,5 +1,5 @@
 +++
-title = "volcano_white"
+title = "volcano white"
 modalname = "volcano_white"
 stonetype = "marble"
 origin = "india"

@@ -6,7 +6,11 @@
   </head>
 
   <body>
-
+    <style>
+      body {
+        background-image: url("/img/404.jpg");
+      }
+  </style>
     {{ partial "navbar.html" . }}
 
     <div class="bumpdowncenter">
@@ -15,24 +19,20 @@
 
     <div id="content">
       <div class="container text-center">
-        <h2>Check our other parts of our site:</h2>
         <br>
         <br>
-        <a href="/inventory/" type="button" class="btn-lg btn-primary"><b>Browse Inventory</b></a>          
-                <br>
-        <br>
-        <br>
-        <a href="/blog/" type="button" class="btn-lg btn-primary"><b>Read Our Blog</b></a>
+        <a href="/inventory/" class="btn btn-lg btn-primary"><b>Browse Our Catalog</b></a>          
         <br>
         <br>
         <br>
-        <a href="/contact/" type="button" class="btn-lg btn-primary"><b>Contact Us</b></a>
+        <a href="/blog/" class="btn btn-lg btn-primary"><b>Read Our Blog</b></a>
+        <br>
+        <br>
+        <br>
+        <a href="/contact/" class="btn btn-lg btn-primary"><b>Contact Us</b></a>
 
-       
       </div>
-
     </div>
-      
    
       {{ partial "scripts.html" . }}
 </body>
