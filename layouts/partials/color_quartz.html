@@ -1,0 +1,30 @@
+
+<!--- ===================================== THUMBNAIL ======================================= -->
+
+<div class="col-lg-3 col-md-4 col-xs-6">
+  <a href="{{ .Site.BaseURL }}inventory/{{ .Params.Modalname }}" class="d-block mb-4 h-100">
+    {{ $color := .Params.Modalname }}
+    {{ $urlPre := "https://i.stoneapi.org/f031e8dfe56dfc59ad76ad9877ff7ef7/" }}
+    {{ $jsonending := "/index.json"}}
+    {{ $data := getJSON $urlPre $color }}
+
+    {{ range $data.images }}
+      
+        {{ if eq . "1_thumbnail.jpg" }}
+      
+      <img class="img-fluid img-thumbnail thumbnailcolor" src="{{ $urlPre }}{{ $color }}/{{ . }}" alt="{{ $.Title }}" /> 
+     
+      {{ end }}
+    {{ end }}
+
+    <div class="caption" style="text-align: center;">
+      <p><strong class="stonename">{{ title .Title }}</strong> | <i class="stonetype">{{ title .Params.Stonetype }}</i></p>
+        <p class="stoneorigin", style="display: none;">{{ title .Params.Origin }}</p>
+        <p><span class="stonecolor", style="display: none;">{{ title .Params.Color }}</p>
+    </div>
+  </a>
+
+</div>
+
+
+<!--- ===================================== END (THUMBNAIL) ======================================= -->
