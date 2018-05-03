@@ -1,92 +1,130 @@
 <form action="https://stonelandinc.us18.list-manage.com/subscribe/post?u=3e46891e1bfd5e86b4e289d87&amp;id=7eacfb79bd" id="visit-form" role="form" data-toggle="validator" method="post">
   <div id="smartwizard">
     
-    <ul style="text-align: center;">
-      <li style="display: inline-block;"><a href="#step-0">1. Where<br /><small>Find A Showroom</small></a></li>
-      <li style="display: inline-block;"><a href="#step-1">2. When<br /><small>Find A Date</small></a></li>
-      <li style="display: inline-block;"><a href="#step-2">3. What<br /><small>Materials Interested In?</small></a></li>
-      <li style="display: inline-block;"><a href="#step-3">4. Who<br /><small>Name, Email, Etc.</small></a></li>
-      <li style="display: inline-block;"><a href="#step-4">5. Done<br /><small>Confirmation</small></a></li>
+    <ul class="largescreen" style="text-align: center;">
+      <li style="display: inline-block;"><a href="#step-0">1. Where</a></li>
+      <li style="display: inline-block;"><a href="#step-1">2. When</a></li>
+      <li style="display: inline-block;"><a href="#step-2">3. What</a></li>
+      <li style="display: inline-block;"><a href="#step-3">4. Who</a></li>
+      <!--li style="display: inline-block;"><a href="#step-4">5. Done</a></li-->
     </ul>
-        
+  
+    <ul class="smallscreen" style="text-align: center;">
+      <li style="display: inline-block;"><a href="#step-0">#1</a></li>
+      <li style="display: inline-block;"><a href="#step-1">#2</a></li>
+      <li style="display: inline-block;"><a href="#step-2">#3</a></li>
+      <li style="display: inline-block;"><a href="#step-3">#4</a></li>
+      <!--li style="display: inline-block;"><a href="#step-4">#5</a></li-->
+    </ul>
 
     <div class="form-group">
 
       <div id="step-0" style="text-align: center;">
+        <div class="row">
+          <div class="col-lg-2"></div>
+          <div class="col-lg-8" style="text-align: center;">
+        <label for="mce-ADDRESS" style="margin-top: 15px;">Where Are You Located?</label>
 
-        <label for="autocomplete">Where Are You Located?</label>
-        <input type="text" name=LOCATION class="form-control" placeholder="e.g. Wayne Manor, Gotham City" style="text-align:center;" id="autocomplete"/>
+        <input style="margin-bottom:25px; text-align: center;" type="text" name="ADDRESS" class="form-control form-control-lg" placeholder="e.g. Wayne Manor, Gotham City" id="mce-ADDRESS"/>
       
-        <button style="display:none;" class="form-control btn btn-primary" id="address_submit" type="button" onclick="handleAddress()">Find Closest Showroom</button>
+        <button style="display:none;" class="form-control btn btn-primary" id="address_submit" type="button" onclick="handleAddress()"></button>
+      </div>
+      </div>
 
-        <!--div class="row" style="justify-content: center;"-->
-      
-        <!--div class="form-group"-->
-        <div id="showroom-select" class="row btn-group-toggle" data-toggle="buttons" style="display: none;">  
-        
-          
+        <div id="load" style="display:none;"><img src="{{ .Site.BaseURL }}img/ajax-loading.gif"/></div>
+        <div id="mce-LOCATION" class="row btn-group-toggle" data-toggle="buttons" style="display: none;">
+
           <div class="col">
-          <br/><span id="stlouis-distance"></span><br/>
-          <!--h4>St. Louis, MO</h4><br/>11631 Fairgrove Industrial Blvd.<br/> St. Louis, MO 63043-->
-          <label class="btn btn-outline-secondary" id="stlouis-showroom">
-            <input type="radio" name="options"  value="St. Louis, MO" autocomplete="off">&nbsp;&nbsp;St. Louis Showroom
-          </label>
-          <br/><span id="stlouis-directions"></span><br/>
+            <br/><span id="stlouis-distance"></span><br/>
+            <!--h4>St. Louis, MO</h4><br/>11631 Fairgrove Industrial Blvd.<br/> St. Louis, MO 63043-->
+            <label class="btn btn-outline-secondary" id="stlouis-showroom">
+              <input type="radio"  name="LOCATION" value="St. Louis, MO" autocomplete="off">&nbsp;&nbsp;St. Louis Showroom
+            </label>
           </div>
         
 
           <div class="col">
-
-          <br/><span id="ozark-distance"></span><br/>
-          <!--h4>Ozark, MO</h4><br/>2166 N Fox Hollow Dr.<br/> W Nixa, MO 65714-->
-          <label class="btn btn-outline-secondary" id="springfield-showroom">
-            <input type="radio" name="options"  value="Springfield, MO" autocomplete="off">&nbsp;&nbsp;Springfield (Ozark) Showroom
-          </label>
-          <br/><span id="ozark-directions"></span><br/>
+            <br/><span id="ozark-distance"></span><br/>
+            <!--h4>Ozark, MO</h4><br/>2166 N Fox Hollow Dr.<br/> W Nixa, MO 65714-->
+            <label class="btn btn-outline-secondary" id="springfield-showroom">
+              <input type="radio" name="LOCATION" value="Springfield, MO" autocomplete="off">&nbsp;&nbsp;Springfield (Ozark) Showroom
+            </label>
           </div>
       
 
           <div class="col">
-          <br/><span id="iowacity-distance"></span><br/>
-          <!--h4>Iowa City, IA</h4><br/>3515 Dolphin Dr.<br/> Iowa City, IA 52240-->
-          <label class="btn btn-outline-secondary" id="iowacity-showroom">
-            <input type="radio" name="options" value="Iowa City, IA" autocomplete="off">&nbsp;&nbsp;Iowa City Showroom
-          </label>
-          <br/><span id="iowacity-directions"></span><br/>
+            <br/><span id="iowacity-distance"></span><br/>
+            <!--h4>Iowa City, IA</h4><br/>3515 Dolphin Dr.<br/> Iowa City, IA 52240-->
+            <label class="btn btn-outline-secondary" id="iowacity-showroom">
+              <input type="radio" name="LOCATION" value="Iowa City, IA" autocomplete="off">&nbsp;&nbsp;Iowa City Showroom
+            </label>
+          </div>
+        </div>
+        <input type="url" value="" name="DIRECTIONS" id="mce-DIRECTIONS" class="url" style="display:none;" >
+    </div>
+
+    
+    <div id="step-1">
+      <div class="row">
+        <div class="col-lg-4"></div>
+        <div class="col-lg-4" style="text-align: center; margin-top: 15px;">
+          <label for="mce-DATETIME" style="margin-top: 15px;">When Would You Like to Visit?</label>
+          <input class="" name="DATETIME" id="mce-DATETIME" style="text-align:center; margin-bottom:25px; margin-top:25px;" >
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 15px;"><p><small>All times in CST (Central Standard Time)</small></p></div>
+    </div>
+
+
+
+    <div id="step-2">
+      <div class="row">
+        <div class="col-lg-2"></div>
+        <div class="col-lg-8" style="text-align: center;">
+          <label for="mce-INTEREST" style="margin-top: 25px;">What Colors and/or Stones Would You Like to See?</label>
+          <input type="text" placeholder="e.g. caledonia, white quartz, lighter colors, etc." class="form-control form-control-lg" id="mce-INTEREST" name="INTEREST" style="text-align: center; margin-bottom:25px; margin-top:25px;">
+        </div>
+      </div>
+    </div>
+
+
+
+    <div id="step-3">
+
+      <div class="row">
+         <div class="col-lg-2"></div>
+         <div class="col-lg-8">
+          <label for="mce-FABRICATOR" style="margin-top: 25px;">Fabricator Name (leave blank if you're not working with one)</label>
+          <input type="text" value="" name="FABRICATOR" class="form-control" id="mce-FABRICATOR">
+         </div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-2"></div>
+        <div class="col-lg-4">
+          <label for="mce-FNAME" style="margin-top: 25px;">First Name</label>
+          <input type="text" value="" name="FNAME" class="form-control" id="mce-FNAME">
+        </div>
+        <div class="col-lg-4">
+          <label for="mce-LNAME" style="margin-top: 25px;">Last Name</label>
+          <input type="text" value="" name="LNAME" class="form-control" id="mce-LNAME">
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-lg-2"></div>
+        <div class="col-lg-4">
+          <label for="mce-PHONE" style="margin-top: 25px;">Phone</label>
+          <input type="text" value="" name="PHONE" class="form-control" id="mce-PHONE">
+        </div>
+        <div class="col-lg-4">
+          <label for="mce-EMAIL" style="margin-top: 25px;">Email</label>
+          <input type="text" value="" name="EMAIL" class="required email form-control" id="mce-EMAIL">
         </div>
 
+        <div style="position: absolute; left: -5000px;" aria-hidden="true">
+          <input type="text" name="b_3e46891e1bfd5e86b4e289d87_7eacfb79bd" tabindex="-1" value="">
         </div>
-    <!--/div-->
-  </div>
-
-<!--
-    <div class="row">
-    <div class="btn-group-toggle" data-toggle="buttons">
-      
-        <label class="btn btn-outline-secondary" id="stlouis-showroom" style="margin-right, margin-left : 500px;">
-          <input type="radio" name="options"  value="St. Louis, MO" autocomplete="off">SELECT
-        </label>
-
-         <label class="btn btn-outline-secondary" id="springfield-showroom">
-          <input type="radio" name="options"  value="Springfield, MO" autocomplete="off">SELECT
-        </label>
-
-        <label class="btn btn-outline-secondary" id="iowacity-showroom">
-          <input type="radio" name="options" value="Iowa City, IA" autocomplete="off">SELECT
-        </label>
- 
-
-      <div class="final_date"></div>
-
-    </div>-->
-
-    <div id="step-1"></div>
-
-    <div id="step-2"></div>
-
-    <div id="step-3"></div>
-
-    <div id="step-4"></div>
+      </div>
 
     </div>
       
@@ -95,37 +133,12 @@
 </form>
 
 
-
 <script>
-  $(document).ready(function(){
-    $('#smartwizard').smartWizard();
-  });
-
-  var input = document.getElementById('autocomplete');
-  var autocomplete = new google.maps.places.Autocomplete(input);
-
-  google.maps.event.addDomListener(input, 'keydown', function (event) {
-    if (event.keyCode === 13) {
-      event.preventDefault();
-      $('#address_submit').click()
-    }
-  });
-
-google.maps.event.addListener(autocomplete, 'place_changed', function (event) {
-    // if (event.keyCode === 13) {
-      // event.preventDefault();
-      $('#address_submit').click()
-    // }
-  });
-
-  function handleAddress() {
-    var APIKEY = "GOOGLE_MAPS_API_KEY";
+  var APIKEY = "GOOGLE_MAPS_API_KEY";
     var STLOUIS_ADDRESS = "11631 Fairgrove Industrial Blvd. St. Louis, MO 63043";
     var OZARK_ADDRESS = "2166 N Fox Hollow Dr. W Nixa, MO 65714";
     var IOWACITY_ADDRESS = "3515 Dolphin Dr. Iowa City, IA 52240";
 
-    //var DISPLAYPICKER_EL = $("<input>").attr("style", "text-align:center;").attr("class", "datepicker form-control").attr("placeholder", "Pick a Date");
-    //var TIMEPICKER_EL = $("<input>").attr("style", "text-align:center;").attr("class", "timepicker form-control").attr("placeholder", "Pick a Time");
     var google_geoencode_url = "https://maps.googleapis.com/maps/api/geocode/json";
     var get_directions_url = "https://www.google.com/maps/dir/"
 
@@ -134,7 +147,7 @@ google.maps.event.addListener(autocomplete, 'place_changed', function (event) {
     var MAPSURL = "";
     var CLOSEST_ADDRESS = "";
     var CLOSEST_ADDRESS_MILES = "";
-
+    
     var STLOUIS_DISTANCE = "";
     var STLOUIS_MAPSURL = "";
 
@@ -144,9 +157,122 @@ google.maps.event.addListener(autocomplete, 'place_changed', function (event) {
     var IOWACITY_DISTANCE = "";
     var IOWACITY_MAPSURL = "";
 
-    var service = new google.maps.DistanceMatrixService;
-    var address = $("#autocomplete");
+    var FINAL_LOCATION = "";
+    var INSTANCE;
 
+
+  // Change Directions URL based on location picked
+  $("input[name='LOCATION']").on('click change', function(e) {
+    FINAL_LOCATION = $("input[name='LOCATION']:checked").val();
+    if (FINAL_LOCATION === "St. Louis, MO") {
+      $("#mce-DIRECTIONS").val(STLOUIS_MAPSURL);
+    } else if (FINAL_LOCATION === "Springfield, MO") {
+      $("#mce-DIRECTIONS").val(OZARK_MAPSURL);
+    } else if (FINAL_LOCATION === "Iowa City, IA") {
+      $("#mce-DIRECTIONS").val(IOWACITY_MAPSURL);
+    }  
+});
+
+  // Initialize Jquery SmartWizard
+  $(document).ready(function(){
+    $('#smartwizard').smartWizard({
+      keyNavigation: false,
+      transitionEffect: "fade",
+    });
+  });
+  
+  // Flatpickr date/time picker initialize
+  $("#mce-DATETIME").flatpickr({
+
+    minDate: "today",
+    enableTime: true,
+    altInput: true,
+    altFormat: "l, F j, Y @ h:i K" ,
+    dateFormat: "Y-m-d H:i",
+    inline: true,
+    static: true,
+    minTime: "08:00",
+    maxTime: "16:00",
+    defaultHour: "10",
+    disable: [
+      function(date) {
+        // return true to disable. Sundays disabled
+        return (date.getDay() === 0);
+      }
+    ],
+    locale: {
+        "firstDayOfWeek": 1
+      },
+    onChange: function(selectedDates, dateStr, instance) {
+      INSTANCE = instance;
+      var day_of_week = selectedDates[0].getDay();
+        if (day_of_week === 6 && FINAL_LOCATION === "St. Louis, MO") {
+          instance.config.minTime = "09:00",
+          instance.config.maxTime = "12:30",
+          instance.config.defaultHour = "09"
+        } else if (day_of_week === 6 && FINAL_LOCATION === "Springfield, MO") {
+          instance.config.minTime = "09:00",
+          instance.config.maxTime = "15:00",
+          instance.config.defaultHour = "9"
+        } else if (day_of_week === 6 && FINAL_LOCATION === "Iowa City, IA") {
+          instance.config.minTime = "10:00",
+          instance.config.maxTime = "11:30",
+          instance.config.defaultHour = "10"
+        }
+        
+        console.log(day_of_week);
+        console.log(dateStr);
+    },
+    onValueUpdate: function(selectedDates, dateStr, instance) {
+      
+      var day_of_week = selectedDates[0].getDay();
+        if (day_of_week === 6 && FINAL_LOCATION === "St. Louis, MO") {
+          instance.config.minTime = "09:00",
+          instance.config.maxTime = "12:30",
+          instance.config.defaultHour = "9"
+        } else if (day_of_week === 6 && FINAL_LOCATION === "Springfield, MO") {
+          instance.config.minTime = "09:00",
+          instance.config.maxTime = "15:00",
+          instance.config.defaultHour = "9"
+        } else if (day_of_week === 6 && FINAL_LOCATION === "Iowa City, IA") {
+          instance.config.minTime = "10:00",
+          instance.config.maxTime = "11:30",
+          instance.config.defaultHour = "10"
+        } 
+    },
+  });
+
+
+  // Initialize Google Places Autocomplete
+  var address_input = document.getElementById('mce-ADDRESS');
+  var autocomplete = new google.maps.places.Autocomplete(address_input);
+
+  // Handle "Enter" Key with custom function rather than google places autocomplete default
+  google.maps.event.addDomListener(address_input, 'keydown', function (event) {
+    if (event.keyCode === 13) {
+      event.preventDefault();
+      $('#address_submit').click()
+    }
+  });
+
+  // Handle clickin on autocomplete dropdown with custom function
+  google.maps.event.addListener(autocomplete, 'place_changed', function (event) {
+    // if (event.keyCode === 13) {
+      // event.preventDefault();
+      $('#address_submit').click()
+    // }
+  });
+
+
+  // Main function to handle 
+  function handleAddress() {
+    
+
+    var service = new google.maps.DistanceMatrixService;
+    var address = $("#mce-ADDRESS");
+
+
+    $("#load").show();
     var fulladdress = $.ajax({
       data: {
         "address": address.val(),
@@ -158,7 +284,7 @@ google.maps.event.addListener(autocomplete, 'place_changed', function (event) {
 
     fulladdress.done(function (data) {
       FULLADDRESS = data.results[0].formatted_address;
-      console.log(FULLADDRESS);
+      //console.log(FULLADDRESS);
 
       service.getDistanceMatrix({
         origins: [FULLADDRESS],
@@ -173,16 +299,18 @@ google.maps.event.addListener(autocomplete, 'place_changed', function (event) {
         } else {
           var distances = [];
 
-          STLOUIS_DISTANCE = response.rows[0].elements[0].distance.text;
+          STLOUIS_DISTANCE_VALUE = response.rows[0].elements[0].distance.value;
+          STLOUIS_DISTANCE_TEXT = response.rows[0].elements[0].distance.text;
           STLOUIS_MAPSURL = get_directions_url + encodeURIComponent(response.originAddresses[0]) + '/' + encodeURIComponent(response.destinationAddresses[0]);
-          console.log(STLOUIS_MAPSURL);
-
-          OZARK_DISTANCE = response.rows[0].elements[1].distance.text;
+          
+          OZARK_DISTANCE_VALUE = response.rows[0].elements[1].distance.value;
+          OZARK_DISTANCE_TEXT = response.rows[0].elements[1].distance.text;
           OZARK_MAPSURL = get_directions_url + encodeURIComponent(response.originAddresses[0]) + '/' + encodeURIComponent(response.destinationAddresses[1]);
 
-          IOWACITY_DISTANCE = response.rows[0].elements[2].distance.text;
+          IOWACITY_DISTANCE_VALUE = response.rows[0].elements[2].distance.value;
+          IOWACITY_DISTANCE_TEXT = response.rows[0].elements[2].distance.text;
           IOWACITY_MAPSURL = get_directions_url + encodeURIComponent(response.originAddresses[0]) + '/' + encodeURIComponent(response.destinationAddresses[2]);
-          console.log(response.destinationAddresses[2]);
+          
 
           arrLen = response.rows[0].elements.length;
           for (i = 0; i < arrLen; i++) {
@@ -192,36 +320,35 @@ google.maps.event.addListener(autocomplete, 'place_changed', function (event) {
           }
           shortest = Math.min(...distances);
           TMP = response;
-          console.log(distances, shortest);
+          //console.log(distances, shortest);
 
           for (i = 0; i < arrLen; i++) {
             if (shortest == response.rows[0].elements[i].distance.value) {
-              console.log("closest showroom is", response.rows[0].elements[i].distance.text, "away");
+              //console.log("closest showroom is", response.rows[0].elements[i].distance.text, "away");
               CLOSEST_ADDRESS = response.destinationAddresses[i];
-              CLOSEST_ADDRESS_MILES = response.rows[0].elements[i].distance.text;
-              var MAPSURL = get_directions_url + encodeURIComponent(response.originAddresses[0]) + '/' + encodeURIComponent(response.destinationAddresses[i]);
-              console.log(MAPSURL);
+              CLOSEST_ADDRESS_TEXT = response.rows[0].elements[i].distance.text;
+              CLOSEST_ADDRESS_VALUE = shortest;
             };
           };
-          $("#closestshowroom").html("<strong>Stoneland Inc.</strong><br>" + CLOSEST_ADDRESS + "<br>This closest showroom is " + CLOSEST_ADDRESS_MILES + " away.")
+          // Hide the loading gif
+          $("#load").hide();
           
-          $("#stlouis-distance").html("<strong><u>" + STLOUIS_DISTANCE + " away</u></strong>");
-          $("#stlouis-directions").text("Get Directions");
-          $("#stlouis-directions").attr("href", STLOUIS_MAPSURL);
-
-
-          $("#ozark-distance").html("<strong><u>" + OZARK_DISTANCE + " away</u></strong>");
-          $("#ozark-directions").html("Get Directions");
-          $("#ozark-directions").attr("href", OZARK_MAPSURL);
-
-          $("#iowacity-distance").html("<strong><u>" + IOWACITY_DISTANCE + " away</u></strong>");
-          $("#iowacity-directions").html("Get Directions");
-          $("#iowacity-directions").attr("href", IOWACITY_MAPSURL);
           
+          $("#stlouis-distance").html("<p><strong><u>" + STLOUIS_DISTANCE_TEXT + "les away</u></strong></p>");
+          //$("#stlouis-directions").text("Get Directions");
+          //$("#stlouis-directions").attr("href", STLOUIS_MAPSURL);
 
-          $("#getdirections").text("Get Directions");
-          $("#getdirections").attr("href", MAPSURL);
-          $("#showroom-select").show();
+
+          $("#ozark-distance").html("<p><strong><u>" + OZARK_DISTANCE_TEXT + "les away</u></strong></p>");
+          //$("#ozark-directions").html("Get Directions");
+          //$("#ozark-directions").attr("href", OZARK_MAPSURL);
+
+          $("#iowacity-distance").html("<p><strong><u>" + IOWACITY_DISTANCE_TEXT + "les away</u></strong></p>");
+          //$("#iowacity-directions").html("Get Directions");
+          //$("#iowacity-directions").attr("href", IOWACITY_MAPSURL);
+          
+          $("#mce-LOCATION").show();
+          
         };
       });
     });
