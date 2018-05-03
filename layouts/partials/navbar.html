@@ -12,7 +12,15 @@
       
       {{ range sort $.Site.Params.Links "order"}}
       <li class="nav-item">
-        <a class="nav-link active" href="{{ .link }}"><u>{{ .display }}</u></a>
+        {{ if eq .link "/visit/" }}
+          <a style="color:white; display:none;" ; role="button" class="btn btn-primary nav-link active" href="{{ .link }}">{{ .display }}</a>
+        
+        {{ else }}
+
+          <a class="nav-link active" href="{{ .link }}">{{ .display }}</a>
+
+        {{ end }}
+        
       </li>
       {{ end }}
 

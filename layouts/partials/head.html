@@ -8,35 +8,30 @@
 <!---Favicon. Query params added to bust cache-->
 <link rel="icon" href="/favicon.ico?v=1.1"> 
 
-<!--JQuery JS-->
-<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
 
-<!--Bootstrap CSS -->
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-
-<!--Popper.JS (required for some Bootstrap modules)-->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-
-<!--Bootstrap 4.0 -->
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
-
-
-<!--Font Awesome -->
+<!--- CSS FILES -->
+<!--Bootstrap CSS (140 kb) -->
+<link rel="stylesheet" href="{{ .Site.BaseURL }}css/bootstrap.min.css">
+<!--Font Awesome CSS (31 kb) -->
 <link rel="stylesheet" href="{{ .Site.BaseURL }}css/font-awesome.min.css">
+<!--Import custom CSS - style.css (15 kb) -->
+<link rel="stylesheet" href="{{ .Site.BaseURL }}css/style.css">
 
-<!--List.js for search/filter -->
-<script src="//cdnjs.cloudflare.com/ajax/libs/lodash.js/2.4.1/lodash.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/list.js/1.5.0/list.min.js"></script>
 
-<!-- Lazy Loading Library -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-lazyload/10.4.2/lazyload.min.js"></script>
+<!-- JAVASCRIPT FILES -->
+<!--JQuery JS (87 kb) -->
+<script src="{{ .Site.BaseURL }}js/jquery.min.js"></script>
+<!--Bootstrap 4.0 + Popper JS (71 kb) -->
+<script src="{{ .Site.BaseURL }}js/bootstrap.bundle.min.js"></script>
+<!--List.js for search/filter (18 kb). Needs lodash.js (27 kb) -->
+<script src="{{ .Site.BaseURL }}js/lodash.min.js"></script>
+<script src="{{ .Site.BaseURL }}js/list.min.js"></script>
+<!-- Lazy Loading Library (4 kb) -->
+<script src="{{ .Site.BaseURL }}js/lazyload.min.js"></script>
 
 
 <!--Google Analytics-->
 {{ partial "ga.html" . }}
-
-<!--Import Style.CSS -->
-<link rel="stylesheet" href="{{ .Site.BaseURL }}css/style.css">
 
 
 {{ if eq .Title "Stoneland Granite & Marble | Natural Stone and Quartz" }}

@@ -25,6 +25,11 @@ img = "img/social.jpg"
 
 [params.links]
 
+  [params.links.visit]
+    link = "/visit/"
+    display = "Visit Showroom"
+    order = "1"
+
   [params.links.inventory]
     link = "/inventory/"
     display = "Catalog"

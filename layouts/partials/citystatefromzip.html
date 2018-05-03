@@ -1,0 +1,292 @@
+<!-- SCRIPT FOR FINDING CITY/STATE FROM ZIP-->
+<script type="text/javascript">//<![CDATA[
+  $(function() {
+    // IMPORTANT: Fill in your client key
+    var clientKey = "js-ZkUKk9j6570fJfZQclxkOtJfMsq95rlRiGaXS9XdIuPk2YqALqPKRBVTdgVRE6Zf"
+    
+    var cache = {};
+    var container = $("#input");
+    var errorDiv = container.find("div.text-error");
+    
+    /** Handle successful response */
+    function handleResp(data)
+    {
+      // Check for error
+      if (data.error_msg)
+        errorDiv.text(data.error_msg);
+      else if ("city" in data)
+      {
+        // Set city and state
+        container.find("input[name='city']").val(data.city);
+        container.find("input[name='state']").val(data.state);
+      }
+    }
+    // Set up event handlers
+    container.find("input[name='zipcode']").on("keyup change", function() {
+      // Get zip code
+      var zipcode = $(this).val().substring(0, 5);
+      if (zipcode.length == 5 && /^[0-9]+$/.test(zipcode))
+      {
+        // Clear error
+        errorDiv.empty();
+        
+        // Check cache
+        if (zipcode in cache)
+        {
+          handleResp(cache[zipcode]);
+        }
+        else
+        {
+          // Build url
+          var url = "https://www.zipcodeapi.com/rest/"+clientKey+"/info.json/" + zipcode + "/radians";
+          
+          // Make AJAX request
+          $.ajax({
+            "url": url,
+            "dataType": "json"
+          }).done(function(data) {
+            handleResp(data);
+            
+            // Store in cache
+            cache[zipcode] = data;
+          }).fail(function(data) {
+            if (data.responseText && (json = $.parseJSON(data.responseText)))
+            {
+              // Store in cache
+              cache[zipcode] = json;
+              
+              // Check for error
+              if (json.error_msg)
+                errorDiv.text(json.error_msg);
+            }
+            else
+              errorDiv.text('Request failed.');
+          });
+        }
+      }
+    }).trigger("change");
+  });
+//]]></script>
+
+<!--FIND DISTANCE BETWEEN THEIR ZIP CODE AND ST LOUIS SHOWROOMS
+<script type="text/javascript">//<![CDATA[
+  $(function() {
+    // IMPORTANT: Fill in your client key
+    var clientKey = "js-ZkUKk9j6570fJfZQclxkOtJfMsq95rlRiGaXS9XdIuPk2YqALqPKRBVTdgVRE6Zf";
+
+    var cache = {};
+    var container = $("#finder");
+    var errorDiv = container.find("div.text-error");
+    
+    /** Handle successful response */
+    function handleResp(data)
+    {
+      // Check for error
+      if (data.error_msg)
+        errorDiv.text(data.error_msg);
+      else if ("distance" in data)
+      {
+        // Show div
+        container.find("div.distance").show()
+        // Set distance
+        .find("span.distance-to-stlouis").text(data.distance + " miles to St. Louis Showroom");
+        
+      }
+    }
+    
+    // Set up event handlers
+    container.find("input[name='zipcode']").on("keyup change", function() {
+      // Get zip code
+      var zipcode = $("input[name='zipcode']").val().substring(0, 5);
+      if (zipcode.length == 5 && /^[0-9]+$/.test(zipcode))
+      {
+        // Clear error
+        errorDiv.empty();
+        
+        // Check cache
+        var cacheKey = zipcode;
+        if (cacheKey in cache)
+        {
+          handleResp(cache[cacheKey]);
+        }
+        else
+        {
+          // Build url
+          var stlouis_url = "https://www.zipcodeapi.com/rest/"+clientKey+"/distance.json/" + zipcode + "/63043/mile";
+          //var ozark_url = "https://www.zipcodeapi.com/rest/"+clientKey+"/distance.json/" + zipcode + "/65714/mile";
+          //var iowacity_url = "https://www.zipcodeapi.com/rest/"+clientKey+"/distance.json/" + zipcode + "/52240/mile";
+    
+          //Make AJAX request for STL
+
+           $.ajax({
+            "url": stlouis_url,
+            "dataType": "json"
+          }).done(function(data) {
+            handleResp(data);
+            
+            // Store in cache
+            cache[cacheKey] = data;
+          }).fail(function(data) {
+            if (data.responseText && (json = $.parseJSON(data.responseText)))
+            {
+              // Store in cache
+              cache[cacheKey] = json;
+              
+              // Check for error
+              if (json.error_msg)
+                errorDiv.text(json.error_msg);
+            }
+            else
+              errorDiv.text('Request failed.');
+          });
+        }
+      }
+    }).trigger("change");
+  });
+//]]></script>
+
+
+<!--FIND DISTANCE BETWEEN THEIR ZIP CODE AND OZARK SHOWROOM
+<script type="text/javascript">//<![CDATA[
+  $(function() {
+    // IMPORTANT: Fill in your client key
+    var clientKey = "js-ZkUKk9j6570fJfZQclxkOtJfMsq95rlRiGaXS9XdIuPk2YqALqPKRBVTdgVRE6Zf";
+
+    var cache = {};
+    var container = $("#finder");
+    var errorDiv = container.find("div.text-error");
+    
+    /** Handle successful response */
+    function handleResp(data)
+    {
+      // Check for error
+      if (data.error_msg)
+        errorDiv.text(data.error_msg);
+      else if ("distance" in data)
+      {
+        // Show div
+        container.find("div.distance").show()
+        // Set distance
+        .find("span.distance-to-ozark").text(data.distance + " miles to Ozark Showroom");
+        
+      }
+    }
+    
+    // Set up event handlers
+    container.find("input[name='zipcode']").on("keyup change", function() {
+      // Get zip code
+      var zipcode = $("input[name='zipcode']").val().substring(0, 5);
+      if (zipcode.length == 5 && /^[0-9]+$/.test(zipcode))
+      {
+        // Clear error
+        errorDiv.empty();
+        
+        // Check cache
+        var cacheKey = zipcode;
+        if (cacheKey in cache)
+        {
+          handleResp(cache[cacheKey]);
+        }
+        else
+        {
+          // Build url
+          var ozark_url = "https://www.zipcodeapi.com/rest/"+clientKey+"/distance.json/" + zipcode + "/65714/mile";
+          //Make AJAX request for STL
+
+           $.ajax({
+            "url": ozark_url,
+            "dataType": "json"
+          }).done(function(data) {
+            handleResp(data);
+            
+            // Store in cache
+            cache[cacheKey] = data;
+          }).fail(function(data) {
+            if (data.responseText && (json = $.parseJSON(data.responseText)))
+            {
+              // Store in cache
+              cache[cacheKey] = json;
+              
+              // Check for error
+              if (json.error_msg)
+                errorDiv.text(json.error_msg);
+            }
+            else
+              errorDiv.text('Request failed.');
+          });
+        }
+      }
+    }).trigger("change");
+  });
+//]]></script>
+
+<!--FIND DISTANCE BETWEEN THEIR ZIP CODE AND IOWA CITY SHOWROOM
+<script type="text/javascript">//<![CDATA[
+  $(function() {
+    // IMPORTANT: Fill in your client key
+    var clientKey = "js-ZkUKk9j6570fJfZQclxkOtJfMsq95rlRiGaXS9XdIuPk2YqALqPKRBVTdgVRE6Zf";
+
+    var cache = {};
+    var container = $("#finder");
+    var errorDiv = container.find("div.text-error");
+    
+    /** Handle successful response */
+    function handleResp(data)
+    {
+      // Check for error
+      if (data.error_msg)
+        errorDiv.text(data.error_msg);
+      else if ("distance" in data)
+      {
+        // Show div
+        container.find("div.distance").show()
+        // Set distance
+        .find("span.distance-to-iowacity").text(data.distance + " miles to Iowa City Showroom");
+        
+      }
+    }
+    // Set up event handlers
+    container.find("input[name='zipcode']").on("keyup change", function() {
+      // Get zip code
+      var zipcode = $("input[name='zipcode']").val().substring(0, 5);
+      if (zipcode.length == 5 && /^[0-9]+$/.test(zipcode))
+      {
+        // Clear error
+        errorDiv.empty();
+        // Check cache
+        var cacheKey = zipcode;
+        if (cacheKey in cache)
+        {
+          handleResp(cache[cacheKey]);
+        }
+        else
+        {
+          // Build url
+          var iowacity_url = "https://www.zipcodeapi.com/rest/"+clientKey+"/distance.json/" + zipcode + "/52240/mile"
+          //Make AJAX request for STL
+           $.ajax({
+            "url": iowacity_url,
+            "dataType": "json"
+          }).done(function(data) {
+            handleResp(data);       
+            // Store in cache
+            cache[cacheKey] = data;
+          }).fail(function(data) {
+            if (data.responseText && (json = $.parseJSON(data.responseText)))
+            {
+              // Store in cache
+              cache[cacheKey] = json;
+              
+              // Check for error
+              if (json.error_msg)
+                errorDiv.text(json.error_msg);
+            }
+            else
+              errorDiv.text('Request failed.');
+          });
+        }
+      }
+    }).trigger("change");
+  });
+//]]></script>-->
+
