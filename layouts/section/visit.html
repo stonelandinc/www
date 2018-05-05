@@ -10,30 +10,6 @@
     <script type="text/javascript" src="{{ .Site.BaseURL }}js/moment.min.js"></script>
     <script type="text/javascript" src="{{ .Site.BaseURL }}js/flatpicker.min.js"></script>
 
-    <style type="text/css">
-      @media only screen and (max-width: 767.98px) { 
-        .smallscreen { 
-          display: block; 
-        }
-
-        .largescreen { 
-          display: none; 
-        }
-      }
-
-      @media only screen and (min-width: 767.99px) {
-        .smallscreen {
-          display: none;
-        }
-     
-        .largescreen {
-          display: block;
-        }
-      }
-      
-    </style>
-
-
   </head>
   
   <body>
@@ -48,6 +24,8 @@
       <div class="container text-center">
       
         {{ partial "showroomfinder.html" . }}
+
+       
         
       </div>
     </div>

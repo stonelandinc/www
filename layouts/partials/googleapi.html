@@ -1,130 +1,26 @@
-<script src="{{ .Site.BaseURL }}js/picker.js"></script>
-<script src="{{ .Site.BaseURL }}js/picker.date.js"></script>
-<script src="{{ .Site.BaseURL }}js/picker.time.js"></script>
+<script src="https://apis.google.com/js/api.js"></script>
 <script>
-
-  //need  
-  var APIKEY = "GOOGLE_MAPS_API_KEY";
-  var STLOUIS_ADDRESS = "11631 Fairgrove Industrial Blvd. St. Louis, MO 63043";
-  var OZARK_ADDRESS = "2166 N Fox Hollow Dr. W Nixa, MO 65714";
-  var IOWACITY_ADDRESS = "3515 Dolphin Dr. Iowa City, IA 52240";
-  var google_geoencode_url = "https://maps.googleapis.com/maps/api/geocode/json";
-  var get_directions_url = "https://www.google.com/maps/dir/"
-
-  var CITYSTATEZIP = "";
-  var FULLADDRESS = "";
-  var MAPSURL = "";
-  var CLOSEST_ADDRESS = "";
-  var CLOSEST_ADDRESS_MILES = "";
-
-
-  var DISPLAYPICKER_EL = $("<input>").attr("style","text-align:center;").attr("class", "datepicker form-control").attr("placeholder", "Pick a Date");
-
-  //Make "enter" click the Find button
-  $('#zipcodeinput').keypress(function(event){
-  if(event.keyCode == 13){
-    $('#zipcodesubmit').click();
-    }
+function start() {
+  // 2. Initialize the JavaScript client library.
+  gapi.client.init({
+    'apiKey': 'GOOGLE_MAPS_API_KEY',
+    // Your API key will be automatically added to the Discovery Document URLs.
+    'discoveryDocs': ['https://people.googleapis.com/$discovery/rest'],
+    // clientId and scope are optional if auth is not required.
+    'clientId': 'YOUR_WEB_CLIENT_ID.apps.googleusercontent.com',
+    'scope': 'profile',
+  }).then(function() {
+    // 3. Initialize and make the API request.
+    return gapi.client.people.people.get({
+      'resourceName': 'people/me',
+      'requestMask.includeField': 'person.names'
+    });
+  }).then(function(response) {
+    console.log(response.result);
+  }, function(reason) {
+    console.log('Error: ' + reason.result.error.message);
   });
-
-  $('#streetaddressinput').keypress(function(event){
-    if(event.keyCode == 13){
-      $('#streetaddresssubmit').click();
-    }
-  });
-
-  function handleZip() {    
-    var zipcode = $("#zipcodeinput");
-    var zipcodesubmit = $("#zipcodesubmit");
-    
-    var streetaddressinput_el = $('<input>').attr("type", "text").attr("placeholder", "Enter Your Street Address").attr("class", "form-control").attr("id", "streetaddressinput");
-    var streetaddresssubmit_el = $('<button>').attr("class", "btn btn-primary").attr("id", "streetaddresssubmit").attr("type", "button").attr("onclick", "handleStreetAddress()").text("Find Showroom");
-
-    
-    
-    var citystate = $.ajax({
-      data: {"address": zipcode.val(),
-        "key": APIKEY},
-      dataType: 'json',
-      url: google_geoencode_url,
-    });
-
-    citystate.done(function(data) {
-      console.log(data.results[0].formatted_address);
-      CITYSTATEZIP = data.results[0].formatted_address;
-      zipcode.replaceWith(streetaddressinput_el);
-      zipcodesubmit.replaceWith(streetaddresssubmit_el);
-      streetaddressinput_el.focus();
-    });
-
-  };
-
-  function handleStreetAddress() {
-    var service = new google.maps.DistanceMatrixService;
-    var streetaddress = $("#streetaddressinput");
-
-    var fulladdress = $.ajax({
-      data: {"address": streetaddress.val() + CITYSTATEZIP,
-              "key": APIKEY},
-      dataType: 'json',
-      url: google_geoencode_url,
-    });
-
-    fulladdress.done(function(data) {
-          FULLADDRESS = data.results[0].formatted_address;
-          console.log(FULLADDRESS);
-          
-          service.getDistanceMatrix({
-            origins: [FULLADDRESS],
-            destinations: [STLOUIS_ADDRESS, OZARK_ADDRESS, IOWACITY_ADDRESS],
-            travelMode: "DRIVING", 
-            unitSystem: google.maps.UnitSystem.IMPERIAL,
-            avoidHighways: false,
-            avoidTolls: false,
-          }, function(response, status){
-            if (status !== 'OK') { alert('Error was: ' + status);
-          } else {
-            var distances = [];
-            arrLen = response.rows[0].elements.length;
-            for (i=0; i< arrLen; i++) {
-              distances.push(response.rows[0].elements[i].distance.value)
-              //dist_str = response.rows[0].elements[i].distance.text;
-              }
-              shortest = Math.min(...distances);
-              TMP = response;
-              console.log(distances, shortest); 
-
-            for (i=0; i < arrLen; i++) {
-              if (shortest == response.rows[0].elements[i].distance.value) {
-                console.log("closest showroom is", response.rows[0].elements[i].distance.text, "away");
-                CLOSEST_ADDRESS = response.destinationAddresses[i];
-                CLOSEST_ADDRESS_MILES = response.rows[0].elements[i].distance.text;
-                var MAPSURL = get_directions_url+encodeURIComponent(response.originAddresses[0])+'/' + encodeURIComponent(response.destinationAddresses[i]);
-                console.log(MAPSURL);
-              };
-            };
-              $("#closestshowroom").html("<strong>Stoneland Inc.</strong><br>"+CLOSEST_ADDRESS+"<br>This showroom is closest to you and is "+CLOSEST_ADDRESS_MILES + " away.")
-              $("#getdirections").text("Get Directions");
-              $("#getdirections").attr("href", MAPSURL);
-            };
-          });
-
-          $(".input-group").replaceWith(DISPLAYPICKER_EL)
-
-          $('.datepicker').pickadate({
-            format: 'ddd, dd mmm, yyyy',
-            disable: [1],
-            today:'',
-            clear: '',
-            close: '',
-          });
-
-          $(".datepicker").appendTo(".final_date")
-
-    });
-   
-  };
-</script>
-<script async defer 
-  src="https://maps.googleapis.com/maps/api/js?key=GOOGLE_MAPS_API_KEY">
+};
+// 1. Load the JavaScript client library.
+gapi.load('client', start);
 </script>

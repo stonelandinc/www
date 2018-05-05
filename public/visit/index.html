@@ -124,30 +124,6 @@
     <script type="text/javascript" src="https://www.stonelandinc.com/js/moment.min.js"></script>
     <script type="text/javascript" src="https://www.stonelandinc.com/js/flatpicker.min.js"></script>
 
-    <style type="text/css">
-      @media only screen and (max-width: 767.98px) { 
-        .smallscreen { 
-          display: block; 
-        }
-
-        .largescreen { 
-          display: none; 
-        }
-      }
-
-      @media only screen and (min-width: 767.99px) {
-        .smallscreen {
-          display: none;
-        }
-     
-        .largescreen {
-          display: block;
-        }
-      }
-      
-    </style>
-
-
   </head>
   
   <body>
@@ -230,16 +206,8 @@
       <li style="display: inline-block;"><a href="#step-1">2. When</a></li>
       <li style="display: inline-block;"><a href="#step-2">3. What</a></li>
       <li style="display: inline-block;"><a href="#step-3">4. Who</a></li>
-      
     </ul>
   
-    <ul class="smallscreen" style="text-align: center;">
-      <li style="display: inline-block;"><a href="#step-0">#1</a></li>
-      <li style="display: inline-block;"><a href="#step-1">#2</a></li>
-      <li style="display: inline-block;"><a href="#step-2">#3</a></li>
-      <li style="display: inline-block;"><a href="#step-3">#4</a></li>
-      
-    </ul>
 
     <div class="form-group">
 
@@ -326,22 +294,22 @@
       <div class="row">
         <div class="col-lg-2"></div>
         <div class="col-lg-4">
-          <label for="mce-FNAME" style="margin-top: 25px;">First Name</label>
+          <label for="mce-FNAME" style="margin-top: 25px;">Your First Name</label>
           <input type="text" value="" name="FNAME" class="form-control" id="mce-FNAME">
         </div>
         <div class="col-lg-4">
-          <label for="mce-LNAME" style="margin-top: 25px;">Last Name</label>
+          <label for="mce-LNAME" style="margin-top: 25px;">Your Last Name</label>
           <input type="text" value="" name="LNAME" class="form-control" id="mce-LNAME">
         </div>
       </div>
       <div class="row">
         <div class="col-lg-2"></div>
         <div class="col-lg-4">
-          <label for="mce-PHONE" style="margin-top: 25px;">Phone</label>
+          <label for="mce-PHONE" style="margin-top: 25px;">Your Phone</label>
           <input type="text" value="" name="PHONE" class="form-control" id="mce-PHONE">
         </div>
         <div class="col-lg-4">
-          <label for="mce-EMAIL" style="margin-top: 25px;">Email</label>
+          <label for="mce-EMAIL" style="margin-top: 25px;">Your Email</label>
           <input type="text" value="" name="EMAIL" class="required email form-control" id="mce-EMAIL">
         </div>
 
@@ -350,39 +318,61 @@
         </div>
       </div>
 
-    </div>
-      
+      <div class="row">
+        <div class="col">
+          <input style="display:none;" type="submit" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" class="btn btn-primary">
+        </div>
+      </div>
 
+    </div>
 </div>    
 </form>
 
 
 <script>
   var APIKEY = "GOOGLE_MAPS_API_KEY";
-    var STLOUIS_ADDRESS = "11631 Fairgrove Industrial Blvd. St. Louis, MO 63043";
-    var OZARK_ADDRESS = "2166 N Fox Hollow Dr. W Nixa, MO 65714";
-    var IOWACITY_ADDRESS = "3515 Dolphin Dr. Iowa City, IA 52240";
+  var STLOUIS_ADDRESS = "11631 Fairgrove Industrial Blvd. St. Louis, MO 63043";
+  var OZARK_ADDRESS = "2166 N Fox Hollow Dr. W Nixa, MO 65714";
+  var IOWACITY_ADDRESS = "3515 Dolphin Dr. Iowa City, IA 52240";
 
-    var google_geoencode_url = "https://maps.googleapis.com/maps/api/geocode/json";
-    var get_directions_url = "https://www.google.com/maps/dir/"
+  var google_geoencode_url = "https://maps.googleapis.com/maps/api/geocode/json";
+  var get_directions_url = "https://www.google.com/maps/dir/"
 
-    var CITYSTATEZIP = "";
-    var FULLADDRESS = "";
-    var MAPSURL = "";
-    var CLOSEST_ADDRESS = "";
-    var CLOSEST_ADDRESS_MILES = "";
-    
-    var STLOUIS_DISTANCE = "";
-    var STLOUIS_MAPSURL = "";
+  var CITYSTATEZIP = "";
+  var FULLADDRESS = "";
+  var MAPSURL = "";
+  var CLOSEST_ADDRESS = "";
+  var CLOSEST_ADDRESS_MILES = "";
+  
+  var STLOUIS_DISTANCE = "";
+  var STLOUIS_MAPSURL = "";
 
-    var OZARK_DISTANCE = "";
-    var OZARK_MAPSURL = "";
+  var OZARK_DISTANCE = "";
+  var OZARK_MAPSURL = "";
 
-    var IOWACITY_DISTANCE = "";
-    var IOWACITY_MAPSURL = "";
+  var IOWACITY_DISTANCE = "";
+  var IOWACITY_MAPSURL = "";
 
-    var FINAL_LOCATION = "";
-    var INSTANCE;
+  var FINAL_LOCATION = "";
+  var INSTANCE;
+
+
+  var subscribeButton = $("input[type=submit]");
+
+    $(".sw-btn-next").click(function() {
+      if ($(".sw-btn-next").hasClass("disabled")) {
+        console.log("it works")
+          $(".sw-btn-group").replaceWith(subscribeButton);
+          subscribeButton.show();
+        }
+    });
+
+        $(".sw-btn-prev").click(function() {
+      if ($(".sw-btn-next").hasClass("disabled")) {
+          $(".sw-btn-group").replaceWith(subscribeButton);
+          subscribeButton.show();
+        }
+    });
 
 
   
@@ -400,7 +390,7 @@
   
   $(document).ready(function(){
     $('#smartwizard').smartWizard({
-      keyNavigation: false,
+      keyNavigation: true,
       transitionEffect: "fade",
     });
   });
@@ -412,7 +402,7 @@
     enableTime: true,
     altInput: true,
     altFormat: "l, F j, Y @ h:i K" ,
-    dateFormat: "Y-m-d H:i",
+    dateFormat: "l, F j, Y @ h:i K",
     inline: true,
     static: true,
     minTime: "08:00",
@@ -486,6 +476,26 @@
       $('#address_submit').click()
     
   });
+
+
+  function addSubscribeButton() {
+    
+
+
+    
+
+    var stages = $("ul.step-anchor li");
+    var last_stage = stages[stages.length-1];
+    var classes = last_stage.classList.toString();
+
+    if (classes.indexOf("active") !== -1) {
+      console.log("last stage!")
+    }
+
+  
+
+
+  }
 
 
   
@@ -580,6 +590,8 @@
   };
 </script>
 
+
+       
         
       </div>
     </div>
