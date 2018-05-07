@@ -217,20 +217,21 @@
           <div class="col-lg-8" style="text-align: center;">
         <label for="mce-ADDRESS" style="margin-top: 15px;">Where Are You Located?</label>
 
-        <input style="margin-bottom:25px; text-align: center;" type="text" name="ADDRESS" class="form-control form-control-lg" placeholder="e.g. Wayne Manor, Gotham City" id="mce-ADDRESS"/>
+        <input style="margin-bottom:25px; text-align: center;" type="text" name="ADDRESS" class="form-control form-control-lg" placeholder="e.g. Wayne Manor, Gotham City" id="mce-ADDRESS" required>
+        <small style="color:red;" class="form-text" id="mce-ADDRESS-error"></small>
       
         <button style="display:none;" class="form-control btn btn-primary" id="address_submit" type="button" onclick="handleAddress()"></button>
       </div>
       </div>
 
         <div id="load" style="display:none;"><img src="https://www.stonelandinc.com/img/ajax-loading.gif"/></div>
+        <div id="selectshowroom" class="row" style="text-align: center; justify-content: center; display: none;"><h3>Select a Showroom</h3></div>
         <div id="mce-LOCATION" class="row btn-group-toggle" data-toggle="buttons" style="display: none;">
 
           <div class="col">
             <br/><span id="stlouis-distance"></span><br/>
-            
             <label class="btn btn-outline-secondary" id="stlouis-showroom">
-              <input type="radio"  name="LOCATION" value="St. Louis, MO" autocomplete="off">&nbsp;&nbsp;St. Louis Showroom
+              <input type="radio" name="LOCATION" value="St. Louis, MO" required>&nbsp;&nbsp;St. Louis Showroom
             </label>
           </div>
         
@@ -239,7 +240,7 @@
             <br/><span id="ozark-distance"></span><br/>
             
             <label class="btn btn-outline-secondary" id="springfield-showroom">
-              <input type="radio" name="LOCATION" value="Springfield, MO" autocomplete="off">&nbsp;&nbsp;Springfield (Ozark) Showroom
+              <input type="radio" name="LOCATION" value="Springfield, MO" required>&nbsp;&nbsp;Springfield (Ozark) Showroom
             </label>
           </div>
       
@@ -248,11 +249,11 @@
             <br/><span id="iowacity-distance"></span><br/>
             
             <label class="btn btn-outline-secondary" id="iowacity-showroom">
-              <input type="radio" name="LOCATION" value="Iowa City, IA" autocomplete="off">&nbsp;&nbsp;Iowa City Showroom
+              <input type="radio" name="LOCATION" value="Iowa City, IA" required>&nbsp;&nbsp;Iowa City Showroom
             </label>
           </div>
         </div>
-        <input type="url" value="" name="DIRECTIONS" id="mce-DIRECTIONS" class="url" style="display:none;" >
+        <input type="url" value="" name="DIRECTIONS" id="mce-DIRECTIONS" class="url" style="display:none;">
     </div>
 
     
@@ -261,7 +262,7 @@
         <div class="col-lg-4"></div>
         <div class="col-lg-4" style="text-align: center; margin-top: 15px;">
           <label for="mce-DATETIME" style="margin-top: 15px;">When Would You Like to Visit?</label>
-          <input class="" name="DATETIME" id="mce-DATETIME" style="text-align:center; margin-bottom:25px; margin-top:25px;" >
+          <input class="" name="DATETIME" id="mce-DATETIME" style="text-align:center; margin-bottom:25px; margin-top:25px;" required>
         </div>
       </div>
       <div style="text-align: center; margin-top: 15px;"><p><small>All times in CST (Central Standard Time)</small></p></div>
@@ -286,8 +287,8 @@
       <div class="row">
          <div class="col-lg-2"></div>
          <div class="col-lg-8">
-          <label for="mce-FABRICATOR" style="margin-top: 25px;">Fabricator Name (leave blank if you're not working with one)</label>
-          <input type="text" value="" name="FABRICATOR" class="form-control" id="mce-FABRICATOR">
+          <label for="mce-FABRICATOR" style="margin-top: 25px;">Fabricator Name (Enter 'None' if you're not working with one)</label>
+          <input type="text" name="FABRICATOR" class="form-control" id="mce-FABRICATOR" required>
          </div>
       </div>
 
@@ -295,22 +296,22 @@
         <div class="col-lg-2"></div>
         <div class="col-lg-4">
           <label for="mce-FNAME" style="margin-top: 25px;">Your First Name</label>
-          <input type="text" value="" name="FNAME" class="form-control" id="mce-FNAME">
+          <input type="text" value="" name="FNAME" class="form-control" id="mce-FNAME" required>
         </div>
         <div class="col-lg-4">
           <label for="mce-LNAME" style="margin-top: 25px;">Your Last Name</label>
-          <input type="text" value="" name="LNAME" class="form-control" id="mce-LNAME">
+          <input type="text" value="" name="LNAME" class="form-control" id="mce-LNAME" required>
         </div>
       </div>
       <div class="row">
         <div class="col-lg-2"></div>
         <div class="col-lg-4">
           <label for="mce-PHONE" style="margin-top: 25px;">Your Phone</label>
-          <input type="text" value="" name="PHONE" class="form-control" id="mce-PHONE">
+          <input type="tel" pattern="^\+?\d{10,13}" title="10 Digit Phone Number" value="" name="PHONE" class="form-control" id="mce-PHONE" required>
         </div>
         <div class="col-lg-4">
           <label for="mce-EMAIL" style="margin-top: 25px;">Your Email</label>
-          <input type="text" value="" name="EMAIL" class="required email form-control" id="mce-EMAIL">
+          <input type="email" name="EMAIL" title="Best Email to Send You a Confirmation" class="required email form-control" id="mce-EMAIL" required>
         </div>
 
         <div style="position: absolute; left: -5000px;" aria-hidden="true">
@@ -320,10 +321,9 @@
 
       <div class="row">
         <div class="col">
-          <input style="display:none;" type="submit" value="Subscribe" name="subscribe" id="mc-embedded-subscribe" class="btn btn-primary">
+          <input style="display:none;" type="submit" value="Schedule Visit" name="subscribe" id="mc-embedded-subscribe" class="btn btn-primary">
         </div>
       </div>
-
     </div>
 </div>    
 </form>
@@ -357,24 +357,6 @@
   var INSTANCE;
 
 
-  var subscribeButton = $("input[type=submit]");
-
-    $(".sw-btn-next").click(function() {
-      if ($(".sw-btn-next").hasClass("disabled")) {
-        console.log("it works")
-          $(".sw-btn-group").replaceWith(subscribeButton);
-          subscribeButton.show();
-        }
-    });
-
-        $(".sw-btn-prev").click(function() {
-      if ($(".sw-btn-next").hasClass("disabled")) {
-          $(".sw-btn-group").replaceWith(subscribeButton);
-          subscribeButton.show();
-        }
-    });
-
-
   
   $("input[name='LOCATION']").on('click change', function(e) {
     FINAL_LOCATION = $("input[name='LOCATION']:checked").val();
@@ -393,7 +375,59 @@
       keyNavigation: true,
       transitionEffect: "fade",
     });
+
+    
+
+    $("#smartwizard").on("showStep", function(e, anchorObject, stepNumber, stepDirection) {
+         var l = anchorObject.prevObject.length - 1;
+         var subscribeButton = $("input[type=submit]");
+         console.log(stepDirection);
+
+         if (stepNumber === l) {
+            $(".sw-btn-group").append(subscribeButton);
+            $(".sw-btn-next").hide();
+            subscribeButton.show();
+         } else {
+            subscribeButton.hide();
+            $(".sw-btn-next").show();
+         };
+        
+      });
+
+    $("#smartwizard").on("leaveStep", function(e, anchorObject, stepNumber, stepDirection) {
+      if (stepNumber === 0 && stepDirection === "forward") {
+        if ($("#mce-ADDRESS").val() === "" || $("#mce-ADDRESS").val() === null || $('input[name=LOCATION]:checked').length<=0) {
+          alert("Enter Your Address and Select a Showroom");
+          
+          return false;
+        } 
+
+      } else if (stepNumber === 1 && stepDirection === "forward") {
+            if ($('input[name=DATETIME]').val() === null || $('input[name=DATETIME]').val() === "") {
+              alert("Select a Date and Time to Visit");
+              return false;
+            }
+
+      } else if (stepNumber === 2 && stepDirection === "forward") {
+          if ($('#mce-INTEREST').val() === "" || $('#mce-INTEREST').val() === null) {
+            alert("Enter in what you colors or stones you're interested in.")
+            return false;
+          }
+      
+      } else if (stepNumber === 3 && stepDirection === "forward") {
+          if ($('#mce-FABRICATOR').val() === "" || $('#mce-FABRICATOR').val() === null || $('#mce-FNAME').val() === "" || $('#mce-FNAME').val() === null || $('#mce-LNAME').val() === "" || $('#mce-FNAME').val() === null) {
+
+            return true;  
+          }
+          
+
+      }
+    })
+  
   });
+
+  
+
   
   
   $("#mce-DATETIME").flatpickr({
@@ -418,7 +452,6 @@
         "firstDayOfWeek": 1
       },
     onChange: function(selectedDates, dateStr, instance) {
-      INSTANCE = instance;
       var day_of_week = selectedDates[0].getDay();
         if (day_of_week === 6 && FINAL_LOCATION === "St. Louis, MO") {
           instance.config.minTime = "09:00",
@@ -477,27 +510,6 @@
     
   });
 
-
-  function addSubscribeButton() {
-    
-
-
-    
-
-    var stages = $("ul.step-anchor li");
-    var last_stage = stages[stages.length-1];
-    var classes = last_stage.classList.toString();
-
-    if (classes.indexOf("active") !== -1) {
-      console.log("last stage!")
-    }
-
-  
-
-
-  }
-
-
   
   function handleAddress() {
     
@@ -506,7 +518,9 @@
     var address = $("#mce-ADDRESS");
 
 
-    $("#load").show();
+    if (address.val() != null || address.val() != "") {
+      $("#load").show();
+    };
     var fulladdress = $.ajax({
       data: {
         "address": address.val(),
@@ -566,28 +580,21 @@
           };
           
           $("#load").hide();
-          
-          
-          $("#stlouis-distance").html("<p><strong><u>" + STLOUIS_DISTANCE_TEXT + "les away</u></strong></p>");
-          
-          
+          $("#selectshowroom").show();
 
+          $("#stlouis-distance").html("<p><strong><u>" + STLOUIS_DISTANCE_TEXT + "les away</u></strong></p>");
 
           $("#ozark-distance").html("<p><strong><u>" + OZARK_DISTANCE_TEXT + "les away</u></strong></p>");
           
-          
-
           $("#iowacity-distance").html("<p><strong><u>" + IOWACITY_DISTANCE_TEXT + "les away</u></strong></p>");
-          
-          
           
           $("#mce-LOCATION").show();
           
         };
       });
     });
+  }
 
-  };
 </script>
 
 
