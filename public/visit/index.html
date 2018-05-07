@@ -69,7 +69,7 @@
 
 
 <meta name="keywords" content="granite, quartz, natural stone, marble, quartzite, distributor, midwest, saint louis, missouri, iowa, iowa city">
-<meta name="description" content="Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 2 other locations in Iowa City, IA and Springfield, MO." />
+<meta name="description" content="Come visit us at any of our 3 locations - St. Louis, MO, Iowa City, IA or Springfield, MO." />
 
 
 <!--[if lt IE 9]>
@@ -85,7 +85,7 @@
 <meta property="og:type"        content="website" />
 <meta property="og:url"         content="https://www.stonelandinc.com/visit/" />
 <meta property="og:image"       content="https://www.stonelandinc.com/img/social.jpg" />
-<meta property="og:description" content="Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 2 other locations in Iowa City, IA and Springfield, MO." />
+<meta property="og:description" content="Come visit us at any of our 3 locations - St. Louis, MO, Iowa City, IA or Springfield, MO." />
 
 
 
@@ -93,7 +93,7 @@
 <meta name="twitter:site"         content="@stonelandinc" />
 <meta name="twitter:title"        content="Visit Our Showroom" />
 <meta name="twitter:image"        content="https://www.stonelandinc.com/img/social.jpg" />
-<meta name="twitter:description"  content="Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 2 other locations in Iowa City, IA and Springfield, MO." />
+<meta name="twitter:description"  content="Come visit us at any of our 3 locations - St. Louis, MO, Iowa City, IA or Springfield, MO." />
 
 
 
@@ -225,6 +225,7 @@
       </div>
 
         <div id="load" style="display:none;"><img src="https://www.stonelandinc.com/img/ajax-loading.gif"/></div>
+          <div id="distancedisclaimer" style="display: none; margin-bottom: 25px;">All showrooms are more than 100 miles away. Maybe try searching for granite slabs closer to you?</div>
         <div id="selectshowroom" class="row" style="text-align: center; justify-content: center; display: none;"><h3>Select a Showroom</h3></div>
         <div id="mce-LOCATION" class="row btn-group-toggle" data-toggle="buttons" style="display: none;">
 
@@ -253,6 +254,7 @@
             </label>
           </div>
         </div>
+      
         <input type="url" value="" name="DIRECTIONS" id="mce-DIRECTIONS" class="url" style="display:none;">
     </div>
 
@@ -331,9 +333,9 @@
 
 <script>
   var APIKEY = "GOOGLE_MAPS_API_KEY";
-  var STLOUIS_ADDRESS = "11631 Fairgrove Industrial Blvd. St. Louis, MO 63043";
-  var OZARK_ADDRESS = "2166 N Fox Hollow Dr. W Nixa, MO 65714";
-  var IOWACITY_ADDRESS = "3515 Dolphin Dr. Iowa City, IA 52240";
+  var STLOUIS_ADDRESS = "Stoneland Inc. 11631 Fairgrove Industrial Blvd. St. Louis, MO 63043";
+  var OZARK_ADDRESS = "Stoneland Inc. 2166 N Fox Hollow Dr. W Nixa, MO 65714";
+  var IOWACITY_ADDRESS = "Stoneland Inc. 3515 Dolphin Dr. Iowa City, IA 52240";
 
   var google_geoencode_url = "https://maps.googleapis.com/maps/api/geocode/json";
   var get_directions_url = "https://www.google.com/maps/dir/"
@@ -516,11 +518,12 @@
 
     var service = new google.maps.DistanceMatrixService;
     var address = $("#mce-ADDRESS");
-
+    $("div#distancedisclaimer").hide();
 
     if (address.val() != null || address.val() != "") {
       $("#load").show();
     };
+
     var fulladdress = $.ajax({
       data: {
         "address": address.val(),
@@ -576,6 +579,10 @@
               CLOSEST_ADDRESS = response.destinationAddresses[i];
               CLOSEST_ADDRESS_TEXT = response.rows[0].elements[i].distance.text;
               CLOSEST_ADDRESS_VALUE = shortest;
+
+              if (CLOSEST_ADDRESS_VALUE > 160934) {
+                $("div#distancedisclaimer").show();
+              }
             };
           };
           
