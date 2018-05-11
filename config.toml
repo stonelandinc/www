@@ -14,7 +14,7 @@ disableHugoGeneratorInject = "true"
   extensions = ["hardLineBreak"]
 
 [permalinks]
-  blog = "/blog/:year.:month.:day/:slug/"
+  blog = "/blog/:slug/"
 
 [params]
 
