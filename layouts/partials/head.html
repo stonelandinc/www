@@ -8,6 +8,8 @@
 <!---Favicon. Query params added to bust cache-->
 <link rel="icon" href="/favicon.ico?v=1.1"> 
 
+{{ partial "gtm_head.html" . }}
+
 
 <!--- CSS FILES -->
 <!--Bootstrap CSS (140 kb) -->
@@ -69,8 +71,3 @@
 <meta name="twitter:title"        content="{{ .Title }}" />
 <meta name="twitter:image"        content="{{ .Site.BaseURL }}{{ .Params.Img | default .Site.Params.Img}}" />
 <meta name="twitter:description"  content="{{ .Description | default .Site.Params.SiteDescription}}" />
-
-
-
-
-

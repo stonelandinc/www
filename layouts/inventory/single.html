@@ -9,10 +9,8 @@
   
   <body class="site">
     
-   
-  <header>
+    {{ partial "gtm_body.html" . }}
   	{{ partial "navbar.html" . }}
-  </header>
   
 
   <div class="site-content">
@@ -62,7 +60,7 @@
         >
 
       </ul>
-      <a style="margin-top:15px;" role="button" class="btn btn-danger nav-link active" href="{{ .Site.Params.Links.Visit.Link }}"><strong>Visit Showroom</strong></a>
+      <a style="margin-top:15px;" role="button" class="btn btn-danger nav-link active" href="{{ .Site.Params.Links.Visit.Link }}"><strong>Hand Select a Slab</strong></a>
       </div>
 
     </div>
