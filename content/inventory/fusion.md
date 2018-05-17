@@ -1,8 +1,8 @@
 +++
-title = "fusion"
-modalname = "fusion"
 stonetype = "quartzite"
 origin = "brazil"
-description = "Fusion is a beautiful blue quartzite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Fusion's pictures or order a sample."
+description = "Fusion is a beautiful blue quartzite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Fusion's pictures and come select a slab at one of our showrooms."
+title = "fusion"
+modalname = "fusion"
 color = "blue"
 +++

@@ -1,8 +1,8 @@
 +++
-title = "copenhagen"
-modalname = "copenhagen"
 stonetype = "granite"
 origin = "brazil"
-description = "Copenhagen is a beautiful beige granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Copenhagen's pictures or order a sample."
+description = "Copenhagen is a beautiful beige granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Copenhagen's pictures and come select a slab at one of our showrooms."
+title = "copenhagen"
+modalname = "copenhagen"
 color = "beige"
 +++

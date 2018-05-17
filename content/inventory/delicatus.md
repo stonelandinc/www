@@ -1,8 +1,8 @@
 +++
-title = "delicatus"
-modalname = "delicatus"
 stonetype = "granite"
 origin = "brazil"
-description = "Delicatus is a beautiful white granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Delicatus's pictures or order a sample."
+description = "Delicatus is a beautiful white granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Delicatus's pictures and come select a slab at one of our showrooms."
+title = "delicatus"
+modalname = "delicatus"
 color = "white"
 +++

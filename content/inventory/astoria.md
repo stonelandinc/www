@@ -1,8 +1,8 @@
 +++
-title = "astoria"
-modalname = "astoria"
 stonetype = "granite"
 origin = "india"
-description = "Astoria is a beautiful beige granite from India. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Astoria's pictures or order a sample."
+description = "Astoria is a beautiful beige granite from India. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Astoria's pictures and come select a slab at one of our showrooms."
+title = "astoria"
+modalname = "astoria"
 color = "beige"
 +++

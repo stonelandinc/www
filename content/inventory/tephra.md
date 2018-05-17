@@ -1,8 +1,8 @@
 +++
-title = "tephra"
-modalname = "tephra"
 stonetype = "dolomite"
 origin = "brazil"
-description = "Tephra is a beautiful gray dolomite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Tephra's pictures or order a sample."
+description = "Tephra is a beautiful gray dolomite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Tephra's pictures and come select a slab at one of our showrooms."
+title = "tephra"
+modalname = "tephra"
 color = "gray"
 +++

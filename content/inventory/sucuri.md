@@ -1,8 +1,8 @@
 +++
-title = "sucuri"
-modalname = "sucuri"
 stonetype = "granite"
 origin = "brazil"
-description = "Sucuri is a beautiful brown granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Sucuri's pictures or order a sample."
+description = "Sucuri is a beautiful brown granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Sucuri's pictures and come select a slab at one of our showrooms."
+title = "sucuri"
+modalname = "sucuri"
 color = "brown"
 +++

@@ -1,8 +1,8 @@
 +++
-title = "napolito"
-modalname = "napolito"
 stonetype = "granite"
 origin = "brazil"
-description = "Napolito is a beautiful beige granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Napolito's pictures or order a sample."
+description = "Napolito is a beautiful beige granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Napolito's pictures and come select a slab at one of our showrooms."
+title = "napolito"
+modalname = "napolito"
 color = "beige"
 +++

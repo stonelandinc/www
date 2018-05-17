@@ -1,8 +1,8 @@
 +++
-title = "nevada"
-modalname = "nevada"
 stonetype = "granite"
 origin = "spain"
-description = "Nevada is a beautiful white granite from Spain. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Nevada's pictures or order a sample."
+description = "Nevada is a beautiful white granite from Spain. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Nevada's pictures and come select a slab at one of our showrooms."
+title = "nevada"
+modalname = "nevada"
 color = "white"
 +++

@@ -21,7 +21,7 @@ COLOR_CONTENT = '''+++
 title = "{0}"
 +++
 '''
-DESCRIPTION = "{0} is a beautiful {1} {2} from {3}. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out {0}'s pictures and come select a slab for your remodel at one of our showrooms."
+DESCRIPTION = "{0} is a beautiful {1} {2} from {3}. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out {0}'s pictures and come select a slab at one of our showrooms."
 
 DESCRIPTION_QUARTZ = "{0} is a premium {1} quartz manufactured by Teltos. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out {0}'s pictures or order a sample."
 
@@ -295,7 +295,13 @@ def ni(xls_file, output):
     for r in sorted(res['need_investigation']):
         click.echo(r, file=output)
 
-
+@cli.command()
+def update_descriptions():
+    """Update descriptions of all md files. Template in magi.py."""
+    mdfiles = _discover_mdfiles()
+    for name in mdfiles:
+        click.echo("rewriting {0}'s description".format(name))
+        _add_description(name)
 
 if __name__ == "__main__":
     cli()

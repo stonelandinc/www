@@ -1,8 +1,8 @@
 +++
-title = "labrador golden flake"
-modalname = "labrador_golden_flake"
 stonetype = "granite"
 origin = "brazil"
-description = "Labrador Golden Flake is a beautiful brown granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Labrador Golden Flake's pictures or order a sample."
+description = "Labrador Golden Flake is a beautiful brown granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Labrador Golden Flake's pictures and come select a slab at one of our showrooms."
+title = "labrador golden flake"
+modalname = "labrador_golden_flake"
 color = "brown"
 +++

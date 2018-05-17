@@ -1,8 +1,8 @@
 +++
-title = "golden typhoon"
-modalname = "golden_typhoon"
 stonetype = "granite"
 origin = "brazil"
-description = "Golden Typhoon is a beautiful beige granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Golden Typhoon's pictures or order a sample."
+description = "Golden Typhoon is a beautiful beige granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Golden Typhoon's pictures and come select a slab at one of our showrooms."
+title = "golden typhoon"
+modalname = "golden_typhoon"
 color = "beige"
 +++
