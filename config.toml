@@ -57,6 +57,10 @@ img = "img/social.jpg"
 	facebook = "https://www.facebook.com/stonelandinc"
 	linkedin = "https://www.linkedin.com/company/stoneland-inc-"
 	twitter = "https://twitter.com/stonelandinc"
+  pinterest = "https://www.pinterest.com/stonelandinc/"
+  instagram = "https://www.instagram.com/stonelandinc/"
+  youtube = "https://www.youtube.com/channel/UC296BXGZViG3sMJIz6XXogw"
+  houzz = "https://www.houzz.com/pro/dhruv-kar/stoneland-inc"
 
 [params.copyright]
 	text = "© 2017 Stoneland Inc."
