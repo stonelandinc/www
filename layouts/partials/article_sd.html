@@ -1,0 +1,29 @@
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "NewsArticle",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "{{ .Permalink }}"
+  },
+  "headline": "{{ .Title }}",
+  "image": [
+    "{{ .Site.BaseURL }}{{ .Params.Img | default .Site.Params.Img}}"
+   ],
+  "datePublished": "{{ .Date }}",
+  "dateModified": "{{ .Date }}",
+  "author": {
+    "@type": "Person",
+    "name": "{{ .Author }}"
+  },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Stoneland",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{ .Site.BaseURL }}img/full_logo.png"
+    }
+  },
+  "description": "{{ .Description }}"
+}
+</script>
