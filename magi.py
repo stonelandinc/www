@@ -21,7 +21,7 @@ COLOR_CONTENT = '''+++
 title = "{0}"
 +++
 '''
-DESCRIPTION = "{0} is a beautiful {1} {2} from {3}. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out {0}'s pictures or order a sample."
+DESCRIPTION = "{0} is a beautiful {1} {2} from {3}. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out {0}'s pictures and come select a slab for your remodel at one of our showrooms."
 
 DESCRIPTION_QUARTZ = "{0} is a premium {1} quartz manufactured by Teltos. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out {0}'s pictures or order a sample."
 

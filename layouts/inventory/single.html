@@ -55,10 +55,8 @@
     <div class="col-lg-4">
       <div class="container-fluid">
         <ul class="list-group">
-        <li class="list-group-item"><i class="fa fa-globe fa-2x" aria-hidden="true"></i> Origin: {{ title .Params.Origin }}</li>
-        <li class="list-group-item"><i class="fa fa-paint-brush fa-2x" aria-hidden="true"></i> Primary Color: {{ title .Params.Color }}</li
-        >
 
+        <li class="list-group-item"><i class="fa fa-comments" aria-hidden="true"></i> {{ .Description }}</li>
       </ul>
       <a style="margin-top:15px;" role="button" class="btn btn-danger nav-link active" href="{{ .Site.Params.Links.Visit.Link }}"><strong>Hand Select a Slab</strong></a>
       </div>
