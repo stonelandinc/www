@@ -2,16 +2,16 @@
   <div id="smartwizard">
     
     <ul class="largescreen" style="text-align: center;">
-      <li style="display: inline-block;"><a href="#step-0">1. Where</a></li>
-      <li style="display: inline-block;"><a href="#step-1">2. When</a></li>
-      <li style="display: inline-block;"><a href="#step-2">3. What</a></li>
-      <li style="display: inline-block;"><a href="#step-3">4. Who</a></li>
+      <li style="display: inline-block;"><a href="#step-1">Where</a></li>
+      <li style="display: inline-block;"><a href="#step-2">When</a></li>
+      <li style="display: inline-block;"><a href="#step-3">What</a></li>
+      <li style="display: inline-block;"><a href="#step-4">Who</a></li>
     </ul>
   
 
     <div class="form-group">
 
-      <div id="step-0" style="text-align: center;">
+      <div id="step-1" style="text-align: center;">
         <div class="row">
           <div class="col-lg-2"></div>
           <div class="col-lg-8" style="text-align: center;">
@@ -25,7 +25,7 @@
       </div>
 
         <div id="load" style="display:none;"><img src="{{ .Site.BaseURL }}img/ajax-loading.gif"/></div>
-          <div id="distancedisclaimer" style="display: none; margin-bottom: 25px;">All showrooms are more than 100 miles away. Maybe try searching for granite slabs closer to you?</div>
+          <div id="distancedisclaimer" style="display: none; margin-bottom: 25px;">All showrooms are more than 100 miles away. Maybe try searching for a natural stone supplier closer to you?</div>
         <div id="selectshowroom" class="row" style="text-align: center; justify-content: center; display: none;"><h3>Select a Showroom</h3></div>
         <div id="mce-LOCATION" class="row btn-group-toggle" data-toggle="buttons" style="display: none;">
 
@@ -59,7 +59,7 @@
     </div>
 
     
-    <div id="step-1">
+    <div id="step-2">
       <div class="row">
         <div class="col-lg-4"></div>
         <div class="col-lg-4" style="text-align: center; margin-top: 15px;">
@@ -72,7 +72,7 @@
 
 
 
-    <div id="step-2">
+    <div id="step-3">
       <div class="row">
         <div class="col-lg-2"></div>
         <div class="col-lg-8" style="text-align: center;">
@@ -84,7 +84,7 @@
 
 
 
-    <div id="step-3">
+    <div id="step-4">
 
       <div class="row">
          <div class="col-lg-2"></div>
@@ -175,7 +175,7 @@
   $(document).ready(function(){
     $('#smartwizard').smartWizard({
       keyNavigation: true,
-      transitionEffect: "fade",
+      transitionEffect: "slide",
     });
 
     // Add a Button to submit form on last step

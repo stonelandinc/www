@@ -6,7 +6,6 @@
     {{ partial "fbpixel.html" . }}
     <script src="https://maps.googleapis.com/maps/api/js?libraries=places&key=GOOGLE_MAPS_API_KEY"></script>
     <script type="text/javascript" src="{{ .Site.BaseURL }}js/jquery.smartwizard.min.js"></script>
-
     <script type="text/javascript" src="{{ .Site.BaseURL }}js/moment.min.js"></script>
     <script type="text/javascript" src="{{ .Site.BaseURL }}js/flatpicker.min.js"></script>
 
@@ -23,6 +22,65 @@
       <h1>{{ .Title }}</h1>
     </div>
 
+    <div class="container">
+    
+      <div class="bumpdowncenter">
+      <h3 id="step-1">How it Works</h3>
+        </div>
+    
+
+      <div class="row" style="margin-bottom: 50px;">
+        
+        <div class="col">
+          <div class="card" style="min-height: 230px;">
+            <h5 class="card-header bg-success text-white text-center">1. Find A Showroom</h5>
+            <div class="card-body">
+              Find the closest Stoneland showroom and make an apppointment below. <br/><br/>We'll try to have your colors ready to view. However, note this isn't always possible due to logistical reasons.
+            </div>
+          </div> 
+        </div>
+
+        <div class="col">
+          <div class="card" style="min-height: 230px;">
+          <h5 class="card-header bg-success text-white text-center">2. Select A Slab</h5>
+            <div class="card-body">
+              Come browse our showroom! We carry over <a href="{{ .Site.Params.Links.Inventory.Link }}">200 colors</a> of Granite, Quartz, Marble and Quartzite.<br/><br/> We'll work with you to find the perfect slab for your remodel.
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card" style="min-height: 230px;">
+            <h5 class="card-header bg-success text-white text-center">3. Enjoy Your Countertop!</h5>
+            <div class="card-body">
+              Once you've selected the perfect slab, we work with your chosen fabricator to get the slab delivered to their workshop. <br/><br/>After that, they finish up the install and voila! Your shiny new countertop!
+            </div>
+          </div>
+        </div>
+
+        <!--div class="col">
+          <div class="card text-center" style="min-height: 230px;">
+            <h5 class="card-header bg-success text-white">4.</h5>
+            <div class="card-body">
+              This is some text within a card body.
+            </div>
+          </div>
+        </div-->
+      </div>
+
+      <div class="row">
+        <div class="col text-center">
+
+          <h3>Take the first step below!</h3>
+
+        </div>
+      </div>
+   
+
+
+    <div class="bumpdowncenter">
+      <!--h3>Make an Appointment</h3-->
+    </div>
     <div id="content">
       <div class="container text-center">
       
@@ -30,6 +88,7 @@
         
       </div>
     </div>
+  </div>
 
     {{ partial "footer.html" . }}
     {{ partial "scripts.html" . }}
