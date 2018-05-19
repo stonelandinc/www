@@ -27,6 +27,7 @@ DESCRIPTION_QUARTZ = "{0} is a premium {1} quartz manufactured by Teltos. It's a
 
 
 
+
 class MDInventoryFile(object):
 
     def __init__(self, rawname):
@@ -61,16 +62,17 @@ class MDInventoryFile(object):
        
        
     # writes to file also
-    def add_key(self, key, *value):
+    def add_key(self, key, *value, write_to_file=True):
         if len(value) == 1:
             self.frontmatter[key] = value[0]
         else:
             self.frontmatter[key] = ""
         
-        with open(self.filepath,'w') as f:
-            f.write("+++\n")
-            f.write(toml.dumps(self.frontmatter))
-            f.write("+++")
+        if write_to_file:
+            with open(self.filepath,'w') as f:
+                f.write("+++\n")
+                f.write(toml.dumps(self.frontmatter))
+                f.write("+++")
 
         return self.frontmatter
 
@@ -149,6 +151,16 @@ def _add_description(name):
     
     return description
 
+
+def _add_catalog_slug(name):
+    catalog_slug = "{0}-{1}"
+    fn = MDInventoryFile(name)
+    one  = fn.frontmatter['title'].replace(" ", "-")
+    two = fn.frontmatter['stonetype']
+    catalog_slug = catalog_slug.format(one, two)
+    fn.add_key("slug", catalog_slug)
+
+
 # returns all inventory files in content/inventory
 def _discover_mdfiles(without_file_extension=False):
     inventory_files = []
@@ -169,8 +181,8 @@ def _discover_pictures():
     pictures = json.loads(r.content)['colors']
     return pictures
 
-def _compare(allxls, pictures, mdfiles):
-      
+
+def _compare(allxls, pictures, mdfiles): 
 
     sall = set(allxls)
     spic = set(pictures)

@@ -1,8 +1,9 @@
 +++
-stonetype = "granite"
+modalname = "white_ice"
+slug = "white-ice-granite"
 origin = "brazil"
 description = "White Ice is a beautiful white granite from Brazil. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out White Ice's pictures and come select a slab at one of our showrooms."
+stonetype = "granite"
 title = "white ice"
-modalname = "white_ice"
 color = "white"
 +++
