@@ -2,8 +2,9 @@
 modalname = "tan_brown"
 slug = "tan-brown-granite"
 origin = "india"
-description = "Tan Brown is a beautiful brown granite from India. It's an excellent choice for kitchen or bathroom countertops and flooring. Check out Tan Brown's pictures and come select a slab at one of our showrooms."
+description = "Tan Brown Granite, available in various slab sizes at Stonelend Inc. Visit Our showroom today. Make an appointment to see an expert consultant"
 stonetype = "granite"
-title = "tan brown"
+title = "Tan Brown Granite|kitchen Granite Countertop Slabs|StonelandInc|MO|IA"
 color = "brown"
+Keywords = "tan brown granite"
 +++
