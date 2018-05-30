@@ -3,6 +3,12 @@
 /products/*                     /inventory/       301
 /viewgallery.php                /inventory/       301
 /teltos-quartz/                 /quartz/teltos/   301
+/inventory/giallo_ornamental/	/inventory/giallo-ornamental-granite/
+/inventory/black_pearl/			/inventory/black-pearl-granite/
+/inventory/white_ice/			/inventory/white-ice-granite/
+/inventory/gray_star/			/inventory/gray-star-granite/
+/inventory/valle_nevado/		/inventory/valle-nevado-granite/
+
 
 # Redirect with a 302
 /quartz/                        /quartz/teltos/   302

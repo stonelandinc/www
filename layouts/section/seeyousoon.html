@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-US">
+
+  <head>
+    {{ partial "head.html" . }}
+    {{ partial "fbpixel.html" . }}
+  </head>
+
+  <body>
+    {{ partial "gtm_body.html" . }}
+    {{ partial "navbar.html" . }}
+
+    <div class="bumpdowncenter">
+      <h1>{{ .Title }}</h1>
+    </div>
+
+    <div id="content">
+      <div class="container text-center">
+        <h2>Looking forward to working with you :)<br/>Check your email for confirmation!</h2>
+        <h3><a href="{{ .Site.BaseURL }}">Home</a></h3>
+      </div>
+
+    </div>
+      
+   
+      {{ partial "scripts.html" . }}
+</body>
+</html>

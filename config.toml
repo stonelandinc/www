@@ -63,7 +63,7 @@ img = "img/social.jpg"
   houzz = "https://www.houzz.com/pro/dhruv-kar/stoneland-inc"
 
 [params.copyright]
-	text = "© 2017 Stoneland Inc."
+	text = "© 2018 Stoneland Inc."
 
 [params.team]
 	url = "/img/team.jpg"
