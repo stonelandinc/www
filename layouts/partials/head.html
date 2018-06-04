@@ -41,7 +41,7 @@
 {{ if eq .Title "Stoneland Granite & Marble | Natural Stone and Quartz" }}
   <title>Home | {{ .Site.Title }}</title>
 {{ else if eq .Type "inventory" }}
-  <title>{{ title .Title}} {{ title .Params.Stonetype }} | {{ .Site.Title }}</title>
+  <title>{{ with .Params.Metatitle }}{{.}}{{else}}{{title .Title}} {{title .Params.Stonetype}} | {{.Site.Title }}{{end}}</title>
 {{ else }}
   <title>{{ title .Title }} | {{ .Site.Title }}</title>
 {{ end }}

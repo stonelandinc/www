@@ -263,7 +263,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="container text-center">
         <div class="row is-flex">
         <div class="col-lg-6">
-  <div class="card" style="min-height: 730px; margin-bottom: 10px;">
+  <div class="card" style="min-height: 835px; margin-bottom: 10px;">
     <div class="card-body">
       <div class="card-header" style="margin-bottom: 50px;"><div class="card-title"><h3>Send Us a Note</h3></div></div>
    
@@ -279,13 +279,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span class="text-left">I am a:&nbsp&nbsp&nbsp&nbsp</span>
       
       <div class="radio-inline"><label><input type="radio" name="I am a" value="Homeowner" checked="checked">&nbspHomeowner&nbsp&nbsp&nbsp&nbsp</label></div>
-
+      
       <div class="radio-inline"><label><input type="radio" name="I am a" value="Fabricator">&nbspFabricator&nbsp&nbsp&nbsp&nbsp</label></div>
-
-      <div class="radio-inline"><label><input type="radio" name="I am a" value="Supplier">&nbspSupplier&nbsp&nbsp&nbsp&nbsp</label></div> 
-
+      
+      <div class="radio-inline"><label><input type="radio" name="I am a" value="Supplier">&nbspSupplier&nbsp&nbsp&nbsp&nbsp</label></div>
+      
       <div class="radio-inline"><label><input type="radio" name="I am a" value="Other">&nbspOther</label></div>
-
     </div>
       
     <div class="row justify-content-center">
@@ -322,20 +321,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="row justify-content-center" style="padding-top: 15px;">
       <span class="text-left">Send to:&nbsp&nbsp&nbsp</span>
       
-      <div class="radio-inline">
-        <label><input type="radio" name="sendto" checked="checked" value="St. Louis, MO">&nbspSt. Louis, MO&nbsp&nbsp&nbsp&nbsp</label>
-      </div>
 
-      <div class="radio-inline">
-        <label><input type="radio" name="sendto" value="Nixa, MO">&nbspNixa, MO (Ozark)&nbsp&nbsp&nbsp&nbsp</label>
-      </div>
+      <fieldset class="form-group">
+        <div class="row">
+          <div class="col-sm-12 text-left">
+        <div class="form-check">
+        <input class="form-check-input" type="radio" name="sendto" checked="checked" value="St. Louis, MO">
+        <label class="form-check-label">&nbspSt. Louis, MO&nbsp&nbsp&nbsp&nbsp</label>
+        </div>
 
-      <div class="radio-inline">
-        <label><input type="radio" name="sendto" value="Iowa City, IA">&nbspIowa City, IA</label>
-      </div> 
+        <div class="form-check">
+        <label class="form-check-label"><input class="form-check-input" type="radio" name="sendto" value="Nixa, MO">&nbspNixa, MO (Ozark)&nbsp&nbsp&nbsp&nbsp</label>
+        </div>
+
+        <div class="form-check">
+        <label><input class="form-check-input" type="radio" name="sendto" value="Iowa City, IA">&nbspIowa City, IA</label>
+        </div>
+      </div>
     </div>
+    </fieldset>
+  </div>
+    
 
-    <br>
+  <br>
 
     <div class="row justify-content-center" style="padding-top: 30px;">
       <button type="submit" class="btn-lg btn-primary">Submit</button>
@@ -348,21 +356,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
         <div class="col-lg-6">
-  <div id="locations" class="card" style="min-height: 730px;">
+  <div id="locations" class="card" style="min-height: 835px;">
     <div class="card-body">
       <div class="card-header" style="margin-bottom: 25px;"><div class="card-title"><h3>Locations</h3></div></div>
     
 
             
             <p class="card-text"><strong>St. Louis, MO</strong></p>
+            <a class="btn btn-success btn-sm" target="_blank" style="margin-bottom:10px;" href="https://search.google.com/local/writereview?placeid=ChIJf6E4T0Ey34cRpM8lGPiZuB0">Leave a Review!</a>
             <p class="card-text"><a href="https://goo.gl/maps/wQwk6pcS2p62" target="_blank">11631 Fairgrove Industrial Blvd. St. Louis, MO 63043</a></p>
             <p class="card-text">Phone: <a href="tel:314.291.2700">314.291.2700</a> | Fax: 314.291.1221</p>
             <p>Monday-Friday: 8a-5p | Saturday: 9a-1p</p>
 
+
             <br>
 
             
-            <p><strong>Springfield, MO (Ozark)</strong></p>
+            <p class="card-text"><strong>Springfield, MO (Ozark)</strong></p>
+            <a class="btn btn-success btn-sm" target="_blank" style="margin-bottom:10px;" href="https://search.google.com/local/writereview?placeid=ChIJ0yAJSZtlz4cR_7BZNcMuOb4">Leave a Review!</a>
             <p><a href="https://goo.gl/maps/t2KboehqwpN2" target="_blank">2166 N Fox Hollow Dr. W Nixa, MO 65714</a></p>
             <p>Phone: <a href="tel:417.449.4150">417.449.4150</a> | Fax: 417.449.4009</p>
             <p>Monday-Friday: 8a-4:30p | Saturday: By Appointment</p>
@@ -370,7 +381,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <br>
 
             
-            <p><strong>Iowa City, IA</strong></p>
+            <p class="card-text"><strong>Iowa City, IA</strong></p>
+            <a class="btn btn-success btn-sm" target="_blank" style="margin-bottom:10px;" href="https://search.google.com/local/writereview?placeid=ChIJxTzw015p5IcRIA5zzFt-n2g">Leave a Review!</a>
             <p><a href="https://goo.gl/maps/gCugD5191HM2" target="_blank">3515 Dolphin Dr. Iowa City, IA 52240</a></p>
             <p>Phone: <a href="tel:319.248.5332">319.248.5332</a> | Fax: 319.248.3519</p>
             <p class="nopadmar">Monday-Friday: 8a-4:30p | Saturday: 10a-12p</p>

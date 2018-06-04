@@ -1,13 +1,36 @@
 # Redirect with a 301
-/products/                      /inventory/       301
-/products/*                     /inventory/       301
-/viewgallery.php                /inventory/       301
-/teltos-quartz/                 /quartz/teltos/   301
-/inventory/giallo_ornamental/	/inventory/giallo-ornamental-granite/
-/inventory/black_pearl/			/inventory/black-pearl-granite/
-/inventory/white_ice/			/inventory/white-ice-granite/
-/inventory/gray_star/			/inventory/gray-star-granite/
-/inventory/valle_nevado/		/inventory/valle-nevado-granite/
+/products/                      					  /inventory/       301
+/products/*                     					  /inventory/       301
+/viewgallery.php                					  /inventory/       301
+/teltos-quartz/										  /quartz/teltos/   301
+/inventory/giallo_ornamental/	/inventory/giallo-ornamental-granite/	301
+/inventory/black_pearl/			/inventory/black-pearl-granite/			301
+/inventory/white_ice/			/inventory/white-ice-granite/			301
+/inventory/gray_star/			/inventory/gray-star-granite/			301
+/inventory/valle_nevado/		/inventory/valle-nevado-granite/		301
+/blog/2018.01.31/most-popular-granite-colors-2018/		/blog/most-popular-granite-colors-2018/			301
+/blog/2018.01.31/most-popular-granite-colors-2018/*		/blog/most-popular-granite-colors-2018/*		301
+/blog/2017.12.02/quartzvsgranite/	/blog/quartzvsgranite/				301
+/inventory/splendor_white/		/inventory/splendor-white-granite/		301	
+/about-us/						/about/									301
+/locations/						/contact/#locations						301
+/contact-iowa-city/				/contact/								301
+/portfolio_entries/granite/page/2/	/inventory/							301
+/sitemap.php					/sitemap.xml							301
+/facilities.php					/contact/#locations						301
+/contact-us/					/contact/								301
+/projects.php					/inventory/								301
+/services.php					/inventory/								301
+/contact_us.php					/contact/								301
+/index.php						/										301
+
+
+
+
+
+
+
+
 
 
 # Redirect with a 302

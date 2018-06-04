@@ -78,6 +78,7 @@ img = "img/social.jpg"
 		week_hours = "Monday-Friday: 8a-5p"
 		weekend_hours = "Saturday: 9a-1p"
 		map = "https://goo.gl/maps/wQwk6pcS2p62"
+		review = "https://search.google.com/local/writereview?placeid=ChIJf6E4T0Ey34cRpM8lGPiZuB0"
 
 	[params.locations.springfieldmo]
 		name = "Springfield, MO (Ozark)"
@@ -87,6 +88,7 @@ img = "img/social.jpg"
 		week_hours = "Monday-Friday: 8a-4:30p"
 		weekend_hours = "Saturday: By Appointment"
 		map = "https://goo.gl/maps/t2KboehqwpN2"
+		review = "https://search.google.com/local/writereview?placeid=ChIJ0yAJSZtlz4cR_7BZNcMuOb4"
 
 	[params.locations.iowacityia]
 		name = "Iowa City, IA"
@@ -96,6 +98,7 @@ img = "img/social.jpg"
 		week_hours = "Monday-Friday: 8a-4:30p"
 		weekend_hours = "Saturday: 10a-12p"
 		map = "https://goo.gl/maps/gCugD5191HM2"
+		review = "https://search.google.com/local/writereview?placeid=ChIJxTzw015p5IcRIA5zzFt-n2g"
 
 [params.employees]
 	

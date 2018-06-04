@@ -1,5 +1,5 @@
 <div class="col-lg-6">
-  <div class="card" style="min-height: 730px; margin-bottom: 10px;">
+  <div class="card" style="min-height: 835px; margin-bottom: 10px;">
     <div class="card-body">
       <div class="card-header" style="margin-bottom: 50px;"><div class="card-title"><h3>Send Us a Note</h3></div></div>
    
@@ -15,13 +15,12 @@
       <span class="text-left">I am a:&nbsp&nbsp&nbsp&nbsp</span>
       
       <div class="radio-inline"><label><input type="radio" name="I am a" value="Homeowner" checked="checked">&nbspHomeowner&nbsp&nbsp&nbsp&nbsp</label></div>
-
+      
       <div class="radio-inline"><label><input type="radio" name="I am a" value="Fabricator">&nbspFabricator&nbsp&nbsp&nbsp&nbsp</label></div>
-
-      <div class="radio-inline"><label><input type="radio" name="I am a" value="Supplier">&nbspSupplier&nbsp&nbsp&nbsp&nbsp</label></div> 
-
+      
+      <div class="radio-inline"><label><input type="radio" name="I am a" value="Supplier">&nbspSupplier&nbsp&nbsp&nbsp&nbsp</label></div>
+      
       <div class="radio-inline"><label><input type="radio" name="I am a" value="Other">&nbspOther</label></div>
-
     </div>
       
     <div class="row justify-content-center">
@@ -58,20 +57,29 @@
     <div class="row justify-content-center" style="padding-top: 15px;">
       <span class="text-left">Send to:&nbsp&nbsp&nbsp</span>
       
-      <div class="radio-inline">
-        <label><input type="radio" name="sendto" checked="checked" value="St. Louis, MO">&nbspSt. Louis, MO&nbsp&nbsp&nbsp&nbsp</label>
-      </div>
 
-      <div class="radio-inline">
-        <label><input type="radio" name="sendto" value="Nixa, MO">&nbspNixa, MO (Ozark)&nbsp&nbsp&nbsp&nbsp</label>
-      </div>
+      <fieldset class="form-group">
+        <div class="row">
+          <div class="col-sm-12 text-left">
+        <div class="form-check">
+        <input class="form-check-input" type="radio" name="sendto" checked="checked" value="St. Louis, MO">
+        <label class="form-check-label">&nbspSt. Louis, MO&nbsp&nbsp&nbsp&nbsp</label>
+        </div>
 
-      <div class="radio-inline">
-        <label><input type="radio" name="sendto" value="Iowa City, IA">&nbspIowa City, IA</label>
-      </div> 
+        <div class="form-check">
+        <label class="form-check-label"><input class="form-check-input" type="radio" name="sendto" value="Nixa, MO">&nbspNixa, MO (Ozark)&nbsp&nbsp&nbsp&nbsp</label>
+        </div>
+
+        <div class="form-check">
+        <label><input class="form-check-input" type="radio" name="sendto" value="Iowa City, IA">&nbspIowa City, IA</label>
+        </div>
+      </div>
     </div>
+    </fieldset>
+  </div>
+    
 
-    <br>
+  <br>
 
     <div class="row justify-content-center" style="padding-top: 30px;">
       <button type="submit" class="btn-lg btn-primary">Submit</button>

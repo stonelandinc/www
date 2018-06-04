@@ -1,27 +1,31 @@
 <div class="col-lg-6">
-  <div id="locations" class="card" style="min-height: 730px;">
+  <div id="locations" class="card" style="min-height: 835px;">
     <div class="card-body">
       <div class="card-header" style="margin-bottom: 25px;"><div class="card-title"><h3>Locations</h3></div></div>
     
 
             {{ $location := index .Site.Params.Locations.Stlouismo }}
             <p class="card-text"><strong>{{ $location.name }}</strong></p>
+            <a class="btn btn-success btn-sm" target="_blank" style="margin-bottom:10px;" href="{{ $location.review }}">Leave a Review!</a>
             <p class="card-text"><a href="{{ $location.map }}" target="_blank">{{ $location.address }}</a></p>
             <p class="card-text">Phone: <a href="tel:{{ $location.phone }}">{{ $location.phone }}</a> | Fax: {{ $location.fax }}</p>
             <p>{{ $location.week_hours }} | {{ $location.weekend_hours }}</p>
 
+
             <br>
 
             {{  $location := index .Site.Params.Locations.Springfieldmo }}
-            <p><strong>{{ $location.name }}</strong></p>
+            <p class="card-text"><strong>{{ $location.name }}</strong></p>
+            <a class="btn btn-success btn-sm" target="_blank" style="margin-bottom:10px;" href="{{ $location.review }}">Leave a Review!</a>
             <p><a href="{{ $location.map }}" target="_blank">{{ $location.address }}</a></p>
             <p>Phone: <a href="tel:{{ $location.phone }}">{{ $location.phone }}</a> | Fax: {{ $location.fax }}</p>
             <p>{{ $location.week_hours }} | {{ $location.weekend_hours }}</p>
 
             <br>
 
-            {{  $location := index .Site.Params.Locations.Iowacityia }}
-            <p><strong>{{ $location.name }}</strong></p>
+            {{ $location := index .Site.Params.Locations.Iowacityia }}
+            <p class="card-text"><strong>{{ $location.name }}</strong></p>
+            <a class="btn btn-success btn-sm" target="_blank" style="margin-bottom:10px;" href="{{ $location.review }}">Leave a Review!</a>
             <p><a href="{{ $location.map }}" target="_blank">{{ $location.address }}</a></p>
             <p>Phone: <a href="tel:{{ $location.phone }}">{{ $location.phone }}</a> | Fax: {{ $location.fax }}</p>
             <p class="nopadmar">{{ $location.week_hours }} | {{ $location.weekend_hours }}</p>
