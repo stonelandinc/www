@@ -6,6 +6,9 @@
   {{ partial "head.html" . }}
   {{ partial "fbpixel.html" . }}
   {{ partial "organization_sd.html" . }}
+  <!--Netlify Identity Widget (160 kb)-->
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+
 </head>
 
 <body>
@@ -25,7 +28,7 @@
   {{ partial "footer.html" . }}
   {{ partial "scripts.html" . }}
   
-
+  {{ partial "redirect-to-admin.html" . }}
 </body>
 
 </html>

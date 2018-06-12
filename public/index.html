@@ -49,6 +49,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 
 
+
 <script>
 (function() {
   if (window.location.hostname === "localhost") {
@@ -209,6 +210,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   ]
 }
 </script>
+
+  
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 
 </head>
 
@@ -373,10 +377,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="row" style="text-align: center;"><div class="col-sm"><small class="text-muted">© 2018 Stoneland Inc.</small></div></div>
 
     
-
-  
-
-    
   
   </div>
 
@@ -411,7 +411,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
   
-
+  <script>
+  if (window.netlifyIdentity) {
+    window.netlifyIdentity.on("init", user => {
+      if (!user) {
+        window.netlifyIdentity.on("login", () => {
+          document.location.href = "/admin/";
+        });
+      }
+    });
+  }
+</script>
 </body>
 
 </html>

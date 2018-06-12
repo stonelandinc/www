@@ -6,11 +6,11 @@ description = "Tarrazu Quartz is a beautiful brown quartz from China. An excelle
 stonetype = "quartz"
 title = "tarrazu"
 color = "brown"
-Metatitle = "Tarrazu Quartz for Kitchen Bath Foyer Stairs|Countertops| StonelandInc |IA | MO"
+Metatitle = "Tarrazu Quartz for Kitchen Bath Foyer Stairs| Countertops | StonelandInc | IA | MO"
 Keywords = "Tarrazu Quartz, Brown and Beige Color Quartz"
 +++
 
-# Tarrazu Quartz 
+## Tarrazu Quartz 
 
 Originating from China, **Tarrazu Quartz** offers a swirl of neutral shades of browns and beige, hints of white and grey. Perfect for those who want to make a bold statement or want the relaxing feel of *earth tones*. Reminiscent of a walk on the beach, this slab favors sand littered with lovely rock and shells, in colors that naturally occur 
 in the wild. 
