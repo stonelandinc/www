@@ -22,10 +22,11 @@
 
     </div>
 
-    <div class="row" style="text-align: center;"><div class="col-sm"><small class="text-muted">{{ .Site.Params.Copyright.Text }}</small></div></div>
+    <div class="row" style="text-align: center;">
+      <div class="col-sm"><small class="text-muted">{{ .Site.Params.Copyright.Text }}</small></div>
+      <div class="col-sm"><a href="{{ .Site.BaseURL }}{{ .Site.Params.Resources }}"><small class="text-muted">Resources</small></a></div>
+    </div>
 
-    
-  
   </div>
 
 </footer>

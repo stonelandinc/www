@@ -18,9 +18,9 @@ disableHugoGeneratorInject = "true"
 
 [params]
 
-sitedescription = "Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 2 other locations in Iowa City, IA and Springfield, MO."
-
-img = "img/social.jpg"
+  sitedescription = "Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 2 other locations in Iowa City, IA and Springfield, MO."
+  img = "img/social.jpg"
+  resources = "/resources/"
 
 
 [params.links]
@@ -57,10 +57,10 @@ img = "img/social.jpg"
 	facebook = "https://www.facebook.com/stonelandinc"
 	linkedin = "https://www.linkedin.com/company/stoneland-inc-"
 	twitter = "https://twitter.com/stonelandinc"
-  pinterest = "https://www.pinterest.com/stonelandinc/"
-  instagram = "https://www.instagram.com/stonelandinc/"
-  youtube = "https://www.youtube.com/channel/UC296BXGZViG3sMJIz6XXogw"
-  houzz = "https://www.houzz.com/pro/dhruv-kar/stoneland-inc"
+  	pinterest = "https://www.pinterest.com/stonelandinc/"
+  	instagram = "https://www.instagram.com/stonelandinc/"
+  	youtube = "https://www.youtube.com/channel/UC296BXGZViG3sMJIz6XXogw"
+  	houzz = "https://www.houzz.com/pro/dhruv-kar/stoneland-inc"
 
 [params.copyright]
 	text = "© 2018 Stoneland Inc."
@@ -69,7 +69,6 @@ img = "img/social.jpg"
 	url = "/img/team.jpg"
 
 [params.locations]
-	
 	[params.locations.stlouismo]
 		name = "St. Louis, MO"
 		phone = "314.291.2700"

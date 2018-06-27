@@ -1,0 +1,6 @@
++++
+title = "Locations"
+layout = "resources"
++++
+
+

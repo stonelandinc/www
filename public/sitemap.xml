@@ -44,8 +44,16 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/resources/locations/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/quartz/</loc>
     <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/resources/</loc>
   </url>
   
   <url>
