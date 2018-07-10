@@ -1,0 +1,48 @@
+---
+new_page_extension: md
+auto_deploy: false
+admin_path: 
+webhook_url: 
+sections:
+- path: content
+  label: Pages
+  create: all
+- path: content/contact
+  label: Contact
+  create: all
+- path: content/test
+  label: Test
+  create: all
+- path: content/blog
+  label: Blog
+  create: all
+- path: content/experimental
+  label: Experimental
+  create: all
+- path: content/quartz
+  label: Quartz
+  create: all
+- path: content/resources
+  label: Resources
+  create: all
+- path: content/visit
+  label: Visit
+  create: all
+- path: content/thanks
+  label: Thanks
+  create: all
+- path: content/seeyousoon
+  label: Seeyousoon
+  create: all
+- path: content/inventory
+  label: Inventory
+  create: all
+- path: content/about
+  label: About
+  create: all
+upload_dir: static/uploads
+public_path: "/uploads"
+front_matter_path: ''
+use_front_matter_path: false
+file_template: ":filename:"
+version: '0.43'
