@@ -3,10 +3,7 @@ title = "Stoneland Granite & Quartz | St. Louis, Iowa City & Springfield"
 baseURL = "https://www.stonelandinc.com/"
 googleAnalytics = "UA-80606144-2"
 disableHugoGeneratorInject = "true"
-
-[taxonomies]
-  brand = "brands"
-
+ 
 
 [blackfriday]
   plainIDAnchors = true

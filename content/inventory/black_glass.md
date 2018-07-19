@@ -2,12 +2,12 @@
 modalname = "black_glass"
 slug = "black-glass-quartz"
 origin = "china"
-brands = [ "teltos",]
 description = "Black Glass Quartz Manufactured by Teltos. It's an excellent choice for kitchen or bathroom countertops and flooring. Visit our nearest Showroom today."
 title = "black glass"
 metatitle = "Black Glass Quartz Countertops|Large Selection at Stoneland"
 Keywords = "Black Glass Quartz"
 color = "black"
+stonetype = "quartz"
 +++
 
 

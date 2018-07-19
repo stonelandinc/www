@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /inventory/
+Allow: /blog/
+Disallow: /css/
+Disallow: /js/
