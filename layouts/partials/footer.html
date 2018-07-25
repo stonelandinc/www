@@ -1,9 +1,10 @@
 <footer class="footer" style="margin-top: 50px;">
+ 
  <div class="container">
 
    	<!--div class="col-lg-4 col-sm-12 text-center"-->
     <div class="row" style="text-align: center;">
-      <div class="col-sm"><p class="text-muted"><a href="{{ .Site.BaseURL }}contact/#locations">Locations</a></p></div>
+     
 	     
       <div class="col-sm" style="text-align:center;">
         <ul class="list-inline">
@@ -16,14 +17,15 @@
           <li class="list-inline-item"><a href="{{ .Site.Params.Social.Houzz }}" target="_blank"><i class="fa fa-houzz sl-blue" aria-hidden="true"></i></a></li>
         </ul>
       </div>
+    </div>
 
-    <div class="col-sm" style="text-align: center;"><p class="text-muted"><a href="mailto:welcome@stonelandinc.com">welcome@stonelandinc.com</a></p></div>
-
-
+    <div class="row">
+    {{ partial "locations.html" . }}
     </div>
 
     <div class="row" style="text-align: center;">
       <div class="col-sm"><small class="text-muted">{{ .Site.Params.Copyright.Text }}</small></div>
+      <div class="col-sm"><small class="text-muted"><a href="mailto:welcome@stonelandinc.com">welcome@stonelandinc.com</a></small></div>
       <div class="col-sm"><a href="{{ .Site.BaseURL }}{{ .Site.Params.Resources }}"><small class="text-muted">Resources</small></a></div>
     </div>
 

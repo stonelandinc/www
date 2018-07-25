@@ -27,8 +27,8 @@
               <div class="row text-center list">
               	{{ $section := where $.Site.RegularPages "Section" "inventory"}}
                 {{ range $section }}
-            {{ $stonetype := .Params.Stonetype }}
-            {{ if eq $stonetype $stone }}
+                  {{ $stonetype := .Params.Stonetype }}
+                  {{ if eq $stonetype $stone }}
                 <div class="col-lg-3 col-md-4 col-xs-6">
                   <a href="{{ .Site.BaseURL }}inventory/{{ .Slug }}" class="d-block mb-4 h-100">
                     {{ $color := .Params.Modalname }}
