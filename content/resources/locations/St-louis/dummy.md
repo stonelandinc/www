@@ -14,7 +14,7 @@ The best materials used to ensure a durable, attractive, available, easy to clea
 
 {{< figure src="img/carousel/1.jpg" class="text-center" alt="st louis granite" width="100%" title="St. Louis Granite Store" >}}
 
-##Order Quartz Countertops in St. Louis: Availability and Features
+## Order Quartz Countertops in St. Louis: Availability and Features
 
 Quartz is known for its hardness and henceforth its durability. It is a shiny mineral and will give your countertop that royal look. You can obtain eye-catching quartz countertops in St. Louis from any Stoneland Showroom inventory. You can have them in colors of your choice as well; ranging from earthy brown to apple green to peach, red quartz.
 
