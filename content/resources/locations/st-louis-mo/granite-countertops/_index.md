@@ -1,18 +1,19 @@
 +++
 title = "St. Louis's Best Place to buy Granite Countertops"
-Author = "Dhruv Kar"
+author = "Dhruv Kar"
 description = "Buy granite countertop in St. Louis. Stoneland Inc is the best place to buy granite countertops. Visit our showroom in St. Louis today."
-date = "2018-7-23"
-slug = "Buy-granite-st-louis"
+date = "2018-07-23"
+url = "/resources/locations/st-louis-mo/buy-granite-countertops/"
 keywords = "granite st louis"
 img = "/img/carousel/1.jpg"
+layout = "resource"
 +++
 # Best Place to buy Granite in St. Louis MO
 Countertops attract huge attention when it comes to the interior designing of a room. The materials used to design the countertops determine the nature of the surface in terms of texture, durability, glamour and the easiness to maintain it. It is therefore recommended that you choose the materials to design your countertops wisely.
 
 The best materials used to ensure a durable, attractive, available, easy to clean and have a smooth texture are a granite, quartz, and marble. You can easily obtain granite countertops in St. Louis as well as the quartz and marble countertops. Stoneland Merchandises are the best suppliers of Granite, quartz and marble Countertops in St. Louis.
 
-{{< figure src="img/carousel/1.jpg" class="text-center" alt="st louis granite" width="100%" title="St. Louis Granite Store" >}}
+{{< figure src="/img/carousel/1.jpg" class="text-center" alt="st louis granite" width="100%" title="St. Louis Granite Store" >}}
 
 ## Order Quartz Countertops in St. Louis: Availability and Features
 
