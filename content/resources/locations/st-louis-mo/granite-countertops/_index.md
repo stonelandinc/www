@@ -10,7 +10,7 @@ layout = "resource"
 +++
 Countertops attract huge attention when it comes to the interior designing of a room. The materials used to design the countertops determine the nature of the surface in terms of texture, durability, glamour and the easiness to maintain it. It is therefore recommended that you choose the materials to design your countertops wisely.
 
-The best materials used to ensure a durable, attractive, available, easy to clean and have a smooth texture are a granite, quartz, and marble. You can easily obtain granite countertops in St. Louis as well as the quartz and marble countertops. Stoneland inc are the best suppliers of granite, quartz and marble countertops in St. Louis.
+The best materials used to ensure a durable, attractive, available, easy to clean and have a smooth texture are a granite, quartz, and marble. You can easily obtain granite countertops in St. Louis as well as the quartz and marble countertops. _Stoneland inc are the best suppliers of granite, quartz and marble countertops in St. Louis._
 
 {{< figure src="/img/carousel/1.jpg" class="text-center" alt="st louis granite" width="100%" title="St. Louis Granite Store" >}}
 
@@ -20,7 +20,7 @@ Quartz is known for its hardness and henceforth its durability. It is a shiny mi
 
 ## What to look for when selecting your Granite or Quartz Countertops in St. Louis
 
-**• Location**: Closest -local supplier_ showroom is important. Because that guarantees you the slab with the right color and feel that will suit your kitchen or bathroom. Stonelandinc carries a very large inventory of granite, Quartz and marble. So looking at the full slab is completely different experience compared to looking at the small sample pieces. Because the whole slab has its own unique pattern and texture that you cannot get with the sample pieces. Visit the nearest Stonelandinc Showroom in St. Lois and reserve a slab today.
+**• Location**: Closest -local supplier_ showroom is important. Because that guarantees you the slab with the right color and feel that will suit your kitchen or bathroom. Stonelandinc carries a very large inventory of granite, Quartz and marble. So looking at the full slab is completely different experience compared to looking at the small sample pieces. Because the whole slab has its own unique pattern and texture that you cannot get with the sample pieces. [Visit the nearest Stonelandinc Showroom in St. Louis](https://www.stonelandinc.com/visit/#step-1) and reserve a slab today.
 
 **• Size**: Make sure you are aware of the size of the space you want to glamorize.
     Measuring your space where the countertop is going to be installed, will help you a great deal in picking the right slab. Because all slabs are not same and you can order the same desin in exact measurement.if you know ahead of time how big and thick slab you want that will help supplier to reserve one for you ahead of time.
@@ -32,4 +32,4 @@ Marble countertops are very popular. If you are thinking of setting up a marble 
 
 All stones are all under one roof, which provides you additional choice of picking one over other. Granite and marble countertops are almost similar in terms of texture, resistance, and quality. Stoneland inc designer can help you pick the right stone within your budget. They have visualizer tools that can help you visualize your kitchen or bathroom with different colors and styles. 
 
-Once you choose your countertop mineral stone, make sure to pick a fabricator. Stonelandinc staff can help you with many fabricators who work with Stoneland inc regularly and provide an excellent design and cut. If you own retail store for construction and interior design materials, then collaborate with Stoneland inc. They can supply you with Granite, quartz or marble countertops at best wholesale prices.
+Once you choose your countertop mineral stone, make sure to pick a fabricator. Stonelandinc staff can help you with many fabricators who work with Stoneland inc regularly and provide an excellent design and cut. If you own retail store for construction and interior design materials, then collaborate with Stoneland inc. They can supply you with Granite, quartz or marble countertops at best wholesale prices. [Make an appointment with St. Louis Granite store](https://www.stonelandinc.com/visit/#step-1) today
