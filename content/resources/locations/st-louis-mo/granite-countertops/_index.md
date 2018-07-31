@@ -14,11 +14,11 @@ The best materials used to ensure a durable, attractive, available, easy to clea
 
 {{< figure src="/img/carousel/1.jpg" class="text-center" alt="st louis granite" width="100%" title="St. Louis Granite Store" >}}
 
-## Order Quartz Countertops in St. Louis: Availability and Features
+## Order Quartz Countertops in St. Louis: Availability and Features.
 
 Quartz is known for its hardness and henceforth its durability. It is a shiny mineral and will give your countertop that royal look. You can obtain eye-catching quartz countertops in St. Louis from any Stoneland inc showroom inventory. You can have them in colors of your choice as well; ranging from earthy brown to apple green to peach, red quartz.
 
-## What to look for when selecting your Granite or Quartz Countertops in St. Louis
+## What to look for when selecting your Granite or Quartz Countertops in St. Louis.
 
 **• Location**: Closest -local supplier_ showroom is important. Because that guarantees you the slab with the right color and feel that will suit your kitchen or bathroom. Stonelandinc carries a very large inventory of granite, Quartz and marble. So looking at the full slab is completely different experience compared to looking at the small sample pieces. Because the whole slab has its own unique pattern and texture that you cannot get with the sample pieces. [Visit the nearest Stonelandinc Showroom in St. Louis](https://www.stonelandinc.com/visit/#step-1) and reserve a slab today.
 
@@ -27,7 +27,7 @@ Quartz is known for its hardness and henceforth its durability. It is a shiny mi
 
 Quartz from Stonelandinc are well engineered to give them that stain and scratch resistance. Best quartz and _granite countertops in St. Louis_ are readily available for you in their showroom. But the right color and texture may not be in inventory so if you know the size of your countertop, it will help you locate the correct slab that will work for your project.
 
-## Marble Countertops in St. Louis; Availability and Features 
+## Marble Countertops in St. Louis; Availability and Features.
 Marble countertops are very popular. If you are thinking of setting up a marble countertop in St. Louis. Stoneland inc sources Marble from India to Italy. Depending on the color and texture you need you will find a wide variety to choose from at an affordable price. 
 
 All stones are all under one roof, which provides you additional choice of picking one over other. Granite and marble countertops are almost similar in terms of texture, resistance, and quality. Stoneland inc designer can help you pick the right stone within your budget. They have visualizer tools that can help you visualize your kitchen or bathroom with different colors and styles. 
