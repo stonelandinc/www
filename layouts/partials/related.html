@@ -1,0 +1,10 @@
+<div style="border-style:solid; text-align:center; padding:20px;">
+{{ $related := .Site.RegularPages.Related . | first 1 }}
+{{ with $related }}
+  {{ range . }}
+  	<p class="text-muted">Suggested Post</p>
+	<h3><a href="{{ .RelPermalink }}">{{ title .Title }}</a></h3>
+	
+  {{ end }}
+{{ end }}
+</div>

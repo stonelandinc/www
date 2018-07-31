@@ -123,7 +123,24 @@ disableHugoGeneratorInject = "true"
 		linkedin = "https://www.linkedin.com/in/ronald-hagemann-47b47539/"
 		order = 4
 
+[related]
+	# Only include matches with rank >= threshold. This is a normalized rank between 0 and 100.
+	threshold = 30
 
+	# To get stable "See also" sections we, by default, exclude newer related pages.
+	includeNewer = false
 
+	# Will lower case keywords in both queries and in the indexes.
+	toLower = false
 
-
+	[[related.indices]]
+	name = "color"
+	weight = 150
+	[[related.indices]]
+	name  = "author"
+	toLower = true
+	weight = 100
+	[[related.indices]]
+	name  = "date"
+	weight = 73
+	pattern = "2006"
