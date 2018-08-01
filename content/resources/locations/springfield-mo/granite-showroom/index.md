@@ -34,9 +34,9 @@ The showroom comes with a unique stone selection, making it the best place to bu
 The granite showroom has been dealing with natural stones since 1999. They have gained massive knowledge about Granite countertops in Springfield MO. This has allowed them to better their products for maximum customer satisfaction.
 
 
-Here are some tips on choosing Granite countertops in Springfield MO? 
+*Here are few tips on choosing Granite countertops in Springfield MO? *
 
-### thickness of Slab
+### Slab thickness
 
 Whenever you are buying granite countertops, you should consider choosing the thick ones, atleast three inches thick. They are less fragile, and their quality is better than that of the 1-inch countertops that require laminate edges and supports.
 
