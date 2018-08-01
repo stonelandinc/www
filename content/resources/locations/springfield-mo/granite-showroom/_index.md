@@ -15,7 +15,7 @@ If you want first-rate granite countertops, this showroom is one of the best pla
 
 ### Various Locations
 
-They have showrooms in multiple locations, These include one in Springfield MO and another in St. Louis MO. and one other in Iowa city, Iowa. Their first warehouse was in St. Louis, MO. You can visit them or contact them when you are looking for the best natural granite stones. Being local to you, they offer you the stones first hand experience right in your neck of woods. 
+They have showrooms in multiple locations, These include one in Springfield MO and another in St. Louis MO. and one other in Iowa city, Iowa. Their first warehouse was in St. Louis, MO. You can visit them or contact them when you are looking for the best natural granite stones. Being local to you, they offer you the first hand Stone experience right in your neck of woods. 
 
 ### Powerful Team
 
