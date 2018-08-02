@@ -1,7 +1,7 @@
 +++
 title = "5 Reasons to visit Granite Showroom in Springfield MO"
 description = "Are you looking for best granite in springfield MO? Explore Granite Countertops at our showroom in Springfield MO. Visit us today."
-url = "/resources/locations/springfield-MO/granite-showroom/"
+url = "/springfield-MO/granite-showroom/"
 keywords = "granite springfield MO"
 img = "/img/carousel/3.jpg"
 +++
