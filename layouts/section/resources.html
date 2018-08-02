@@ -14,13 +14,14 @@
     </div>
 
     <div id="content">
-      <div class="container text-center">
+      <div class="container">
       {{ .Content }}
       </div>
 
     </div>
       
-   
-      {{ partial "scripts.html" . }}
+   {{ partial "footer.html" . }}
+ 
+    {{ partial "scripts.html" . }}
 </body>
 </html>
