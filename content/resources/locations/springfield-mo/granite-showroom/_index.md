@@ -2,12 +2,13 @@
 title = "5 Reasons to visit Granite Showroom in Springfield MO"
 description = "Are you looking for best granite in springfield MO? Explore Granite Countertops at our showroom in Springfield MO. Visit us today."
 url = "/resources/locations/springfield-MO/granite-showroom/"
-keywords = "granite showroom in springfield MO"
+keywords = "granite springfield MO"
 img = "/img/carousel/3.jpg"
 +++
 
 Granite is a hard stone that occurs naturally. With its distinctive features, it enables you to enjoy a lot of benefits whenever you are using it. For instance, installing granite countertops will increase the ultimate value of your home. They are incredibly durable, and they enhance the appearance of your bathroom or kitchen. You will also love the unique looks that set them apart from other stones. If you want to find them in Springfield, you can visit the Granite Showroom in Springfield MO. The following are some of the reasons why you should do it.
 
+{{< figure src="img/carousel/2.jpg" class="text-center" alt="granite springfield MO" width="100%" >}}
 
 ### Quality Granite countertops in Springfield MO
 
