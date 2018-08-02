@@ -1,7 +1,7 @@
 +++
 title = "Best Yet Affordable Granite Countertops in Iowa City"
 description = "Are you looking for best granite countertops in Iowa City? Explore Granite Countertops at our showroom in Iowa City. Visit us today."
-url = "/resources/locations/iowa-city-ia/quartz-countertops/"
+url = "locations/iowa-city-ia/quartz-countertops/"
 keywords = "granite countertops in iowa city"
 img = "/img/carousel/2.jpg"
 
