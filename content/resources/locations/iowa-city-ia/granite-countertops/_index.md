@@ -7,7 +7,6 @@ img = "/img/carousel/2.jpg"
 
 +++
 
-## Fine Granite Options in Iowa City, Iowa
 ![Granite countertops Iowa city](https://stonelandinc.com/img/carousel/2.jpg "granite countertops Iowa City")
 Are you searching for world-class granite in Iowa City, Iowa? Reach us here at Stonelandinc Granite & Marble. We make an outstanding source for people who are looking to renovate their home or office with natural stone. It doesn't matter if you're looking for natural quartzite, marble, quartz or granite. Our masterful team will help you find and decide what is best for your project. We've been a force in the extensive countertop world since the end of the nineties. We initially established our business in Fairfield, Iowa. We debuted a warehouse in the spring of 2004 in beautiful St. Louis, Missouri and now have two additional branches located in Iowa City and Springfield, Missouri. 
 
