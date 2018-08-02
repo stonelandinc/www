@@ -15,7 +15,7 @@ Countertops attract major attention when it comes to the interior designing of a
 
 The best materials used to ensure a durable, attractive, available, easy to clean and have a smooth texture are a granite, quartz, and marble. You can easily obtain granite countertops in St. Louis as well as the quartz and marble countertops. _Stoneland inc are the best suppliers of granite, quartz and marble countertops in St. Louis._
 
-{{< figure src="/img/carousel/1.jpg" class="text-center" alt="st louis granite" width="100%" title="St. Louis Granite Store" >}}
+{{< figure src="/img/carousel/1.jpg" class="text-center" alt="st louis granite" width="100%" >}}
 
 ## Order Quartz Countertops in St. Louis: Availability and Features.
 
