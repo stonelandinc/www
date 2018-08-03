@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-US">
+
+  <head>
+    {{ partial "head.html" . }}
+    {{ partial "fbpixel.html" . }}
+  </head>
+
+  <body>
+    {{ partial "navbar.html" . }}
+
+
+    <div id="content">
+      <div class="container">
+      {{ .Content }}
+      </div>
+
+    </div>
+      
+   {{ partial "footer.html" . }}
+ 
+    {{ partial "scripts.html" . }}
+</body>
+</html>

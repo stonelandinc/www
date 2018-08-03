@@ -6,7 +6,7 @@ date = "2018-07-23"
 url = "/st-louis-mo/buy-granite-countertops/"
 keywords = "granite st louis"
 img = "/img/carousel/1.jpg"
-layout = "resources"
+layout = "locationpost"
 +++
 
 
