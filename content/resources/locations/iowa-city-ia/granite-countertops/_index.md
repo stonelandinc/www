@@ -17,7 +17,7 @@ Are you searching for world-class granite in Iowa City, Iowa? Reach us here at S
 
 If you are looking for granite countertops in Iowa City, Iowa, Stonelandinc has all the Stone choices you will ever need. We source our stone from many countries known to have the best variety in nature. We get them direct from the quarry and that saves you money in the end. When looking for countertops in natural stone, it is usually best to start with the Stone supplier like us, the variety and selection you get at Stonelandinc is second to none.  
 
-Our color choices include but are not restricted to Black Pearl, Antique White, Imperial Coffee, Gray Star, Ice Coffee and Kashmir Gold. There are many others beyond just those, too. We can offer you the greatest options in granite out there. We can also offer you rates that are reasonable and budget-friendly. Our quartz countertop choices are just as dazzling. Checkout our website for [inventory](https://stonelandinc.com/inventory/)  to see the inventory we carry.
+Our color choices include but are not restricted to Black Pearl, Antique White, Imperial Coffee, Gray Star, Ice Coffee and Kashmir Gold. There are many others beyond just those, too. We can offer you the greatest options in granite out there. We can also offer you rates that are reasonable and budget-friendly. Our quartz countertop choices are just as dazzling. Checkout our website for [inventory](https://stonelandinc.com/inventory/) we carry.
 
 ## How Our Friendly Staff Can Aid You
 
