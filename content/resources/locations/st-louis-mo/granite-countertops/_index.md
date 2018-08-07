@@ -10,8 +10,9 @@ layout = "locationpost"
 +++
 
 
-Countertops attract major attention when it comes to the interior designing of a room. The materials used to design the countertops determine the nature of the surface in terms of texture, durability, glamour and the easiness to maintain it. It is therefore recommended that you choose the materials to design your countertops wisely.
+## Explore beautiful granite counter tops in St. Louis
 
+Countertops attract major attention when it comes to the interior designing of a room. The materials used to design the countertops determine the nature of the surface in terms of texture, durability, glamour and the easiness to maintain it. It is therefore recommended that you choose the materials to design your countertops wisely.
 
 The best materials used to ensure a durable, attractive, available, easy to clean and have a smooth texture are a granite, quartz, and marble. You can easily obtain granite countertops in St. Louis as well as the quartz and marble countertops. _Stoneland inc are the best suppliers of granite, quartz and marble countertops in St. Louis._
 
