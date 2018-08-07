@@ -10,7 +10,7 @@ layout = "locationpost"
 +++
 
 
-## Explore beautiful granite counter tops in St. Louis
+## Explore beautiful granite countertops in St. Louis
 
 Countertops attract major attention when it comes to the interior designing of a room. The materials used to design the countertops determine the nature of the surface in terms of texture, durability, glamour and the easiness to maintain it. It is therefore recommended that you choose the materials to design your countertops wisely.
 
