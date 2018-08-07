@@ -11,7 +11,7 @@ Granite is a hard stone that occurs naturally. With its distinctive features, it
 
 {{< figure src="/img/carousel/3.jpg" class="text-center" alt="granite springfield MO" width="100%" >}}
 
-### Quality Granite countertops in Springfield MO
+## Quality Granite countertops in Springfield MO
 
 If you want first-rate granite countertops, this showroom is one of the best places to go to. They have a natural stone inventory that is more than 400, 000 sq. Feet. The inventory systems are organized, and their warehouse comes with even more order. This allows you to get the best and newest granite countertops whenever you need them.
 
@@ -34,7 +34,7 @@ The showroom comes with a unique stone selection, making it the best place to bu
 The granite showroom has been dealing with natural stones since 1999. They have gained massive knowledge about Granite countertops in Springfield MO. This has allowed them to better their products for maximum customer satisfaction.
 
 
-*Here are few tips on choosing Granite countertops in Springfield MO? *
+##Here are few tips on choosing Granite countertops in Springfield MO?
 
 ### Slab thickness
 
