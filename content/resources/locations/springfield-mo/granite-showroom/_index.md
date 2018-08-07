@@ -21,7 +21,7 @@ They have showrooms in multiple locations, These include one in Springfield MO a
 
 ### Powerful Team
 
-This is another reason why you should visit the Granite Showroom in Springfield MO. They have a great team that ensures that you get top-notch services. This ensures that all your individual needs are met. They are reputable for making sure that their clients get the full value of their money. Team is experienced in designing your countertop project, they can also help you deciding what kind of stone will work best for your project, based on your budget and usage. They can also help you with finding a fabricator, who will eventually cut and install the countertops for you.
+This is another reason why you should [visit the Granite Showroom in Springfield MO.] (https://www.stonelandinc.com/contact/) They have a great team that ensures that you get top-notch services. This ensures that all your individual needs are met. They are reputable for making sure that their clients get the full value of their money. Team is experienced in designing your countertop project, they can also help you deciding what kind of stone will work best for your project, based on your budget and usage. They can also help you with finding a fabricator, who will eventually cut and install the countertops for you.
 
 ### Excellent Stone Selection
 
