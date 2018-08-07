@@ -29,7 +29,7 @@ Quartz is known for its hardness and henceforth its durability. It is a shiny mi
 **• Size**: Make sure you are aware of the size of the space you want to glamorize.
     Measuring your space where the countertop is going to be installed, will help you a great deal in picking the right slab. Because all slabs are not same and you can order the same desin in exact measurement.if you know ahead of time how big and thick slab you want that will help supplier to reserve one for you ahead of time.
 
-[Quartz from Stonelandinc] (https://www.stonelandinc.com/inventory/quartz/) are well engineered to give them that stain and scratch resistance. Best quartz and _granite countertops in St. Louis_ are readily available for you in their showroom. But the right color and texture may not be in inventory so if you know the size of your countertop, it will help you locate the correct slab that will work for your project.
+[Quartz from Stonelandinc](https://www.stonelandinc.com/inventory/quartz/) are well engineered to give them that stain and scratch resistance. Best quartz and _granite countertops in St. Louis_ are readily available for you in their showroom. But the right color and texture may not be in inventory so if you know the size of your countertop, it will help you locate the correct slab that will work for your project.
 
 ## Marble Countertops in St. Louis; Availability and Features.
 Marble countertops are very popular. If you are thinking of setting up a marble countertop in St. Louis. Stoneland inc sources Marble from India to Italy. Depending on the color and texture you need you will find a wide variety to choose from at an affordable price. 
