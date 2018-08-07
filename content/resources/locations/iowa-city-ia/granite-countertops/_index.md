@@ -1,5 +1,6 @@
 +++
-customtitle="True" "Best Yet Affordable Granite Countertops in Iowa City"
+customtitle ="True" 
+title = "Best Yet Affordable Granite Countertops in Iowa City"
 description = "Are you looking for best granite countertops in Iowa City? Explore Granite Countertops at our showroom in Iowa City. Visit us today."
 url = "/iowa-city-ia/quartz-countertops/"
 keywords = "granite countertops in iowa city"
@@ -23,4 +24,4 @@ Our color choices include but are not restricted to Black Pearl, Antique White, 
 
 Our team members are committed and knowledgeable professionals who can help you make informed and well-rounded granite countertop decisions. Our Designers can help you decide on the type of Stone or color that will suite your project best. Experienced Staff will not only guide you but can also help you visualize the project with multiple options of stone. Once the stone or slab of stone is secured, then you can start looking for fabricator, which we can also help you with. We have relationships with most of the fabricators in the city and get you a best deal.
 
-We work closely with our clients to provide them with in-depth assistance. We possess top-notch equipment and tools that can assist you with visualizing kitchen or bathroom. We do ask that you bring few pictures of the current Space. Our design proficiency is unrivaled. We're a wholesale business that can charm you with natural stone options that epitomize strength, power and contemporary appeal. Contact us without hesitation to learn more about [quartz countertops](https://www.stonelandinc.com/inventory/quartz/) or [Granite countertops](https://www.stonelandinc.com/inventory/granite/) in Iowa City. 
+We work closely with our clients to provide them with in-depth assistance. We possess top-notch equipment and tools that can assist you with visualizing kitchen or bathroom. We do ask that you bring few pictures of the current Space. Our design proficiency is unrivaled. We're a wholesale business that can charm you with natural stone options that epitomize strength, power and contemporary appeal. Contact us without hesitation to learn more about [Quartz countertops](https://www.stonelandinc.com/inventory/quartz/) or [Granite countertops](https://www.stonelandinc.com/inventory/granite/) in Iowa City. 
