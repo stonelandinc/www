@@ -1,8 +1,8 @@
 +++
 customtitle = "True" 
-title = "St. Louis's Best Place to buy Granite Countertops"
+title = "Buy Granite in St. Louis"
 author = "Dhruv Kar"
-description = "Buy granite countertop in St. Louis. Stoneland Inc is the best place to buy granite countertops. Visit our showroom in St. Louis today."
+description = "Buy granite in St. Louis. Stoneland Inc is the best place to buy granite countertops. Visit our showroom in St. Louis today."
 date = "2018-07-23"
 url = "/st-louis-mo/buy-granite-countertops/"
 keywords = "granite st louis"
