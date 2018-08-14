@@ -17,7 +17,7 @@ disableHugoGeneratorInject = "true"
 
   sitedescription = "Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 2 other locations in Iowa City, IA and Springfield, MO."
   img = "img/social.jpg"
-  resources = "/resources/"
+  resources = "resources/"
 
 
 [params.links]

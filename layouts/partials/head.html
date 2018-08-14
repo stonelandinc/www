@@ -38,13 +38,16 @@
 <!--Google Analytics-->
 {{ partial "ga.html" . }}
 
-
-{{ if eq .Title "Stoneland Granite & Marble | Natural Stone and Quartz" }}
-  <title>Home | {{ .Site.Title }}</title>
-{{ else if eq .Type "inventory" }}
-  <title>{{ with .Params.Metatitle }}{{.}}{{else}}{{title .Title}} {{title .Params.Stonetype}} | {{.Site.Title }}{{end}}</title>
+{{ if isset .Params "customtitle" }}
+	<title>{{ .Title }}</title>
 {{ else }}
-  <title>{{ title .Title }} | {{ .Site.Title }}</title>
+	{{ if eq .Title "Stoneland Granite & Marble | Natural Stone and Quartz" }}
+	  <title>Home | {{ .Site.Title }}</title>
+	{{ else if eq .Type "inventory" }}
+	  <title>{{ with .Params.Metatitle }}{{.}}{{else}}{{title .Title}} {{title .Params.Stonetype}} | {{.Site.Title }}{{end}}</title>
+	{{ else }}
+	  <title>{{ title .Title }} | {{ .Site.Title }}</title>
+	{{ end }}
 {{ end }}
 
 <meta name="keywords" content="{{ .Keywords }}">
