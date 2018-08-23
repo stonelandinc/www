@@ -1,0 +1,9 @@
+<div style="border-style:solid; text-align:center; padding:20px;">
+{{ $related := $.Page.Params.Related  }}
+{{ $relatedtitle := $.Page.Params.Related_title }}
+
+<p class="text-muted">Suggested</p>
+<h3><a href="{{ .Site.BaseURL }}{{ $related }}">{{ $relatedtitle }}</a></h3>
+
+</div>
+<br>

@@ -22,13 +22,17 @@
 
     <div style="margin-bottom: 50px;">
       <div class="text-center" style="margin-bottom: 30px;"><div class="sharethis-inline-share-buttons"></div></div>
-      <img class="img img-fluid center-block" style="border-radius:5px; width: 700px;" src="{{ .Site.BaseURL }}{{ .Params.Img }}" />
+      
+      {{ if eq .Params.Showimage "true" }}
+        <img class="img img-fluid center-block" style="border-radius:5px; width: 700px;" src="{{ .Site.BaseURL }}{{ .Params.Img }}" />
+      {{ else }}
+        
+      {{ end }}
     </div>
         
         
         
     <p>{{ .Content }}</p>
-  {{ partial "related.html" . }}
 
     <br>
         
