@@ -28,12 +28,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/categories/</loc>
-    <lastmod>2017-12-02T00:00:00+00:00</lastmod>
-    <priority>0</priority>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/about/</loc>
   </url>
   
@@ -124,12 +118,6 @@
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/brown/</loc>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/categories/</loc>
-    <lastmod>2017-12-02T00:00:00+00:00</lastmod>
-    <priority>0</priority>
   </url>
   
   <url>
@@ -275,18 +263,6 @@
   <url>
     <loc>https://www.stonelandinc.com/</loc>
     <lastmod>2018-07-24T00:00:00+00:00</lastmod>
-    <priority>0</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/tags/tag1/</loc>
-    <lastmod>2017-12-02T00:00:00+00:00</lastmod>
-    <priority>0</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/tags/</loc>
-    <lastmod>2017-12-02T00:00:00+00:00</lastmod>
     <priority>0</priority>
   </url>
   

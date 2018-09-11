@@ -178,7 +178,8 @@ def _discover_mdfiles(without_file_extension=False):
 
 def _discover_pictures():
     r = requests.get(STONEAPI)
-    pictures = json.loads(r.content)['colors']
+    content = r.content.decode("ISO-8859-1")
+    pictures = json.loads(content)['colors']
     return pictures
 
 
@@ -195,7 +196,7 @@ def _compare(allxls, pictures, mdfiles):
     need_pictures = sall.difference(spic).intersection(smdf)
 
     # 010, 011, 001 - investigate why webpage/picture exists but not in all.xls
-    investigate1 = spic.difference(sall).difference(smdf)
+    investigate1 = spic.difference(sall).difference(smdf)       # 
     investigate2 = spic.intersection(smdf).difference(sall)
     investigate3 = smdf.difference(spic).difference(sall)
 
@@ -242,7 +243,7 @@ def nb(xls_file, output):
 @click.option('--output', '-o', default=None, type=click.File('w'), help="File to store output.")
 @click.option('--generate', '-g', is_flag=True, default=False, help="Create MD file for stones.")
 def nw(xls_file, output, generate):
-    """Stones that Need Webpages (stonelandinc.com)"""
+    """Stones that Need Webpages (stonelandinc.com). I.E Pictures exist."""
 
     allxls = XLSInventory(xls_file)
     inv = allxls.df['name'].tolist()
@@ -274,7 +275,7 @@ def nw(xls_file, output, generate):
 @click.argument('xls_file', default="All.xls", required=True)
 @click.option('--output', '-o', default=None, type=click.File('w'), help="File to store output.")
 def np(xls_file, output):
-    """Stones that Need Pictures (stoneapi.org)"""
+    """Stones that Need Pictures on stoneapi.org"""
 
     allxls = XLSInventory(xls_file)
     inv = allxls.df['name'].tolist()

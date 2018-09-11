@@ -1,4 +1,2 @@
 User-agent: *
-Disallow: /css/
-Disallow: /js/
 sitemap: https://www.stonelandinc.com/sitemap.xml

@@ -3,7 +3,8 @@ title = "Stoneland Granite & Quartz | St. Louis, Iowa City & Springfield"
 baseURL = "https://www.stonelandinc.com/"
 googleAnalytics = "UA-80606144-2"
 disableHugoGeneratorInject = "true"
- 
+
+disableKinds = ["taxonomy", "taxonomyTerm"] 
 
 [blackfriday]
   plainIDAnchors = true
@@ -12,6 +13,10 @@ disableHugoGeneratorInject = "true"
 
 [permalinks]
   blog = "/blog/:slug/"
+
+[taxonomies]
+    category = "categories"
+    tag = "tags"
 
 [params]
 
@@ -69,6 +74,7 @@ disableHugoGeneratorInject = "true"
 	[params.locations.stlouismo]
 		name = "St. Louis, MO"
 		phone = "314.291.2700"
+		tel_tag = "+13142912700"
 		fax = "314.291.1221"
 		address = "11631 Fairgrove Industrial Blvd. St. Louis, MO 63043"
 		week_hours = "Monday-Friday: 8a-5p"
@@ -79,6 +85,7 @@ disableHugoGeneratorInject = "true"
 	[params.locations.springfieldmo]
 		name = "Springfield, MO (Ozark)"
 		phone = "417.449.4150"
+		tel_tag = "+14174494150"
 		fax = "417.449.4009"
 		address = "2166 N Fox Hollow Dr. W Nixa, MO 65714"
 		week_hours = "Monday-Friday: 8a-4:30p"
@@ -89,6 +96,7 @@ disableHugoGeneratorInject = "true"
 	[params.locations.iowacityia]
 		name = "Iowa City, IA"
 		phone = "319.248.5332"
+		tel_tag = "+13192485332"
 		fax = "319.248.3519"
 		address = "3515 Dolphin Dr. Iowa City, IA 52240"
 		week_hours = "Monday-Friday: 8a-4:30p"
