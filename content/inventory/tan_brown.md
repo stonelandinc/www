@@ -11,7 +11,7 @@ color = "brown"
 Keywords = "tan brown granite"
 +++
 
-# Tan Brown Granite from India
+## Tan Brown Granite from India
 When it comes to adding style and flare to your home you cannot go wrong with granite. 
 **Granite counter tops** and **bathroom vanity tops** add beauty to the room that will last for years. 
 Granite is not only beautiful but durable as well. You can have a granite slab-shaped and placed nearly anywhere you want in your home.
