@@ -3,4 +3,5 @@ title = "Cedar Rapids, IA Location"
 +++
 
 
-#### [Granite Countertops In Cedar Rapids, Iowa](/cedar-rapids-ia/Granite-countertops/)
+#### [Granite Countertops In Cedar Rapids, Iowa](/cedar-rapids-ia/granite-countertops/)
+#### [Quartz Countertops In Cedar Rapids, Iowa](/cedar-rapids-ia/quartz-countertops/)
