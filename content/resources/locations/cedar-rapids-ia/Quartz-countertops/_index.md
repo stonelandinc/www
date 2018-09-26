@@ -5,7 +5,7 @@ description = "Stoneland Inc. is best place to buy quartz countertops in Cedar R
 date = "2018-9-26"
 url = "/cedar-rapids-ia/quartz-countertops/"
 slug = "quartz-countertops-cedar-rapids-iowa"
-keywords = "Quartz Countertops Cedar Rapids, Iowa" "Quartz Countertops Cedar Rapids, Iowa"
+keywords = "Quartz Countertops Cedar Rapids, Iowa", "Quartz Countertops Cedar Rapids, Iowa"
 img = "/img/quartz-countertops-in-cedar-rapids-iowa.jpg"
 +++
 
