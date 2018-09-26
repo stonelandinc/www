@@ -10,7 +10,7 @@ img = "/img/granite_countertops_cedar_rapids.jpg"
 layout = "locationpost"
 +++
 
-# Best place for Granite Countertops in Cedar Rapids Iowa
+# Best place for Granite Countertops in Cedar Rapids, Iowa
 
 
 When it comes to the Granite Iowa has, the state is usually considered to be the main source of the material. This is especially true with the premier natural stone supplier called **Stoneland**; created in 1999, the company has made three warehouses full of granite along with other natural stones as part of their mission to give their customers, not just the best materials used, but also the best service that can make any other company want to try to compete for it. 
