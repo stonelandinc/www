@@ -4,8 +4,9 @@ Author = "Dhruv Kar"
 description = "Buy granite countertops in Cedar Rapids, Iowa. We have excellent collection of granite countertops for your need. talk to us today."
 date = "2018-9-24"
 url = "/cedar-rapids-ia/granite-countertops/"
-keywords = **"Granite Countertops In Cedar Rapids, Iowa"**
+keywords = "Granite Countertops In Cedar Rapids Iowa"
 img = "/img/granite_countertops_cedar_rapids.jpg"
+layout = "locationpost"
 +++
 
 # Best place for Granite Countertops in Cedar Rapids Iowa
