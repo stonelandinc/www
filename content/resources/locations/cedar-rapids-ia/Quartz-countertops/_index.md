@@ -4,7 +4,7 @@ Author = "Dhruv Kar"
 description = "Stoneland Inc. is best place to buy quartz countertops in Cedar Rapids, IO. We have excellent variety of quartz countertops. Visit us today."
 url = "/cedar-rapids-ia/quartz-countertops/"
 keywords = "Quartz Countertops Cedar Rapids Iowa, Quartz Countertops Cedar Rapid Iowa"
-img = "/img/quartz-countertops-in-cedar-rapids-iowa.jpg"
+img = "/quartz-countertops-in-cedar-rapids-iowa.jpg"
 +++
 
 ## Why Stoneland Inc is the top Shop for Quartz countertops in Cedar Rapids, Iowa.
