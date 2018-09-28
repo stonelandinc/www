@@ -7,7 +7,7 @@ keywords = "Quartz Countertops Cedar Rapids Iowa, Quartz Countertops Cedar Rapid
 img = "/img/quartz-countertops-in-cedar-rapids-iowa.jpg"
 +++
 
-# Why Stoneland Inc is the top Shop for Quartz countertops in Cedar Rapids, Iowa.
+## Why Stoneland Inc is the top Shop for Quartz countertops in Cedar Rapids, Iowa.
 
 Cedar Rapids is well known for granite. In fact, the association goes back to some of the earliest days of local exploration. But that also means one has a lot of options when buying granite countertops. **Buying Quartz Cedar Rapids Iowa** style means going with the best. 
 
