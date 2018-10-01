@@ -12,7 +12,7 @@ Cedar Rapids is well known for granite. In fact, the association goes back to so
 
 And there's quite a few reasons why Stoneland Inc. is the top shop for **quartz countertops in cedar Rapids Iowa.** One of the most important has to do with Cedar Rapids itself. It's a local shop and uses the higher quality materials the region is known for. Given that the granite comes right from a local quarry you can be sure of the quality. 
 
-{{< figure src="/img/quartz-countertops-in-cedar-rapids.jpg" class="text-center" alt="quartz countertops cedar rapids">}}
+{{< figure src="/img/quartz-countertops-in-cedar-rapids-iowa.jpg" class="text-center" alt="quartz countertops cedar rapids">}}
 
 This expertise also extends to the staff. People who work in Stoneland Inc. know their granite and have what it takes to help. Quartz Iowa and local expertise go hand in hand. When considering Quartz Iowa style you need people who know the local landscape. They're not just there to help you **buy quartz countertops in Cedar Rapids Iowa.** They're also prepared to help you select the stone before going to the fabricator. 
 
