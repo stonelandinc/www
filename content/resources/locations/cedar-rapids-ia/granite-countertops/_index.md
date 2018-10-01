@@ -13,7 +13,7 @@ layout = "locationpost"
 
 When it comes to the Granite Iowa has, the state is usually considered to be the main source of the material. This is especially true with the premier natural stone supplier called **Stoneland**; created in 1999, the company has made three warehouses full of granite along with other natural stones as part of their mission to give their customers, not just the best materials used, but also the best service that can make any other company want to try to compete for it. 
 
-{{< figure src="img/IMG_00811.jpg" class="text-center" alt="granite countertops cedar rapids">}}
+{{< figure src="/img/IMG_00811.jpg" class="text-center" alt="granite countertops cedar rapids">}}
 
 So while you ask yourself what is the best company to help you with your need for granite countertops along with installing it, you may be looking for the right service with Stoneland! At Stoneland Granite and Marble, the selection is not only variable but the customer service at the location is also very good, and it is also regarded as such by people that own **granite countertops in Cedar Rapids** (or the Granite Iowa sells in general). Of course, not everyone will be able to find the **granite Cedar Rapids** sells, but it is still worth tagging along to see other showrooms available. 
 
