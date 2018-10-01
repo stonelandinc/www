@@ -3,9 +3,9 @@ customtitle ="True"
 title = "Granite Countertops In Cedar Rapids, Iowa"
 Author = "Dhruv Kar"
 description = "Buy granite countertops in Cedar Rapids, Iowa. We have excellent collection of granite countertops for your need. talk to us today."
-url="img/resources/2018.9.20/IMG_00811.jpg"
+url="/content/resources/cedar-rapids-countertops/granite-countertops"
 keywords = "Granite Countertops In Cedar Rapids Iowa"
-img = "/img/granite-countertops-cedar-rapids.jpg"
+img = "/img/resources/2018.9.20/IMG_00811.jpg"
 layout = "locationpost"
 +++
 
