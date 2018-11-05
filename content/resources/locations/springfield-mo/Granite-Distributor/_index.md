@@ -3,7 +3,7 @@ customtitle="True"
 title = "Top wholesale Granite Distributor near Springfield, MO"
 description = "Our objective is to offer quality granite stone products  in Springfield MO, You will find an impressive selection of granite countert.Visit us today."
 url = "/springfield-mo/granite-distributor/"
-keywords = "granite springfield MO, granite countertops springfield mo, Granite wholesale near springfield, mo""Granite distributor in springfield, MO"
+keywords = "granite springfield MO, granite countertops springfield mo, Granite wholesale near springfield mo, Granite distributor in springfield, MO"
 img = "/img/Resources/2018.11.2/granite-showroom-springfield.jpg"
 layout = "locationpost"
 +++
