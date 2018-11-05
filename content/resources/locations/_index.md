@@ -4,7 +4,7 @@ layout = "resources"
 +++
 
 ### [St Louis, Missouri Location](/resources/locations/st-louis-mo/)
-### [Maryland Heights, Missouri Location](/resources/locations/Marylans-Heights-MO/)
+### [Maryland Heights, Missouri Location](/resources/locations/Maryland-Heights-MO/)
 
 ### [Springfield, Missouri Location](/resources/locations/springfield-mo/)
 
