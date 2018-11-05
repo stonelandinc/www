@@ -11,7 +11,7 @@ layout = "locationpost"
 # Stoneland Inc. Is The Top Wholesale Distributor Near Springfield, MO.
 If you are a fabricator, Kitchen designer and looking for the best wholesale granite distributor near springfield Missouri, Stoneland Inc. will meet your needs. You will find that this granite wholesaler near Springfield Missouri typically is able to provide the slabs to the fabricators at wholesale prices. This allows you to save more money and provide countertops to your customers at very competitive prices.
 
-{{< figure src="/img/Resources/granite-showroom-springfield.jpg" class="text-center" alt="granite Distributor springfield MO" width="100%" >}}
+{{< figure src="/img/Resources/2018.11.2/granite-showroom-springfield.jpg" class="text-center" alt="granite Distributor springfield MO" width="100%" >}}
 
 ## A Large Variety of Products 
 They always have hundreds of different slabs in stock so you can easily find what you are looking for without a lot of hassle. These include stones of various thicknesses of 2 or 3 centimeters. They have a huge inventory of granite, marble and quartz. No matter what type of slab you are in search of, you will certainly find it at Stoneland Inc. 
