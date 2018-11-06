@@ -12,7 +12,7 @@ layout = "locationpost"
 # Wholesale Granite distributor near Maryland Heights, MO
 
 
-## Whole sale granite distributor:
+## Wholesale granite distributor:
 Are you a *Kitchen or bathroom countertop designer* ? Or are you a *fabricator for kitchen countertops*? Are you looking for a wholesale granite or natural stone distributor near Maryland Heights, MO? If so, look no further, We can be your choice *wholesale granite distributor*.
 
 We have multiple locations, such as this one in the suburb of *Maryland Heights, St. Louis* and other locations in *Springfield Missouri* and *Iowa city, Iowa*. But we can ship stone slabs anywhere within US. Look at the large inventory that we always have. Let your customers come and pick their slab right from our store. We have hundreds of different styles in Granite, Marble and Quartz, and being a wholesaler, our prices are hard to beat. We get the stone straight from the quarries in US and import from various countries, such as China, India, Brazil, Spain and Italy, with granite quarry, providing you the color, texture choice like none other. Always in stock.
