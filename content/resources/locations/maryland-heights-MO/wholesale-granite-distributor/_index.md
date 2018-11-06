@@ -1,7 +1,7 @@
 +++
 customtitle="True"
 title = "wholesale Granite Distributor near Maryland Heights, MO"
-description = "Being a wholesale Granite Distributer, our objective is to offer quality granite stone products  in Maryland Heights, MO, You will find an impressive selection of granite countert.Visit us today."
+description = "Being a wholesale Granite Distributer, our objective is to offer quality granite stone products  in Maryland Heights, MO, You will find an impressive selection of granite countertops.Visit us today."
 url = "/maryland-heights-mo/wholesale-granite-distributor/"
 keywords = "wholesale granite Maryland Heights MO, granite countertops Maryland-heights mo, Granite wholesale near Maryland Heights mo, Granite distributor in Maryland Heights MO"
 img = "/img/Resources/2018.11.2/granite-showroom-Maryland-Heights.jpg"
