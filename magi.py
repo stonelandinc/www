@@ -97,6 +97,8 @@ class XLSInventory(object):
 
         self._clean_frame()
     
+        
+    
     def _clean_frame(self):
         pat1 = re.compile('\d.*|t*\d.*|tt\s+\d*|aka:.*|:.*')
         pat2 = re.compile('\(.*\)')
@@ -135,6 +137,10 @@ class XLSInventory(object):
         self.df = self.df.drop_duplicates()
 
         return self.df
+    
+    def skugen(self):
+        for i in self.df.name:
+            i
 
 ####################
 # Internal functions
