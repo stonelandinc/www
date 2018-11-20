@@ -8,8 +8,10 @@
   
   <body>
   	{{ partial "gtm_body.html" . }}
+    <header>
+    {{ partial "holidaybar.html" . }}
     {{ partial "navbar.html" . }}
-
+</header>
 
     <div class="bumpdowncenter">
       <h1>{{ .Title }}</h1>
