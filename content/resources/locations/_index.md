@@ -11,3 +11,7 @@ layout = "resources"
 ### [Iowa City, Iowa Location](/resources/locations/iowa-city-ia/)
 
 ### [Cedar Rapids, Iowa Location](/resources/locations/Cedar-Rapids-ia/)
+
+### [O'fallon, MO Location](resources/locations/Ofallon-MO)
+
+### [St Charles, MO Location](resources/locations/St-charles-mo)
