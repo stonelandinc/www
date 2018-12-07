@@ -1,9 +1,7 @@
 +++
 customtitle="True"
 title = "Top Supplier of Granite Countertops near O'fallon, MO - Stone Land "
-description = "One way to make an advancement in your kitchen 
-to achieve this is to install new countertops. it's perfect for granite countertops everywhere- 
-kitchen, bath, or bar. Contact Now for More."
+description = "One way to make an advancement in your kitchen to achieve this is to install new countertops. it's perfect for granite countertops everywhere-kitchen, bath, or bar. Contact Now for More."
 url = "/Ofallon-MO/Granite-Countertops/"
 keywords = "wholesale granite O'fallon, MO, granite countertops O'fallon MO, Granite wholesale near O'fallon MO, Granite distributor in O'fallon MO"
 img = "img/Resources/2018.12.4/Granite-Countertops-near-Ofallon-MO.jpg"
