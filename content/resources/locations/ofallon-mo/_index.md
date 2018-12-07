@@ -1,1 +1,1 @@
-### [top supplier of Granite Countertops in O'fallon MO](/granite-countertops)
+### [top supplier of Granite Countertops in O'fallon MO](/ofallon-mo/granite-countertops)
