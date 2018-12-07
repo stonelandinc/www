@@ -1,8 +1,7 @@
 +++
 customtitle="True"
-title = "Best Wholesale Supplier of Quartz Countertops near St. Charles, MO - Stone Land Inc"
-description = "Get inspiration for your modern kitchen and bath from the stone land quartz countertop.
-a beautiful, natural stone option for your kitchen remodel. Contact for More."
+title = "Best Wholesale Supplier of Quartz Countertops near St. Charles, MO - Stone Land Inc" 
+description = "Get inspiration for your modern kitchen and bath from the stone land quartz countertop, A beautiful, natural stone option for your kitchen remodel. Contact for More."
 url = "/St-charles-mo/quartz-countertops-near-st-charles-mo"
 keywords = "wholesale Quartz Countertops near St. Charles, MO, Quartz Countertops near St. Charles, MO, Quartz wholesale Countertops near St. Charles, MO, Quartz distributor in St. Charles, MO"
 img = "/img/Resources/ 2018.12.4/quartz-countertops-near-st-charles-mo.jpg"
