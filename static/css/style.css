@@ -259,13 +259,20 @@ figure > img {
   margin-bottom:6px;
 }
 
-.thumbnailcolor {
+.thumbnail-color {
   width: 350px;
   height: 201.25px;
 }
 
 .thumbnail-employees {
   margin-bottom: 15px;
+}
+
+.thumbnail-bundle {
+  max-width: 850px;
+  max-height: 450px;
+  border-radius: 3px;
+  
 }
 
 .thumbnailcontainer {

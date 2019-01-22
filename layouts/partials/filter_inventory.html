@@ -1,16 +1,18 @@
 <script>
-  var options = { valueNames: [ 'stonename', 'stonetype', 'stonecolor', 'stoneorigin']};
+  var options = { valueNames: [ 'stonename', 'stonetype', 'stonecolor', 'stoneorigin', 'stonethickness']};
   var inventoryList = new List('colors', options);
 
   var updateList = function(){
     var value_stonetype = $("#stonetype_select").val()
     var value_stoneorigin = $("#stoneorigin_select").val()
     var value_stonecolor = $("#stonecolor_select").val()
-    
+    var value_stonethickness = $("#stonethickness_select").val()
+
     inventoryList.filter(function(item) {
       return  (_(value_stonetype).contains(item.values().stonetype) || !value_stonetype)
         && (_(value_stoneorigin).contains(item.values().stoneorigin) || !value_stoneorigin)
         && (_(value_stonecolor).contains(item.values().stonecolor) || !value_stonecolor)
+        && (_(value_stonethickness).contains(item.values().stonethickness) || !value_stonethickness)
     });
   }
 
@@ -20,17 +22,20 @@
       $("#stonetype_select").change(updateList);
       $("#stoneorigin_select").change(updateList);
       $("#stonecolor_select").change(updateList);
+      $("#stonethickness_select").change(updateList);
      
 
       var all_stonetype = [];
       var all_stoneorigin = [];
       var all_stonecolor = [];
+      var all_stonethickness = [];
      
       _(inventoryList.items).each(function(item){
 
         all_stonetype.push(item.values().stonetype)
         all_stoneorigin.push(item.values().stoneorigin)
-        all_stonecolor.push(item.values().stonecolor)               
+        all_stonecolor.push(item.values().stonecolor)
+        all_stonethickness.push(item.values().stonethickness)               
       });
 
 
@@ -47,6 +52,11 @@
       _(all_stonecolor).uniq().each(function(item){
         if (item != ''){
         $("#stonecolor_select").append('<option value="'+item+'">'+ item +'</option>')
+        }
+      });
+       _(all_stonethickness).uniq().each(function(item){
+        if (item != ''){
+        $("#stonethickness_select").append('<option value="'+item+'">'+ item +'cm</option>')
         }
       });
       
