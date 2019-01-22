@@ -4,3 +4,4 @@
 Icon*
 *.log
 __pycache__
+.vscode/
