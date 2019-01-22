@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en-US">
+
+  <head>
+  {{ partial "head.html" . }}
+  {{ partial "fbpixel.html" . }}
+  {{ partial "sharethis.html" . }}
+  </head>
+  
+  <body>
+    {{ partial "gtm_body.html" . }}
+
+    <header>
+    {{ partial "navbar.html" . }}
+    </header>
+
+   
+    <div class="row my-1">
+    <div class="col-lg-12 text-center">
+      <h1>
+        <strong>{{ title (.Params.Pagetitle | default .Title) }} | {{ range .Params.brands }} {{ title . }} {{ end }}{{ title .Params.Stonetype }}
+        </strong>
+        <h4>{{ .Params.Thickness }} cm</h4>
+      </h1>     
+    </div>
+    </div>
+    
+    <div class="row sticky-top justify-content-center" style="background-color:white;">
+      <div class="col-lg-4">
+        <a role="button" href="{{ .Site.BaseURL }}inventory" class="btn btn-default btn-light nav-link my-3">
+          <strong>Back to Inventory</strong>
+        </a>
+      </div>  
+ 
+    </div>
+
+    <div class="row justify-content-center">
+    <div class="col-lg-10">
+    <div class="my-3 text-center">   
+
+     
+      {{ $color := .Params.Modalname }}
+      {{ $alttitle := printf "%s%s%s" (title .Params.Pagetitle | default .Title) " " (title .Params.Stonetype) }}
+       
+      <img class="img-fluid" style="max-height: 600px;" src="{{ .Params.Img }}" alt="{{ title $alttitle }} is at Stoneland!" title="{{ title $alttitle }}"/>
+
+    </div>
+    </div>
+    </div>
+
+      <div class="row justify-content-center my-2">
+        <div class="col"><div class="my-3 sharethis-inline-share-buttons"></div></div>
+      </div>
+
+          <br><hr style="height:1px;border:none;color:#333;background-color:#333;"><br>
+
+      
+      <div id="content" class="site-content">
+        <div class="container justify-content-center">
+        {{ $title := .Title }}
+        {{ $stonetype := .Params.Stonetype }}
+        {{ $color := .Params.Color }}
+        {{ range .Pages }}
+          <div class="row content-center">
+            <div class="col-sm-3 col">
+              <ul class="list-group">
+                <li class="list-group-item"><strong>Bundle: {{ .Params.Bundle }}</strong></li>
+                <li class="list-group-item">Slabs Left: {{ .Params.Totalslabs }} <i>({{ .Params.Totalsqft }} sqft)</i></li>
+                <li class="list-group-item">Height: {{ .Params.Height}} in.</li>
+                <li class="list-group-item">Length: {{ .Params.Length}} in.</li>
+                <li class="list-group-item">Finish: {{ title .Params.Finish}}</li>
+                <li class="list-group-item">Thickness: {{ .Params.Thickness }}</li>
+              </ul>
+            </div>
+
+            <div class="col-sm-9 text-center">
+              <img class="img-fluid" src="{{ .Params.Img }}">
+              <br>
+              <br>
+              <button type="button" class="btn btn-default btn-primary mx-3" onclick="filesave('{{ .Params.Img }}', '{{ $title }}_{{ $stonetype }}_bundle-{{ .Params.Bundle }}')">Download Bundle Image</button>
+              <a class="btn btn-default btn-success" href="mailto:welcome@stonelandinc.com?subject=Bundle%20{{ .Params.Bundle }}%20({{ title $title }}%20{{ title $stonetype }})">Reserve Slab or Bundle</a>
+            </div>
+
+          </div>
+          <br><hr><br>
+        {{ end }} 
+      
+        </div>    
+      </div>
+            
+ 
+    
+    <script type="text/javascript">
+      var LazyLoad = new LazyLoad();
+    </script>
+    
+
+    <script>
+      function filesave (url, filename) {
+        var cors = "https://stonecors.herokuapp.com/";
+        var imgurl = url.split("://")[1];
+        $.get(saveAs(cors+imgurl, filename))
+      }
+    </script>
+
+    {{ partial "footer.html" . }}
+    {{ partial "scripts.html" . }}   
+
+
+  </body>
+</html>
+
+

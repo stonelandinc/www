@@ -12,7 +12,7 @@
     {{ partial "gtm_body.html" . }}
     <header>
     
-  	{{ partial "navbar.html" . }}
+    {{ partial "navbar.html" . }}
   </header>
 
   <div class="site-content">
@@ -23,10 +23,10 @@
       <h1>
         <strong>{{ title (.Params.Pagetitle | default .Title) }} | {{ range .Params.brands }} {{ title . }} {{ end }}{{ title .Params.Stonetype }}
         </strong>
-      </h1>
-       
+      </h1>     
     </div>
     </div>
+
     <div class="row sticky-top justify-content-center" style="background-color:white;">
       <div class="col-lg-4">
         <a role="button" href="{{ .Site.BaseURL }}inventory" class="btn btn-primary nav-link  my-3">
@@ -69,10 +69,7 @@
       {{ partial "sharethis.html" . }}
     </div>
     </div>
-
-
-
-  </div>
+    </div>
 
 
      

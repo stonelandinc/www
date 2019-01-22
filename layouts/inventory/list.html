@@ -10,14 +10,14 @@
     {{ partial "gtm_body.html" . }}
 
     <header>
-    
     {{ partial "navbar.html" . }}
   </header>
+
     <div class="bumpdowncenter" id="colors">
       <h1>{{ .Title }}</h1>
     
 
-      <div id="content" class="site-content">
+      <div id="content" >
         <div class="container">
  
        
@@ -33,36 +33,45 @@
                     <option value="">All Types&nbsp;</option>
                   </select>
 
-                  <select class="form-control  my-3 mx-2" id="stoneorigin_select">
+                  <!--select class="form-control  my-3 mx-2" id="stoneorigin_select">
                     <option value="">All Origins&nbsp;</option>
-                  </select>
+                  </select-->
 
                   <select class="form-control my-3 mx-2" id="stonecolor_select">
                     <option value="">All Colors&nbsp;</option>
-
                   </select>   
+
+                  <select class="form-control my-3 mx-2" id="stonethickness_select">
+                    <option value="">All Thicknesses&nbsp;</option>
+                  </select>
 
                 </div>
               </form>
             
-       
              
               <div class="row text-center list">
-              
-                {{ range .Data.Pages }}
-      
-                  {{ partial "color.html" . }}
-      
+
+                {{ range .Sections }}
+                <div class="col-lg-3 col-md-4 col-xs-6">
+       
+
+                  <!--a href="{{ .Site.BaseURL }}inventory/{{ .Slug }}/" class="d-block mb-4 h-100"-->
+                  <a href="{{ .Permalink }}" class="d-block mb-4 h-100">
+
+                  <img class="img-fluid img-thumbnail thumbnail-color" src="{{ .Site.BaseURL }}img/loading.gif" data-src="{{ .Params.Img }}" alt="{{ .Title }}" />
+
+                    <div class="caption" style="text-align: center;">
+                    <p><strong class="stonename">{{ title (.Params.Pagetitle | default .Title) }}</strong> | <i class="stonetype">{{ title .Params.Stonetype }}</i></p>
+                    <p class="stoneorigin", style="display: none;">{{ title .Params.Origin }}</p>
+                    <p><span class="stonecolor", style="display: none;">{{ title .Params.Color }}</span></p>
+                    <p><span class="stonethickness", style="display: none;">{{ title .Params.Thickness }}</span></p>
+                    </div>
+                  </a>
+
+                </div>
                 {{ end }}
-
-            
                 {{ partial "filter_inventory.html" . }}
-
-
               </div>
- 
-            </div>
-        
         
         </div>
             
