@@ -34,7 +34,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 
   [params.links.inventory]
     link = "/inventory/"
-    display = "Catalog"
+    display = "Real-Time Inventory"
     order = "2"
 
   [params.links.blog]

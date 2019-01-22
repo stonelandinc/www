@@ -39,7 +39,11 @@
 
                   <select class="form-control my-3 mx-2" id="stonecolor_select">
                     <option value="">All Colors&nbsp;</option>
-                  </select>   
+                  </select>
+
+                  <select class="form-control my-3 mx-2" id="stonefinish_select">
+                    <option value="">All Finishes&nbsp;</option>
+                  </select>
 
                   <select class="form-control my-3 mx-2" id="stonethickness_select">
                     <option value="">All Thicknesses&nbsp;</option>
@@ -64,6 +68,7 @@
                     <p><strong class="stonename">{{ title (.Params.Pagetitle | default .Title) }}</strong> | <i class="stonetype">{{ title .Params.Stonetype }}</i></p>
                     <p class="stoneorigin", style="display: none;">{{ title .Params.Origin }}</p>
                     <p><span class="stonecolor", style="display: none;">{{ title .Params.Color }}</span></p>
+                    <p><span class="stonefinish", style="display: none;">{{ title .Params.Finish }}</span></p>
                     <p><span class="stonethickness", style="display: none;">{{ title .Params.Thickness }}</span></p>
                     </div>
                   </a>

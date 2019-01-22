@@ -1,5 +1,5 @@
 <script>
-  var options = { valueNames: [ 'stonename', 'stonetype', 'stonecolor', 'stoneorigin', 'stonethickness']};
+  var options = { valueNames: [ 'stonename', 'stonetype', 'stonecolor', 'stoneorigin', 'stonethickness', 'stonefinish']};
   var inventoryList = new List('colors', options);
 
   var updateList = function(){
@@ -7,12 +7,14 @@
     var value_stoneorigin = $("#stoneorigin_select").val()
     var value_stonecolor = $("#stonecolor_select").val()
     var value_stonethickness = $("#stonethickness_select").val()
+    var value_stonefinish = $("#stonefinish_select").val()
 
     inventoryList.filter(function(item) {
       return  (_(value_stonetype).contains(item.values().stonetype) || !value_stonetype)
         && (_(value_stoneorigin).contains(item.values().stoneorigin) || !value_stoneorigin)
         && (_(value_stonecolor).contains(item.values().stonecolor) || !value_stonecolor)
         && (_(value_stonethickness).contains(item.values().stonethickness) || !value_stonethickness)
+        && (_(value_stonefinish).contains(item.values().stonefinish) || !value_stonefinish)
     });
   }
 
@@ -23,19 +25,21 @@
       $("#stoneorigin_select").change(updateList);
       $("#stonecolor_select").change(updateList);
       $("#stonethickness_select").change(updateList);
-     
+      $("#stonefinish_select").change(updateList);
 
       var all_stonetype = [];
       var all_stoneorigin = [];
       var all_stonecolor = [];
       var all_stonethickness = [];
-     
+      var all_stonefinish = [];
+
       _(inventoryList.items).each(function(item){
 
         all_stonetype.push(item.values().stonetype)
         all_stoneorigin.push(item.values().stoneorigin)
         all_stonecolor.push(item.values().stonecolor)
-        all_stonethickness.push(item.values().stonethickness)               
+        all_stonethickness.push(item.values().stonethickness)
+        all_stonefinish.push(item.values().stonefinish)               
       });
 
 
@@ -57,6 +61,11 @@
        _(all_stonethickness).uniq().each(function(item){
         if (item != ''){
         $("#stonethickness_select").append('<option value="'+item+'">'+ item +'cm</option>')
+        }
+      });
+      _(all_stonefinish).uniq().each(function(item){
+        if (item != ''){
+        $("#stonefinish_select").append('<option value="'+item+'">'+ item +'</option>')
         }
       });
       
@@ -96,8 +105,8 @@
     options.each(function(i, o) {
         o.value = arr[i].v;
         $(o).text(arr[i].t);
+      });
     });
-  });
 
     $(function() {
     var options = $('select#stoneorigin_select option');
@@ -114,8 +123,27 @@
         
         o.value = arr[i].v;
         $(o).text(arr[i].t);
+      });
     });
-  });
+
+    $(function() {
+    var options = $('select#stonefinish_select option');
+    var arr = options.map(function(_, o) {
+        return {
+            t: $(o).text(),
+            v: o.value
+        };
+    }).get();
+    arr.sort(function(o1, o2) {
+        return o1.t > o2.t ? 1 : o1.t < o2.t ? -1 : 0;
+    });
+    options.each(function(i, o) {
+        
+        o.value = arr[i].v;
+        $(o).text(arr[i].t);
+      });
+    });
+    
 
 </script>
               
