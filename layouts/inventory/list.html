@@ -4,6 +4,7 @@
   <head>
   {{ partial "head.html" . }}
   {{ partial "fbpixel.html" . }}
+  <link rel="stylesheet" href="{{ .Site.BaseURL }}css/outofstock_ribbon.css">
   </head>
   
   <body>
@@ -60,7 +61,9 @@
        
 
                   <!--a href="{{ .Site.BaseURL }}inventory/{{ .Slug }}/" class="d-block mb-4 h-100"-->
+                  <div class="imgcontainer">
                   <a href="{{ .Permalink }}" class="d-block mb-4 h-100">
+
 
                   <img class="img-fluid img-thumbnail thumbnail-color" src="{{ .Site.BaseURL }}img/loading.gif" data-src="{{ .Params.Img }}" alt="{{ .Title }}" />
 
@@ -73,6 +76,7 @@
                     <p><span class="stonecolor", style="display: none;">{{ title .Params.Color }}</span></p>
                     </div>
                   </a>
+                  </div>
 
                 </div>
                 {{ end }}

@@ -9,4 +9,5 @@ color = "beige"
 thickness = "3.0"
 finish = "brushed"
 type = "bundle"
+instock = "true"
 +++

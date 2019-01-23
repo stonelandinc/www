@@ -9,4 +9,5 @@ color = "blue-gray with gold veins"
 thickness = "3.0"
 finish = "polished"
 type = "bundle"
+instock = "false"
 +++

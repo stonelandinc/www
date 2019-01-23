@@ -9,4 +9,5 @@ color = "cream-brown"
 thickness = "3.0"
 finish = "polished"
 type = "bundle"
+instock = "true"
 +++

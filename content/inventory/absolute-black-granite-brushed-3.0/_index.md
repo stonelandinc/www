@@ -9,4 +9,5 @@ color = "black"
 thickness = "3.0"
 finish = "brushed"
 type = "bundle"
+instock = "false"
 +++

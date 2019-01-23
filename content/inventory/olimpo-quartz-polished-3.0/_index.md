@@ -9,4 +9,5 @@ color = "beige-white with gold spots"
 thickness = "3.0"
 finish = "polished"
 type = "bundle"
+instock = "true"
 +++

@@ -9,4 +9,5 @@ color = "gray"
 thickness = "1.8"
 finish = "polished"
 type = "bundle"
+instock = "false"
 +++

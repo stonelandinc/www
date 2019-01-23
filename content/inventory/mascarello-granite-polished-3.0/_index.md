@@ -9,4 +9,5 @@ color = "yellow"
 thickness = "3.0"
 finish = "polished"
 type = "bundle"
+instock = "false"
 +++
