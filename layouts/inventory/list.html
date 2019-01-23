@@ -65,11 +65,12 @@
                   <img class="img-fluid img-thumbnail thumbnail-color" src="{{ .Site.BaseURL }}img/loading.gif" data-src="{{ .Params.Img }}" alt="{{ .Title }}" />
 
                     <div class="caption" style="text-align: center;">
-                    <p><strong class="stonename">{{ title (.Params.Pagetitle | default .Title) }}</strong> | <i class="stonetype">{{ title .Params.Stonetype }}</i></p>
+
+
+                    <p style="margin-bottom:0"><strong class="stonename">{{ title (.Params.Pagetitle | default .Title) }}</strong></p>
+                    <p><small><span class="stonetype">{{ title .Params.Stonetype }}</span> | <span class="stonefinish">{{ title .Params.Finish }}</span> | <span class="stonethickness">{{ title .Params.Thickness }} cm</span></small></p>
                     <p class="stoneorigin", style="display: none;">{{ title .Params.Origin }}</p>
                     <p><span class="stonecolor", style="display: none;">{{ title .Params.Color }}</span></p>
-                    <p><span class="stonefinish", style="display: none;">{{ title .Params.Finish }}</span></p>
-                    <p><span class="stonethickness", style="display: none;">{{ title .Params.Thickness }}</span></p>
                     </div>
                   </a>
 

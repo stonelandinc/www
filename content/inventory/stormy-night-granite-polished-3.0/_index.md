@@ -1,6 +1,6 @@
 +++
 modalname = "stormy_night"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/33375_Bundle_12147.jpg"
 origin = ""
 description = "Stormy Night is a granite"
 stonetype = "granite"
