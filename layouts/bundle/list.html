@@ -22,9 +22,15 @@
     
       <h1>
         <strong>{{ title (.Params.Pagetitle | default .Title) }} {{ range .Params.brands }} {{ title . }} {{ end }}
-        </strong>
+        </strong></h1>
         <h4>{{ title .Params.Stonetype }} | {{ title .Params.Finish }} | {{ .Params.Thickness }} cm</h4>
-      </h1>     
+        
+                     
+                            {{ if eq .Params.Instock "false"}}
+                      <div class="badge badge-danger"><small>NOT IN STOCK</small></div>
+                    {{ else }}
+                      <div class="badge badge-success"><small>IN STOCK</small></div>
+                    {{ end }}
     </div>
     </div>
     
@@ -70,8 +76,8 @@
                 <li class="list-group-item">Slabs Left: {{ .Params.Totalslabs }} <i>({{ .Params.Totalsqft }} sqft)</i></li>
                 <li class="list-group-item">Height: {{ .Params.Height}} in.</li>
                 <li class="list-group-item">Length: {{ .Params.Length}} in.</li>
-                <li class="list-group-item">Finish: {{ title .Params.Finish}}</li>
-                <li class="list-group-item">Thickness: {{ .Params.Thickness }}</li>
+                <!--li class="list-group-item">Finish: {{ title .Params.Finish}}</li-->
+                <!--li class="list-group-item">Thickness: {{ .Params.Thickness }}</li-->
               </ul>
             </div>
 

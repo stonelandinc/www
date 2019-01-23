@@ -4,7 +4,7 @@
   <head>
   {{ partial "head.html" . }}
   {{ partial "fbpixel.html" . }}
-  <link rel="stylesheet" href="{{ .Site.BaseURL }}css/outofstock_ribbon.css">
+  
   </head>
   
   <body>
@@ -61,12 +61,19 @@
        
 
                   <!--a href="{{ .Site.BaseURL }}inventory/{{ .Slug }}/" class="d-block mb-4 h-100"-->
-                  <div class="imgcontainer">
+                  
                   <a href="{{ .Permalink }}" class="d-block mb-4 h-100">
 
+                    <div class="imgcontainer">
+                    <img class="img-fluid img-thumbnail thumbnail-color" src="{{ .Site.BaseURL }}img/loading.gif" data-src="{{ .Params.Img }}" alt="{{ .Title }}" />
 
-                  <img class="img-fluid img-thumbnail thumbnail-color" src="{{ .Site.BaseURL }}img/loading.gif" data-src="{{ .Params.Img }}" alt="{{ .Title }}" />
+                    {{ if eq .Params.Instock "false"}}
+                      <div class="badge badge-danger"><small>NOT IN STOCK</small></div>
+                    {{ else }}
+                      <div class="badge badge-success"><small>IN STOCK</small></div>
+                    {{ end }}
 
+                    </div>
                     <div class="caption" style="text-align: center;">
 
 
@@ -76,7 +83,7 @@
                     <p><span class="stonecolor", style="display: none;">{{ title .Params.Color }}</span></p>
                     </div>
                   </a>
-                  </div>
+                  
 
                 </div>
                 {{ end }}
