@@ -24,6 +24,8 @@
         <strong>{{ title (.Params.Pagetitle | default .Title) }} | {{ range .Params.brands }} {{ title . }} {{ end }}{{ title .Params.Stonetype }}
         </strong>
         <h4>{{ .Params.Thickness }} cm | {{ title .Params.Finish }}</h4>
+        
+        {{ range (readDir "." ) }}{{ .Name }}{{ end }}
       </h1>     
     </div>
     </div>
@@ -34,7 +36,6 @@
           <strong>Back to Inventory</strong>
         </a>
       </div>  
- 
     </div>
 
     <div class="row justify-content-center">
