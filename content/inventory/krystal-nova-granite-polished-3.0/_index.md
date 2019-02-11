@@ -1,6 +1,6 @@
 +++
 modalname = "krystal_nova"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/33956_Bundle_12026.jpg"
 origin = ""
 description = "Krystal Nova is a granite"
 stonetype = "granite"
