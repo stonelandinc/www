@@ -1,13 +1,13 @@
 +++
-modalname = "super_white"
+modalname = "alabaster"
 img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
 origin = ""
-description = "Super White is a nanoglass"
+description = "Alabaster is a nanoglass"
 stonetype = "nanoglass"
-title = "super white"
+title = "alabaster"
 color = "white"
 thickness = "1.8"
-finish = "matte"
+finish = "polished"
 type = "bundle"
-instock = "false"
+instock = "true"
 +++
