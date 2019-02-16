@@ -73,9 +73,10 @@
             <div class="col-sm-3 col">
               <ul class="list-group">
                 <li class="list-group-item"><strong>Bundle: {{ .Params.Bundle }}</strong></li>
+                <li class="list-group-item">Location: {{ title .Params.Location }}</li>
                 <li class="list-group-item">Slabs Left: {{ .Params.Totalslabs }} <i>({{ .Params.Totalsqft }} sqft)</i></li>
-                <li class="list-group-item">Height: {{ .Params.Height}} in.</li>
-                <li class="list-group-item">Length: {{ .Params.Length}} in.</li>
+                <li class="list-group-item">Height: {{ .Params.Height }} in.</li>
+                <li class="list-group-item">Length: {{ .Params.Length }} in.</li>
                 <!--li class="list-group-item">Finish: {{ title .Params.Finish}}</li-->
                 <!--li class="list-group-item">Thickness: {{ .Params.Thickness }}</li-->
               </ul>
