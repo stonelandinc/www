@@ -1,6 +1,6 @@
 +++
 modalname = "colonial_gold"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/34334_Bundle_12265.JPG"
 origin = ""
 description = "Colonial Gold is a granite"
 stonetype = "granite"
