@@ -1,6 +1,6 @@
 +++
 modalname = "magnific_white"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/34779_Bundlle_12320.jpg"
 origin = ""
 description = "Magnific White is a granite"
 stonetype = "granite"
