@@ -1,6 +1,6 @@
 +++
 modalname = "blizzard"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/34762_Bundle_12312.jpg"
 origin = ""
 description = "Blizzard is a granite"
 stonetype = "granite"
