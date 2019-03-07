@@ -1,0 +1,13 @@
++++
+modalname = "bianco_stella_200"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/16556_TT200.jpg"
+origin = ""
+description = "Bianco Stella 200 is a quartz"
+stonetype = "quartz"
+title = "bianco stella 200"
+color = ""
+thickness = "3.0"
+finish = "polished"
+type = "bundle"
+instock = "true"
++++
