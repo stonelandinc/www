@@ -1,6 +1,6 @@
 +++
 modalname = "supreme_golden"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/35202_Bundle_12369.JPG"
 origin = ""
 description = "Supreme Golden is a granite"
 stonetype = "granite"
