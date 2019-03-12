@@ -30,6 +30,15 @@
             <p>Phone: <a href="tel:{{ $location.phone }}">{{ $location.phone }}</a> | Fax: {{ $location.fax }}</p>
             <p class="nopadmar">{{ $location.week_hours }} | {{ $location.weekend_hours }}</p>
 
+            <br>
+
+            {{ $location := index .Site.Params.Locations.Winchesterky }}
+            <p class="card-text"><strong>{{ $location.name }}</strong></p>
+            <a class="btn btn-success btn-sm" target="_blank" style="margin-bottom:10px;" href="{{ $location.review }}">Leave a Review!</a>
+            <p><a href="{{ $location.map }}" target="_blank">{{ $location.address }}</a></p>
+            <p>Phone: <a href="tel:{{ $location.phone }}">{{ $location.phone }}</a> | Fax: {{ $location.fax }}</p>
+            <p class="nopadmar">{{ $location.week_hours }} | {{ $location.weekend_hours }}</p>
+
     </div>
   </div>
 </div>

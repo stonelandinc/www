@@ -65,7 +65,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
   	houzz = "https://www.houzz.com/pro/dhruv-kar/stoneland-inc"
 
 [params.copyright]
-	text = "© 2018 Stoneland Inc."
+	text = "© 2019 Stoneland Inc."
 
 [params.team]
 	url = "/img/team.jpg"
@@ -83,7 +83,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		review = "https://search.google.com/local/writereview?placeid=ChIJf6E4T0Ey34cRpM8lGPiZuB0"
 
 	[params.locations.springfieldmo]
-		name = "Springfield, MO (Ozark)"
+		name = "Nixa, MO"
 		phone = "417.449.4150"
 		tel_tag = "+14174494150"
 		fax = "417.449.4009"
@@ -103,6 +103,17 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		weekend_hours = "Saturday: 10a-12p"
 		map = "https://goo.gl/maps/gCugD5191HM2"
 		review = "https://search.google.com/local/writereview?placeid=ChIJxTzw015p5IcRIA5zzFt-n2g"
+
+	[params.locations.winchesterky]
+		name = "Winchester, KY"
+		phone = "859.737.7625"
+		tel_tag = "+18597377625"
+		fax = "859.745.7017"
+		address = "170 Gawthrop Dr. Winchester, KY 40391"
+		week_hours = "Monday-Friday: 8a-5p"
+		weekend_hours = "Saturday: 9a-1p"
+		map = "https://goo.gl/maps/amhzrpjS8222"
+		review = ""
 
 [params.employees]
 	
