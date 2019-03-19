@@ -1,6 +1,6 @@
 +++
 modalname = "araras_blue"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/35566_Bundle_12446.jpg"
 origin = ""
 description = "Araras Blue is a granite"
 stonetype = "granite"
