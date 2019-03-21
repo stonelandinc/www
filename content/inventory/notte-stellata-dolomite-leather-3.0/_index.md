@@ -1,6 +1,6 @@
 +++
 modalname = "notte_stellata"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/35603_Bundle_12452.jpg"
 origin = ""
 description = "Notte Stellata is a dolomite"
 stonetype = "dolomite"
