@@ -9,5 +9,5 @@ color = "white"
 thickness = "1.2"
 finish = "polished"
 type = "bundle"
-instock = "false"
+instock = "true"
 +++
