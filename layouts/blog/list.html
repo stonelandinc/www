@@ -24,7 +24,11 @@
         <div class="card-body">
     
           <div class="row">
-            <div class="col-5"><a href="{{ .Permalink }}"><img style="border-radius:5px;" class="img-fluid" src="{{ .Site.BaseURL }}{{ .Params.Img }}"/></a></div>         
+            <div class="col-5">
+              <a href="{{ .Permalink }}">
+                <img style="border-radius:5px;" class="img-fluid" src="{{ .Site.BaseURL }}{{ .Params.Img }}"/>
+              </a>
+            </div>         
           
             <div class="col-7"><a href="{{ .Permalink }}"><h3>{{ .Title }}</h3></a>{{ .Summary }}</div>          
           </div>
