@@ -1,6 +1,6 @@
 +++
 modalname = "shadow_special"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/36385_Bundle_12624.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/37990_Bundle_12628.JPG"
 origin = ""
 description = "Shadow Special is a granite"
 stonetype = "granite"
