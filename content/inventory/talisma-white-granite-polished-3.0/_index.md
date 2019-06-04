@@ -1,10 +1,10 @@
 +++
-modalname = "talishma_white"
+modalname = "talisma_white"
 img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
 origin = ""
-description = "Talishma White is a granite"
+description = "Talisma White is a granite"
 stonetype = "granite"
-title = "talishma white"
+title = "talisma white"
 color = "white"
 thickness = "3.0"
 finish = "polished"
