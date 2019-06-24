@@ -7,7 +7,7 @@ stonetype = "granite"
 title = "black pearl"
 color = "black"
 thickness = "3.0"
-finish = "honed"
+finish = "dual"
 type = "bundle"
 instock = "true"
 +++
