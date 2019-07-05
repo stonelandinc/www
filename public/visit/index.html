@@ -582,7 +582,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     fulladdress.done(function (data) {
       FULLADDRESS = data.results[0].formatted_address;
-      
+      console.log(FULLADDRESS);
 
       service.getDistanceMatrix({
         origins: [FULLADDRESS],
