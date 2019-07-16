@@ -1,6 +1,6 @@
 +++
 modalname = "talisma_white"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/40149_Bundle_13127.JPG"
 origin = ""
 description = "Talisma White is a granite"
 stonetype = "granite"
