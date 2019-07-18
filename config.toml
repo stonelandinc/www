@@ -113,7 +113,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		week_hours = "Monday-Friday: 8a-5p"
 		weekend_hours = "Saturday: 9a-1p"
 		map = "https://goo.gl/maps/amhzrpjS8222"
-		review = ""
+		review = "https://search.google.com/local/writereview?placeid=ChIJB5_Oa8KzQ4gRgr_gQj6zKsc"
 
 [params.employees]
 	
