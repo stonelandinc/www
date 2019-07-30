@@ -300,6 +300,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <input type="radio" name="LOCATION" value="Iowa City, IA" required>&nbsp;&nbsp;Iowa City Showroom
             </label>
           </div>
+
+          <div class="col">
+            <br/><span id="winchester-distance"></span><br/>
+            
+            <label class="btn btn-outline-secondary" id="winchester-showroom">
+              <input type="radio" name="LOCATION" value="Winchester, KY" required>&nbsp;&nbsp;Winchester Showroom
+            </label>
+          </div>
         </div>
       
         <input type="url" value="" name="DIRECTIONS" id="mce-DIRECTIONS" class="url" style="display:none;">
@@ -383,6 +391,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   var STLOUIS_ADDRESS = "Stoneland Inc. 11631 Fairgrove Industrial Blvd. St. Louis, MO 63043";
   var OZARK_ADDRESS = "Stoneland Inc. 2166 N Fox Hollow Dr. W Nixa, MO 65714";
   var IOWACITY_ADDRESS = "Stoneland Inc. 3515 Dolphin Dr. Iowa City, IA 52240";
+  var WINCHESTER_ADDRESS = "Stoneland Inc. 170 Gawthrop Dr, Winchester, KY 40391";
 
   var google_geoencode_url = "https://maps.googleapis.com/maps/api/geocode/json";
   var get_directions_url = "https://www.google.com/maps/dir/"
@@ -402,6 +411,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   var IOWACITY_DISTANCE = "";
   var IOWACITY_MAPSURL = "";
 
+  var WINCHESTER_DISTANCE = "";
+  var WINCHESTER_MAPSURL = "";
+
   var FINAL_LOCATION = "";
   var INSTANCE;
 
@@ -409,13 +421,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   
   $("input[name='LOCATION']").on('click change', function(e) {
     FINAL_LOCATION = $("input[name='LOCATION']:checked").val();
+    
     if (FINAL_LOCATION === "St. Louis, MO") {
       $("#mce-DIRECTIONS").val(STLOUIS_MAPSURL);
     } else if (FINAL_LOCATION === "Springfield, MO") {
       $("#mce-DIRECTIONS").val(OZARK_MAPSURL);
     } else if (FINAL_LOCATION === "Iowa City, IA") {
       $("#mce-DIRECTIONS").val(IOWACITY_MAPSURL);
-    }  
+    }  else if (FINAL_LOCATION === "Winchester, KY") {
+      $("#mce-DIRECTIONS").val(WINCHESTER_MAPSURL);
+    }
 });
 
   
@@ -586,7 +601,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       service.getDistanceMatrix({
         origins: [FULLADDRESS],
-        destinations: [STLOUIS_ADDRESS, OZARK_ADDRESS, IOWACITY_ADDRESS],
+        destinations: [STLOUIS_ADDRESS, OZARK_ADDRESS, IOWACITY_ADDRESS, WINCHESTER_ADDRESS],
         travelMode: "DRIVING",
         unitSystem: google.maps.UnitSystem.IMPERIAL,
         avoidHighways: false,
@@ -608,6 +623,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           IOWACITY_DISTANCE_VALUE = response.rows[0].elements[2].distance.value;
           IOWACITY_DISTANCE_TEXT = response.rows[0].elements[2].distance.text;
           IOWACITY_MAPSURL = get_directions_url + encodeURIComponent(response.originAddresses[0]) + '/' + encodeURIComponent(response.destinationAddresses[2]);
+
+          WINCHESTER_DISTANCE_VALUE = response.rows[0].elements[3].distance.value;
+          WINCHESTER_DISTANCE_TEXT = response.rows[0].elements[3].distance.text;
+          WINCHESTER_MAPSURL = get_directions_url + encodeURIComponent(response.originAddresses[0]) + '/' + encodeURIComponent(response.destinationAddresses[3]);
           
 
           arrLen = response.rows[0].elements.length;
@@ -641,6 +660,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           $("#ozark-distance").html("<p><strong><u>" + OZARK_DISTANCE_TEXT + "les away</u></strong></p>");
           
           $("#iowacity-distance").html("<p><strong><u>" + IOWACITY_DISTANCE_TEXT + "les away</u></strong></p>");
+
+          $("#winchester-distance").html("<p><strong><u>" + WINCHESTER_DISTANCE_TEXT + "les away</u></strong></p>");
           
           $("#mce-LOCATION").show();
           
