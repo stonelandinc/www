@@ -1,0 +1,13 @@
++++
+modalname = "shadow_special"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/37990_Bundle_12628.JPG"
+origin = ""
+description = "Shadow Special is a marble"
+stonetype = "marble"
+title = "shadow special"
+color = ""
+thickness = "3.0"
+finish = "polished"
+type = "bundle"
+instock = "true"
++++
