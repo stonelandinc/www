@@ -1,6 +1,6 @@
 +++
 modalname = "white_smoke"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/41464_Bundle_13216.jpg"
 origin = ""
 description = "White Smoke is a granite"
 stonetype = "granite"
