@@ -1,59 +1,14 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Stoneland Granite &amp; Quartz | St. Louis, Iowa City &amp; Springfield</title>
+    <title>Inventories on Stoneland Granite &amp; Quartz | St. Louis, Iowa City &amp; Springfield</title>
     <link>https://www.stonelandinc.com/inventory/</link>
-    <description>Recent content on Stoneland Granite &amp; Quartz | St. Louis, Iowa City &amp; Springfield</description>
+    <description>Recent content in Inventories on Stoneland Granite &amp; Quartz | St. Louis, Iowa City &amp; Springfield</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     
 	<atom:link href="https://www.stonelandinc.com/inventory/index.xml" rel="self" type="application/rss+xml" />
     
-    
-    <item>
-      <title></title>
-      <link>https://www.stonelandinc.com/inventory/-/12777/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.stonelandinc.com/inventory/-/12777/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://www.stonelandinc.com/inventory/-/12778/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.stonelandinc.com/inventory/-/12778/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://www.stonelandinc.com/inventory/-/12779/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.stonelandinc.com/inventory/-/12779/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://www.stonelandinc.com/inventory/-/12780/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.stonelandinc.com/inventory/-/12780/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://www.stonelandinc.com/inventory/-/12781/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://www.stonelandinc.com/inventory/-/12781/</guid>
-      <description></description>
-    </item>
     
   </channel>
 </rss>
