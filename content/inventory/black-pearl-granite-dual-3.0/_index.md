@@ -9,5 +9,5 @@ color = "black"
 thickness = "3.0"
 finish = "dual"
 type = "bundle"
-instock = "false"
+instock = "true"
 +++
