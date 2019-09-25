@@ -1,6 +1,6 @@
 +++
 modalname = "branco_primata"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/42095_Bundle_13297.jpg"
+img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
 origin = ""
 description = "Branco Primata is a granite"
 stonetype = "granite"
