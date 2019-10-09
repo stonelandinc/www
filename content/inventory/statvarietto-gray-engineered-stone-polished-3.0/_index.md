@@ -1,10 +1,10 @@
 +++
-modalname = "statvarietto_grey"
+modalname = "statvarietto_gray"
 img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
 origin = ""
-description = "Statvarietto Grey is a engineered stone"
+description = "Statvarietto Gray is a engineered stone"
 stonetype = "engineered stone"
-title = "statvarietto grey"
+title = "statvarietto gray"
 color = "white"
 thickness = "3.0"
 finish = "polished"
