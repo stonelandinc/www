@@ -1,0 +1,13 @@
++++
+modalname = "istanbul"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/22259_21644_033447.jpg"
+origin = ""
+description = "Istanbul is a granite"
+stonetype = "granite"
+title = "istanbul"
+color = ""
+thickness = "3.0"
+finish = "polished"
+type = "bundle"
+instock = "true"
++++
