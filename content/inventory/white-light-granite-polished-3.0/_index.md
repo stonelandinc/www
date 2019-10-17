@@ -1,6 +1,6 @@
 +++
 modalname = "white_light"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/43530_Bundle_13438.jpg"
 origin = ""
 description = "White Light is a granite"
 stonetype = "granite"
