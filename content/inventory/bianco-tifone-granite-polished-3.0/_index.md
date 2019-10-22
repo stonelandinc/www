@@ -1,6 +1,6 @@
 +++
 modalname = "bianco_tifone"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/19446_BIANCO_TIFFONE_109_3CM_1.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/4778_4671_BLACK_FOREST__100__3CM__30_(1).jpg"
 origin = ""
 description = "Bianco Tifone is a granite"
 stonetype = "granite"
