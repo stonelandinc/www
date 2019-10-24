@@ -1,6 +1,6 @@
 +++
 modalname = "casablanca"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/43932_Bundle_13493.JPG"
 origin = ""
 description = "Casablanca is a granite"
 stonetype = "granite"
