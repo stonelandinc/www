@@ -1,6 +1,6 @@
 +++
 modalname = "silver_pearl"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/43996_Bundle_13512.JPG"
 origin = ""
 description = "Silver Pearl is a granite"
 stonetype = "granite"
