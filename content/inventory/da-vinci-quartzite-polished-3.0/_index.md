@@ -1,6 +1,6 @@
 +++
 modalname = "da_vinci"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/44566_Bundle_13633.jpg"
 origin = ""
 description = "Da Vinci is a quartzite"
 stonetype = "quartzite"
