@@ -1,6 +1,6 @@
 +++
 modalname = "azul_neveo"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/19530_18750_IMG_1994.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44811_niveo.jpg"
 origin = ""
 description = "Azul Neveo is a granite"
 stonetype = "granite"

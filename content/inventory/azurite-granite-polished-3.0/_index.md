@@ -1,6 +1,6 @@
 +++
 modalname = "azurite"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/12352_11890_AZURITE_3.00_CM_008421_31046.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44817_AZURITE.jpg"
 origin = ""
 description = "Azurite is a granite"
 stonetype = "granite"
