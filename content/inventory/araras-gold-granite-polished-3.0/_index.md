@@ -1,6 +1,6 @@
 +++
 modalname = "araras_gold"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/35568_Bundle_12449.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44800_araras_g.jpg"
 origin = ""
 description = "Araras Gold is a granite"
 stonetype = "granite"

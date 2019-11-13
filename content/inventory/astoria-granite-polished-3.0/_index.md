@@ -1,6 +1,6 @@
 +++
 modalname = "astoria"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/4898_CRATE_NO_6.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44802_astoria.jpg"
 origin = ""
 description = "Astoria is a granite"
 stonetype = "granite"
