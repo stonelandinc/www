@@ -1,6 +1,6 @@
 +++
 modalname = "calacatta_veneto"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/44894_Bundle_13586.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44900_Bundle_13587.JPG"
 origin = ""
 description = "Calacatta Veneto is a marble"
 stonetype = "marble"
