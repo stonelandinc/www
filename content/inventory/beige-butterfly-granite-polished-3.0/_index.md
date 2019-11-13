@@ -1,6 +1,6 @@
 +++
 modalname = "beige_butterfly"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44908_BD00295239.jpg"
 origin = ""
 description = "Beige Butterfly is a granite"
 stonetype = "granite"
