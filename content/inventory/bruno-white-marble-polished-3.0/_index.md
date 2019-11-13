@@ -1,6 +1,6 @@
 +++
 modalname = "bruno_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/22350_21655_Lot_1294_113X70X48pcs_3cm_Polish_(1).jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44889_24762_Bundle_10635.jpg"
 origin = ""
 description = "Bruno White is a marble"
 stonetype = "marble"

@@ -1,6 +1,6 @@
 +++
 modalname = "brown_pearl"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/14766_14164_BROWN_PEARL_3.00_CM_006124_23399.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44882_16357_15329_BROWN_PEARL_3.00_CM_01.jpg"
 origin = ""
 description = "Brown Pearl is a granite"
 stonetype = "granite"
