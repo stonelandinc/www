@@ -1,6 +1,6 @@
 +++
 modalname = "blanco_amanecer"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/15594_14829_2A.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44851_amanecear.jpg"
 origin = ""
 description = "Blanco Amanecer is a granite"
 stonetype = "granite"

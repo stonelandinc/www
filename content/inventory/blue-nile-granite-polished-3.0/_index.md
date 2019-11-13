@@ -1,6 +1,6 @@
 +++
 modalname = "blue_nile"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/7686_BLUE_NILE_3cm_Block_373116_Bundle_6_A__11____3_25_X__2_00.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44865_nile.jpg"
 origin = ""
 description = "Blue Nile is a granite"
 stonetype = "granite"

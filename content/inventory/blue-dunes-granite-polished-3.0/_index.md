@@ -1,6 +1,6 @@
 +++
 modalname = "blue_dunes"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/20039_19910_Blue_Dunes_Block_101___05_1.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44864_bd_p.jpg"
 origin = ""
 description = "Blue Dunes is a granite"
 stonetype = "granite"
