@@ -1,6 +1,6 @@
 +++
 modalname = "amarone"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/33768_Bundle_12207.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44791_amarone.jpg"
 origin = ""
 description = "Amarone is a granite"
 stonetype = "granite"

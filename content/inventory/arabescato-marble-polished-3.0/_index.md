@@ -1,6 +1,6 @@
 +++
 modalname = "arabescato"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/32051_BUNDLE__11968.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44796_arabescato_m.jpg"
 origin = ""
 description = "Arabescato is a marble"
 stonetype = "marble"

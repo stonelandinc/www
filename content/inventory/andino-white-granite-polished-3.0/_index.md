@@ -1,6 +1,6 @@
 +++
 modalname = "andino_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4065_Andino_White.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44794_andino_w.jpg"
 origin = ""
 description = "Andino White is a granite"
 stonetype = "granite"
