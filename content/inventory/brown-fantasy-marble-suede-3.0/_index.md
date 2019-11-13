@@ -1,6 +1,6 @@
 +++
 modalname = "brown_fantasy"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/6042_FANTASY_BROWN___1241_SLAB_NO._7.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44871_bfsuede.jpg"
 origin = ""
 description = "Brown Fantasy is a marble"
 stonetype = "marble"
