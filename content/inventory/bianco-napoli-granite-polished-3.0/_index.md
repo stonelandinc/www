@@ -1,6 +1,6 @@
 +++
 modalname = "bianco_napoli"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/6123_Slabs___02_to_07.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44833_napoli.jpg"
 origin = ""
 description = "Bianco Napoli is a granite"
 stonetype = "granite"

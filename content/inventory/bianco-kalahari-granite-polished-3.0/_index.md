@@ -1,6 +1,6 @@
 +++
 modalname = "bianco_kalahari"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/35318_Bundle_12391.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44832_kalahari.jpg"
 origin = ""
 description = "Bianco Kalahari is a granite"
 stonetype = "granite"
