@@ -1,6 +1,6 @@
 +++
 modalname = "caledonia"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4079_caledonia.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44932_caladonia.jpg"
 origin = ""
 description = "Caledonia is a granite"
 stonetype = "granite"

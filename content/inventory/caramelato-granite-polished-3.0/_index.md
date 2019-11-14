@@ -1,6 +1,6 @@
 +++
 modalname = "caramelato"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/25778_Bundle_10877.jpeg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44939_caramelato.jpg"
 origin = ""
 description = "Caramelato is a granite"
 stonetype = "granite"
