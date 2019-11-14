@@ -1,6 +1,6 @@
 +++
 modalname = "carrara"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/10268_Bianco_Carrara_Block_Gx_22846__Bundle_2156_cm_3_(4).jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44941_carrarahoned.jpg"
 origin = ""
 description = "Carrara is a marble"
 stonetype = "marble"
