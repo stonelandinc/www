@@ -1,6 +1,6 @@
 +++
 modalname = "copenhagen"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/14291_13810_bundle_12173_13_block_12173.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44986_copenhagen.jpg"
 origin = ""
 description = "Copenhagen is a granite"
 stonetype = "granite"
