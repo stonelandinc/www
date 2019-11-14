@@ -1,6 +1,6 @@
 +++
 modalname = "emerald_pearl"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4522_Emerald_Pearl.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45004_8362_EMERALD_PEARL__30_62100_1_3CM__19__1_.jpg"
 origin = ""
 description = "Emerald Pearl is a granite"
 stonetype = "granite"

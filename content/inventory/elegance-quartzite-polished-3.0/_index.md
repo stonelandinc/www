@@ -1,6 +1,6 @@
 +++
 modalname = "elegance"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/11711_10876_Elegance_bundle_84614.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45002_11716_10873_Elegance_bundle_84612.jpg"
 origin = ""
 description = "Elegance is a quartzite"
 stonetype = "quartzite"
