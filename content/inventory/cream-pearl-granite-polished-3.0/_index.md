@@ -1,6 +1,6 @@
 +++
 modalname = "cream_pearl"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4363_Cream_Pearl.jpeg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44990_creme_pearl.jpg"
 origin = ""
 description = "Cream Pearl is a granite"
 stonetype = "granite"

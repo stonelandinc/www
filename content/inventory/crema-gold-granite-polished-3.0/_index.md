@@ -1,6 +1,6 @@
 +++
 modalname = "crema_gold"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/38103_Bundle_12819.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44992_cremaG.jpg"
 origin = ""
 description = "Crema Gold is a granite"
 stonetype = "granite"
