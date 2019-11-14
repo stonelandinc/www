@@ -1,6 +1,6 @@
 +++
 modalname = "hawaii"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4103_hawaii.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45033_Hawaii.jpg"
 origin = ""
 description = "Hawaii is a granite"
 stonetype = "granite"

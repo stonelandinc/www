@@ -1,6 +1,6 @@
 +++
 modalname = "grigio_monet"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/14489_13900_GM_30_ERER_07_AACIC.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45032_grigio.jpg"
 origin = ""
 description = "Grigio Monet is a dolomite"
 stonetype = "dolomite"

@@ -1,6 +1,6 @@
 +++
 modalname = "iceberg"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/6329_MONT_BLUE__1328__3CM__05_6681.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45039_Ice_Berg_.jpg"
 origin = ""
 description = "Iceberg is a marble"
 stonetype = "marble"

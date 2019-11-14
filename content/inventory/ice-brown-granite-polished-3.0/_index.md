@@ -1,6 +1,6 @@
 +++
 modalname = "ice_brown"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4105_Ice_Brown.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45037_ICE_BROWN.jpg"
 origin = ""
 description = "Ice Brown is a granite"
 stonetype = "granite"
