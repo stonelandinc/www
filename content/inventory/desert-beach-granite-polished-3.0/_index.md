@@ -1,6 +1,6 @@
 +++
 modalname = "desert_beach"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_34930_Desert_Beach.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44999_beach.jpg"
 origin = ""
 description = "Desert Beach is a granite"
 stonetype = "granite"

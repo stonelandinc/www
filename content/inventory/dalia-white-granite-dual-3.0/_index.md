@@ -1,6 +1,6 @@
 +++
 modalname = "dalia_white"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44994_dallia_dual.jpg"
 origin = ""
 description = "Dalia White is a granite"
 stonetype = "granite"
