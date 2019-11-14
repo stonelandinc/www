@@ -1,6 +1,6 @@
 +++
 modalname = "fusion"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/11721_10885_Fusion_Brushed_bundle_82768.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45011_11722_10886_Fusion_Brushed_bundle_82769.jpg"
 origin = ""
 description = "Fusion is a quartzite"
 stonetype = "quartzite"

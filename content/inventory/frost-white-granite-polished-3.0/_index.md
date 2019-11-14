@@ -1,6 +1,6 @@
 +++
 modalname = "frost_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/5109_Frost_White_bundle_50674.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45010_5110_Frost_White_bundle_50676.jpg"
 origin = ""
 description = "Frost White is a granite"
 stonetype = "granite"
