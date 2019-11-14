@@ -1,6 +1,6 @@
 +++
 modalname = "golden_fantasy"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4370_Golden_Fantasy.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45030_GOLDEN_FANTASY_.jpg"
 origin = ""
 description = "Golden Fantasy is a granite"
 stonetype = "granite"

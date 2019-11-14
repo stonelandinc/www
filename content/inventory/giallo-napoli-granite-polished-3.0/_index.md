@@ -1,6 +1,6 @@
 +++
 modalname = "giallo_napoli"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4095_Giallo_Napoli.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45023_giallo_napoli.jpg"
 origin = ""
 description = "Giallo Napoli is a granite"
 stonetype = "granite"
