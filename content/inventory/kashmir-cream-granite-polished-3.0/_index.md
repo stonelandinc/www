@@ -1,6 +1,6 @@
 +++
 modalname = "kashmir_cream"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4373_Kashmir_Cream.jpeg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45053_KASHMIR__CREAM.jpg"
 origin = ""
 description = "Kashmir Cream is a granite"
 stonetype = "granite"

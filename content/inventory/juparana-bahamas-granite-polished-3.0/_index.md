@@ -1,6 +1,6 @@
 +++
 modalname = "juparana_bahamas"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22047_juparana_bahamas_color_1_t.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45043_juparna.jpg"
 origin = ""
 description = "Juparana Bahamas is a granite"
 stonetype = "granite"
