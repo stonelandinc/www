@@ -1,6 +1,6 @@
 +++
 modalname = "kashmir_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4109_kashmir_white.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45073_Kwhite.jpg"
 origin = ""
 description = "Kashmir White is a granite"
 stonetype = "granite"

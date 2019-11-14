@@ -1,6 +1,6 @@
 +++
 modalname = "kashmir_gold"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/2694_KASHMIR_GOLD_120_3_CM_7.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45072_KASHMIR_GOLD.jpg"
 origin = ""
 description = "Kashmir Gold is a granite"
 stonetype = "granite"
