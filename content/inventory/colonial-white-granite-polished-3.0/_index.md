@@ -1,6 +1,6 @@
 +++
 modalname = "colonial_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4082_Colonial_White.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_44967_colonialW.jpg"
 origin = ""
 description = "Colonial White is a granite"
 stonetype = "granite"
