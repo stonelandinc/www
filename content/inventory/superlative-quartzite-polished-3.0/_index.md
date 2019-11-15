@@ -1,6 +1,6 @@
 +++
 modalname = "superlative"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22110_superlative_color_2.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45188_Superlative.jpg"
 origin = ""
 description = "Superlative is a quartzite"
 stonetype = "quartzite"

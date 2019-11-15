@@ -1,6 +1,6 @@
 +++
 modalname = "supreme_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/30276_BUNDLE__11484.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45191_white.jpg"
 origin = ""
 description = "Supreme White is a granite"
 stonetype = "granite"

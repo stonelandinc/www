@@ -1,6 +1,6 @@
 +++
 modalname = "super_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22109_super_white_color_1.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45186_Super_white.jpg"
 origin = ""
 description = "Super White is a quartzite"
 stonetype = "quartzite"

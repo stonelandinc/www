@@ -1,6 +1,6 @@
 +++
 modalname = "sunset_canyon"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/42540_Bundle_13330.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45185_sunset_canyon.jpg"
 origin = ""
 description = "Sunset Canyon is a granite"
 stonetype = "granite"
