@@ -1,6 +1,6 @@
 +++
 modalname = "polar_cream"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/38704_Bundle_12947.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45155_polar_cream.jpg"
 origin = ""
 description = "Polar Cream is a granite"
 stonetype = "granite"

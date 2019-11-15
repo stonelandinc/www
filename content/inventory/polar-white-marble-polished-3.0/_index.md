@@ -1,6 +1,6 @@
 +++
 modalname = "polar_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/25996_Bundle_10932.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45156_polar_white.jpg"
 origin = ""
 description = "Polar White is a marble"
 stonetype = "marble"

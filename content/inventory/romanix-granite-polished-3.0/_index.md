@@ -1,6 +1,6 @@
 +++
 modalname = "romanix"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22089_romanix_color_1.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45161_romanix.jpg"
 origin = ""
 description = "Romanix is a granite"
 stonetype = "granite"
