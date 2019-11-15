@@ -1,6 +1,6 @@
 +++
 modalname = "new_alaska_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/6699_TB1125___43_49.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45135_new_alaska_white.jpg"
 origin = ""
 description = "New Alaska White is a granite"
 stonetype = "granite"

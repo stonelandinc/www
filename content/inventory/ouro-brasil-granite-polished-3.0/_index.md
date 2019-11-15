@@ -1,6 +1,6 @@
 +++
 modalname = "ouro_brasil"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/1732_Bundle_51901.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45143_ouro.jpg"
 origin = ""
 description = "Ouro Brasil is a granite"
 stonetype = "granite"
