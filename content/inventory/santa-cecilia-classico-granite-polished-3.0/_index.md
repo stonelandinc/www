@@ -1,6 +1,6 @@
 +++
 modalname = "santa_cecilia_classico"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/3781_Bundle_55233_slab_026_to_032_(Santa_Cecilia)_(Large).JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45167_Santa_Cecilia_Classico.jpg"
 origin = ""
 description = "Santa Cecilia Classico is a granite"
 stonetype = "granite"

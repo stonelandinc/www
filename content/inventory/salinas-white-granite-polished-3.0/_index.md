@@ -1,6 +1,6 @@
 +++
 modalname = "salinas_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22092_salinas_white_color_1.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45163_salinas_white.jpg"
 origin = ""
 description = "Salinas White is a granite"
 stonetype = "granite"
