@@ -1,6 +1,6 @@
 +++
 modalname = "millennium_cream"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/398_files_Stoneland_165_ROYAL__IVORY__886__3CM__60_(3).jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45127_ROYAL__IVORY.jpg"
 origin = ""
 description = "Millennium Cream is a granite"
 stonetype = "granite"

@@ -1,6 +1,6 @@
 +++
 modalname = "mercury_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/32066_BUNDLE__11828.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45113_murcury.jpg"
 origin = ""
 description = "Mercury White is a marble"
 stonetype = "marble"

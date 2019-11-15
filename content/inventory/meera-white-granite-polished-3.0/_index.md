@@ -1,6 +1,6 @@
 +++
 modalname = "meera_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4376_Mera_White.jpeg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45112_MEERA_WHITE.jpg"
 origin = ""
 description = "Meera White is a granite"
 stonetype = "granite"
