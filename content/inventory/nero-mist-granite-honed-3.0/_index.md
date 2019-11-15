@@ -1,6 +1,6 @@
 +++
 modalname = "nero_mist"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/22306_3326.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45131_nero_mist.jpg"
 origin = ""
 description = "Nero Mist is a granite"
 stonetype = "granite"

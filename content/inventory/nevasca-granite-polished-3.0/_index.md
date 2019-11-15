@@ -1,6 +1,6 @@
 +++
 modalname = "nevasca"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4377_Nevaska.jpeg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/277_files_Stoneland_172_Bundle_53092.jpg"
 origin = ""
 description = "Nevasca is a granite"
 stonetype = "granite"
