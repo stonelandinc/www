@@ -1,6 +1,6 @@
 +++
 modalname = "typhoon_bordeaux"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22117_typhoon_bordeaux_color_2.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45211_typhoon.jpg"
 origin = ""
 description = "Typhoon Bordeaux is a granite"
 stonetype = "granite"

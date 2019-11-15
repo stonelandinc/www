@@ -1,6 +1,6 @@
 +++
 modalname = "tephra"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22114_tephra_color_1.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45204_tephra.jpg"
 origin = ""
 description = "Tephra is a dolomite"
 stonetype = "dolomite"

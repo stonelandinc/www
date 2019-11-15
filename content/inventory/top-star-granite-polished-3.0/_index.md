@@ -1,6 +1,6 @@
 +++
 modalname = "top_star"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/34416_Bundle_12271.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45209_top_star.jpg"
 origin = ""
 description = "Top Star is a granite"
 stonetype = "granite"

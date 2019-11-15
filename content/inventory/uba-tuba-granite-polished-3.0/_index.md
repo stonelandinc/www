@@ -1,6 +1,6 @@
 +++
 modalname = "uba_tuba"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22119_uba_tuba_color_2.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45212_uba.jpg"
 origin = ""
 description = "Uba Tuba is a granite"
 stonetype = "granite"

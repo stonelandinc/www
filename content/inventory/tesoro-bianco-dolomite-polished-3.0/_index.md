@@ -1,6 +1,6 @@
 +++
 modalname = "tesoro_bianco"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/43637_Bundle_13461.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45205_tesoro.jpg"
 origin = ""
 description = "Tesoro Bianco is a dolomite"
 stonetype = "dolomite"
