@@ -1,6 +1,6 @@
 +++
 modalname = "splendor_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22103_splendor_white_color_1.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45182_splendor_white.jpg"
 origin = ""
 description = "Splendor White is a granite"
 stonetype = "granite"

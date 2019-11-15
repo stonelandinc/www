@@ -1,6 +1,6 @@
 +++
 modalname = "soapstone"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/21152_20601_Soap_Stone_Block_302___3cm___01.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45179_soapstone.jpeg"
 origin = ""
 description = "Soapstone is a soapstone"
 stonetype = "soapstone"
