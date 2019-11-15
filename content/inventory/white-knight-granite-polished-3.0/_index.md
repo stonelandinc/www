@@ -1,6 +1,6 @@
 +++
 modalname = "white_knight"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_24699_White_knight.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45235_white_knight.jpg"
 origin = ""
 description = "White Knight is a granite"
 stonetype = "granite"

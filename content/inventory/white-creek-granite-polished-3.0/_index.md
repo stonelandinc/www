@@ -1,6 +1,6 @@
 +++
 modalname = "white_creek"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45227_creek.jpg"
 origin = ""
 description = "White Creek is a granite"
 stonetype = "granite"

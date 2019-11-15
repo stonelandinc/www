@@ -1,6 +1,6 @@
 +++
 modalname = "white_himalaya"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/27245_BUNDLE__11237.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45232_himalaya.jpg"
 origin = ""
 description = "White Himalaya is a granite"
 stonetype = "granite"

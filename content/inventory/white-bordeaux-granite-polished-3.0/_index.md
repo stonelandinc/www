@@ -1,6 +1,6 @@
 +++
 modalname = "white_bordeaux"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/24780_Bundle_10664.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45226_bordeaux.jpg"
 origin = ""
 description = "White Bordeaux is a granite"
 stonetype = "granite"

@@ -1,6 +1,6 @@
 +++
 modalname = "white_delicatus"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22173_1_thumbnail.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45228_delicatus.jpg"
 origin = ""
 description = "White Delicatus is a granite"
 stonetype = "granite"
