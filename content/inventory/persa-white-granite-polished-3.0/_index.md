@@ -1,6 +1,6 @@
 +++
 modalname = "persa_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22081_persa_white_color_1.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45148_PERSA_WHITE.jpg"
 origin = ""
 description = "Persa White is a granite"
 stonetype = "granite"

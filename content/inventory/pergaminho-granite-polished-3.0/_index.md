@@ -1,6 +1,6 @@
 +++
 modalname = "pergaminho"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4122_pergamino.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45144_Pergaminho.jpg"
 origin = ""
 description = "Pergaminho is a granite"
 stonetype = "granite"

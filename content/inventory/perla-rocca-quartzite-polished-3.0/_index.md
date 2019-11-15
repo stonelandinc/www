@@ -1,6 +1,6 @@
 +++
 modalname = "perla_rocca"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/39729_Bundle_13076.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45146_perla.jpg"
 origin = ""
 description = "Perla Rocca is a quartzite"
 stonetype = "quartzite"
