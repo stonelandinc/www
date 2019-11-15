@@ -1,6 +1,6 @@
 +++
 modalname = "verde_butterfly"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4138_verde_butterfly.gif"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45217_butterfly.jpg"
 origin = ""
 description = "Verde Butterfly is a granite"
 stonetype = "granite"

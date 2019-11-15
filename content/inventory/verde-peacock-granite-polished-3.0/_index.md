@@ -1,6 +1,6 @@
 +++
 modalname = "verde_peacock"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_4140_VERDE_PEACOCK.JPG"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45218_peacock.jpg"
 origin = ""
 description = "Verde Peacock is a granite"
 stonetype = "granite"
