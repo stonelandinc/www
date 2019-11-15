@@ -1,6 +1,6 @@
 +++
 modalname = "white_alpes"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22159_white_alpes_color_1.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45224_white_alpes.jpg"
 origin = ""
 description = "White Alpes is a granite"
 stonetype = "granite"

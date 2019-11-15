@@ -1,6 +1,6 @@
 +++
 modalname = "waterfall"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22158_waterfall_color_1.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45223_waterfall.jpg"
 origin = ""
 description = "Waterfall is a granite"
 stonetype = "granite"
