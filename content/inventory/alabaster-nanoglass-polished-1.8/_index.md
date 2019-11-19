@@ -1,6 +1,6 @@
 +++
 modalname = "alabaster"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45331_IMG_2793.jpg"
 origin = ""
 description = "Alabaster is a nanoglass"
 stonetype = "nanoglass"

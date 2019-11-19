@@ -1,6 +1,6 @@
 +++
 modalname = "bianco_absoluto"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/16548_TT400.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45335_absoluto.jpg"
 origin = ""
 description = "Bianco Absoluto is a engineered stone"
 stonetype = "engineered stone"

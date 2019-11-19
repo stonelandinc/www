@@ -1,6 +1,6 @@
 +++
 modalname = "galician_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/34852_Bundle_12325.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45333_galician.jpg"
 origin = ""
 description = "Galician White is a granite"
 stonetype = "granite"

@@ -1,6 +1,6 @@
 +++
 modalname = "statvarietto_gray"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45340_statvarietto.jpg"
 origin = ""
 description = "Statvarietto Gray is a engineered stone"
 stonetype = "engineered stone"

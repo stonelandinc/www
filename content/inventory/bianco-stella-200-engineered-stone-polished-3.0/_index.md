@@ -1,6 +1,6 @@
 +++
 modalname = "bianco_stella_200"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/16556_TT200.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45337_stella.jpg"
 origin = ""
 description = "Bianco Stella 200 is a engineered stone"
 stonetype = "engineered stone"

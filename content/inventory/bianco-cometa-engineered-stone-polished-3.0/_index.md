@@ -1,6 +1,6 @@
 +++
 modalname = "bianco_cometa"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45336_cometa.jpg"
 origin = ""
 description = "Bianco Cometa is a engineered stone"
 stonetype = "engineered stone"

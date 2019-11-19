@@ -1,6 +1,6 @@
 +++
 modalname = "ocean_ice"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45328_ocean.jpg"
 origin = ""
 description = "Ocean Ice is a nanoglass"
 stonetype = "nanoglass"

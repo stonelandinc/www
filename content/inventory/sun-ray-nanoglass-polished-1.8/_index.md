@@ -1,6 +1,6 @@
 +++
 modalname = "sun_ray"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45327_sunray.jpg"
 origin = ""
 description = "Sun Ray is a nanoglass"
 stonetype = "nanoglass"
