@@ -1,6 +1,6 @@
 +++
 modalname = "white_ravine"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22168_1_thumbnail.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45311_ravin.jpg"
 origin = ""
 description = "White Ravine is a granite"
 stonetype = "granite"
