@@ -1,6 +1,6 @@
 +++
 modalname = "zurich"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/31437_BUNDLE__11727.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45325_zurich.jpg"
 origin = ""
 description = "Zurich is a granite"
 stonetype = "granite"

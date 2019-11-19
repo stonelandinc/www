@@ -1,6 +1,6 @@
 +++
 modalname = "winter_white"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_22171_winter_white_color_1.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45320_DIAMOND_WHITE.jpg"
 origin = ""
 description = "Winter White is a granite"
 stonetype = "granite"
