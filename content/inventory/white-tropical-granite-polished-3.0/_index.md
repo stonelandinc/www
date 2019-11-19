@@ -1,6 +1,6 @@
 +++
 modalname = "white_tropical"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/345_White_Tropical_3cm_block_3265_slab_34.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45317_White_Tropical.jpg"
 origin = ""
 description = "White Tropical is a granite"
 stonetype = "granite"
