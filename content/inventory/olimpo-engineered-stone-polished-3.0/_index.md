@@ -1,6 +1,6 @@
 +++
 modalname = "olimpo"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/24771_Bundle_10644.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45349_olympo.jpg"
 origin = ""
 description = "Olimpo is a engineered stone"
 stonetype = "engineered stone"

@@ -1,6 +1,6 @@
 +++
 modalname = "cement_sand"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_5565_TELTOS_CEMENT_SAND.jpg"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45347_cement_sand.jpg"
 origin = ""
 description = "Cement Sand is a engineered stone"
 stonetype = "engineered stone"

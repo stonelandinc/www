@@ -1,6 +1,6 @@
 +++
 modalname = "botticino"
-img = "http://67.202.78.112/Fileupload/Files/Stoneland/17247_TT9281_Botticino.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_45348_botticino.jpg"
 origin = ""
 description = "Botticino is a engineered stone"
 stonetype = "engineered stone"
