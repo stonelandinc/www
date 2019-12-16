@@ -5934,6 +5934,11 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/print/</loc>
+    <priority>0</priority>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/resources/locations/st-charles-mo/</loc>
   </url>
   
@@ -5943,6 +5948,19 @@
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/warehouse/receiving/barcodes/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/warehouse/receiving/worksheet/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/warehouse/receiving/</loc>
+    <priority>0</priority>
   </url>
   
   <url>
@@ -6001,6 +6019,11 @@
   
   <url>
     <loc>https://www.stonelandinc.com/visit/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/warehouse/</loc>
+    <priority>0</priority>
   </url>
   
   <url>
@@ -6500,7 +6523,7 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/inventory/calacatta-vintage-st7208-engineered-stone-polished-3.0/</loc>
+    <loc>https://www.stonelandinc.com/inventory/calacatta-vintage---st7208-engineered-stone-polished-3.0/</loc>
   </url>
   
   <url>
