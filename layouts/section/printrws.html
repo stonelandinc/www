@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-US">
+
+  <head>
+  	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="nofollow, noindex">
+	<meta name="googlebot" content="nofollow">
+	<meta name="google" content="notranslate">
+	<meta http-equiv="Content-Language" content="en">
+	<link rel="icon" href="/favicon.ico?v=1.1"> 
+  	<!-- Responsivity for older IE -->
+	{{ "<!--[if lt IE 9]>" | safeHTML }}
+  	<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+  	<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	{{ "<![endif]-->" | safeHTML }}
+
+	<!--- CSS FILES -->
+	<!--Bootstrap CSS (140 kb) -->
+	<link rel="stylesheet" href="{{ .Site.BaseURL }}css/bootstrap.min.css">
+	<!--Font Awesome CSS (31 kb) -->
+	<link rel="stylesheet" href="{{ .Site.BaseURL }}css/font-awesome.min.css">
+	<!--Import custom CSS - style.css (15 kb) -->
+	<link rel="stylesheet" href="{{ .Site.BaseURL }}css/style.css">
+
+	<!-- JAVASCRIPT FILES -->
+	<!--JQuery JS (87 kb) -->
+	<script src="{{ .Site.BaseURL }}js/jquery.min.js"></script>
+	<!--Bootstrap 4.0 + Popper JS (71 kb) -->
+	<script src="{{ .Site.BaseURL }}js/bootstrap.bundle.min.js"></script>
+	<!--List.js for search/filter (18 kb). Needs lodash.js (27 kb) -->
+	<script src="{{ .Site.BaseURL }}js/lodash.min.js"></script>
+	<script src="{{ .Site.BaseURL }}js/list.min.js"></script>
+	<!-- Lazy Loading Library (4 kb) -->
+	<script src="{{ .Site.BaseURL }}js/lazyload.min.js"></script>
+</head>
+
+
+	<div class="container">
+		<div id="inventory_in_transit">
+			<br>
+			<form class="form-inline sticky-top justify-content-center" style="background-color: white;">
+  			<div class="form-group form-control-sm">
+    			<input class="search form-control" type="search" placeholder="Container # or PO #" /> 
+  			</div>
+			</form>
+			<br>
+
+
+	<table class="table">
+		<thead>
+		<tr>
+		 <th scope="col">WOOHOOO #</th>
+		 <th scope="col">PO/SIPL #</th>
+		 <th scope="col">Print</th>
+		</tr>
+	    </thead>
+
+    	<tbody class="list">
+	    {{ range .Sections }}
+		<tr>
+		 <td class="container_no">{{ upper .Params.Container }}</td>
+		 <td class="po_no">{{ .Params.PO }}</td>
+		 <td><a href="{{ .Params.Receivingworksheeturl }}" class="btn btn-primary btn-sm">Receiving Worksheet</a></td>
+		</tr>
+		{{ end }}
+		{{ partial "filter_print_inventory_in_transit.html" . }}
+    	</tbody>
+	</table>
+
+	</div>
+</div>
+
+</html>
