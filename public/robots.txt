@@ -1,0 +1,2 @@
+User-agent: *
+sitemap: https://www.stonelandinc.com/sitemap.xml
