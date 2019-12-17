@@ -1,0 +1,117 @@
+
+<script type="text/javascript" src="Code128B.js"></script>
+
+<style type="text/css">
+@page{
+	margin-left: 0.22in;
+	margin-right: 0px;
+	margin-top: 0.5in; 
+	margin-bottom: 0in;
+}
+
+@font-face {
+	font-family: Code128bWin ;
+	/*src: url("https://amsumash.stoneprofits.com/custom/amsumash/Gotham-Book.otf") format("opentype");*/
+	src:local(Code128bWin), local(Code128bWin) , url("https://master.stoneprofits.com/image/Code128bWin.ttf")  format("truetype");
+}
+
+.Barcode128B{color:black; font-size:11pt; font-weight:bold;font-family:Code128bWin;letter-spacing: 3px;}
+
+
+/*first page*/
+.page:first-child {
+	/*margin-top:0.5in; /*top margin*/
+	/*padding-top:0.5in;
+	/*min-height:10.5in; /*page height*/
+	border:0px solid green;
+	vertical-align: top;
+	font-size:0;
+}
+
+/*middle pages*/
+.page{
+	width: 8.28in;
+	/*margin-top:0.35in; /*top margin*/
+	/*Margin:0.50in 0in 0in 0.22in; /*top margin, right, bottom, left margin*/
+	/*padding-top:0.5in; /*top margin*/
+	/*min-height:10.5in; /*page height*/
+	padding-bottom:0in;
+	border:0px solid red;
+	vertical-align: top;
+	font-size:0;
+}
+
+/*last page*/
+.page:last-child {
+	border:0px solid blue;
+	font-size:0;
+}
+
+.label{
+width: 2.5935in; /*label width*/
+height: 1in; /*label height*/
+display: inline-block;
+background-color:#ccc;
+margin-bottom:0in; /*space between rows*/
+overflow:hidden;
+vertical-align: top;
+}
+
+.columnspace{
+width:0.16in; /*space between columns*/
+display: inline-block;
+}
+
+.logo{
+
+text-align:center;
+vertical-align: top;
+white-space:nowrap;
+}
+
+.barcode{
+height:0.2px; /*barcode height*/
+text-align:center; /*barcode alignment*/
+vertical-align: top;
+line-height:1;
+}
+
+.info{
+font-family: arial;
+line-height:1;
+padding: 0px 5px;
+}
+
+.date{
+font-size: 8pt;
+font-weight: bold;
+}
+
+br { 
+display:block; margin-top:10in; line-height:22in; 
+}
+
+.small {font-size:7pt;}
+.moderate{font-size:8pt;}
+.big {font-size:11pt;}
+.superBig {font-size:20pt;}
+.left {text-align:left;}
+.center {text-align:center;}
+.right {text-align:right;}
+.top {vertical-align:top;}
+.middle {vertical-align:middle;}
+.bottom {vertical-align:bottom;}
+.Bold {font-weight: bold;}
+
+div.pageBreak
+      {
+        page-break-after: always;
+        page-break-inside: avoid;
+      }
+
+.barcodeWrap {
+    white-space: pre;
+}
+</style>
+<html><head><title>Barcodes</title><link href='../LibraryDM\barcode.css' rel='stylesheet' type='text/css' /></head><body onLoad="javascript:PrintPage();CheckWidth();"><div id='hideform'>
+<div style='font-weight:bold; margin-top:25%; font-family:Trebuchet MS; text-align:center; vertical-align:top;'>No barcodes to print.</div>

@@ -1,0 +1,1317 @@
+
+
+<html>
+<head>
+ <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+ 
+</head>
+
+<script language=javascript>
+
+  function AdditionalValidation(form) {
+	if (document.getElementById('buttonSubmit').value == "Send as Html") {
+      var header, styles, source, message;
+      header = "<html>\n" +
+               "<head>\n" +
+               "<title></title>\n" +
+               "<meta http-equiv=\"Content-Type\" content=\"text/html; charset=iso-8859-1\">\n";
+      styles = "";
+      styles = "<style type='text/css'>\n<!--\n" + styles.replace (/\^\^/g, "\n") + "\n-->\n</style>\n";
+      source = document.body.innerHTML.substring(document.body.innerHTML.lastIndexOf("<!--Document Start-->") + 21);;
+      source = source.replace(/ src=\"/g, " src=\"");
+      source = source.replace(/ src=\'/g, " src='");
+      source = source.replace(/ background=\"/g, " background=\"");
+      source = source.replace(/ background=\'/g, " background='");
+      source = source.replace(/http:/g, "http:");
+      source = header + styles + "</head>\n<body><br>" + source + "</body></html>";
+      form.elements[1].value = encodeURI(source);
+      form.elements[2].value = "Html";
+      return true;
+    }
+    else if(document.getElementById('buttonSubmit').value == "Send as PDF") {
+      form.elements[2].value = "PDF";
+      var header, styles, source, message;
+      header = "<html>\n" +
+               "<head>\n" +
+               "<title></title>\n" +
+               "<meta http-equiv=\"Content-Type\" content=\"text/html; charset=iso-8859-1\">\n";
+      styles = "";
+      styles = "<style type='text/css'>\n<!--\n" + styles.replace (/\^\^/g, "\n") + "\n-->\n</style>\n";
+      source = document.body.innerHTML.substring(document.body.innerHTML.lastIndexOf("<!--Document Start-->") + 21);;
+      source = source.replace(/ src=\"/g, " src=\"");
+      source = source.replace(/ src=\'/g, " src='");
+      source = source.replace(/ background=\"/g, " background=\"");
+      source = source.replace(/ background=\'/g, " background='");
+      source = source.replace(/http:/g, "http:");
+      source = header + styles + "</head>\n<body><br>" + source + "</body></html>";
+      form.elements[1].value = encodeURI(source);
+      form.elements[2].value = "PDF";	 
+      return true;
+    }
+    else return false;
+  }
+  
+  function ToggleEmail(linkEmail) {
+    if (!linkEmail) {
+      Property("linkEmailHtml", "className", "underlineNever");
+      Property("linkEmail", "className", "underlineNever");
+      Property("trEmailTo", "className", "bgLight hide");
+      Property("trEmailSubject", "className", "bgLight hide");
+      Property("trEmailBody", "className", "bgLight hide");
+      Property("buttonSubmit", "value", "Send");
+  	  Property("top_dbAction", "value", "fax");
+    }
+    else {
+      Property("linkEmailHtml", "className", "underlineNever");
+      Property("linkEmail", "className", "underlineNever");
+      Property("trEmailTo", "className", "bgLight");
+      Property("trEmailSubject", "className", "bgLight");
+      Property("trEmailBody", "className", (linkEmail.id == "linkEmail" ? "bgLight" : "bgLight hide"));
+      Property("buttonSubmit", "value", (linkEmail.id == "linkEmail" ? "Send as PDF" : "Send as Html"));
+      linkEmail.className = "underlineNever borderTop borderMedium bgLight";
+	  Property("linkFax", "className", "underlineNever");
+      Property("trFaxTo", "className", "bgLight hide");
+      Property("buttonSubmitFax", "value", "Send");
+  	  Property("top_dbAction", "value", "email");
+    }
+  }
+
+  function ToggleFax(linkFax) {
+    if (!linkFax) {
+      Property("linkFax", "className", "underlineNever");
+      Property("trFaxTo", "className", "bgLight hide");
+      Property("buttonSubmitFax", "value", "Send");
+	  Property("top_dbAction", "value", "email");
+    }
+    else {
+			Property("trEmailTo", "className", "bgLight hide");
+      Property("trEmailSubject", "className", "bgLight hide");
+      Property("trEmailBody", "className", "bgLight hide");
+      Property("buttonSubmit", "value", "Send");
+			linkEmail.className = "underlineNever";
+      Property("linkFax", "className", "underlineNever");
+      Property("trFaxTo", "className", "bgLight");
+      Property("buttonSubmitFax", "value", "Send");
+      linkFax.className = "underlineNever borderTop borderMedium bgLight";
+	  Property("top_dbAction", "value", "fax");
+    }	
+  }
+  
+  function InitializeEmail(linkEmailStr) {
+    ToggleEmail(document.getElementById(linkEmailStr));
+  }
+</script>
+
+<script language='javascript'>if (window.onload) { var oldOnLoadFunction = window.onload; window.onload = function () { oldOnLoadFunction(); window.print(); } } else window.onload = function () {window.print();};</script>
+<link rel=StyleSheet type="text/css" href="../Local/LibraryAM.css">
+<script language="javascript" src="../Local/jQuery.js"></script>
+<script language=javascript src="../Local/global.js"></script>
+<style type="text/css">
+.BTH_Label{font-weight:bold;font-family:arial;}
+.BTH_Value{font-family:Arial; font-size:8pt; height:30px; font-weight:normal;}
+.pL_Logo{padding:4px;}
+.pLH_CompanyName{font-family:Trebuchet MS; color:black;  font-size:10pt; font-weight: bold;}
+.pLH_CompanyAddress{font-family:Trebuchet MS; color:black;  font-size:10pt; font-weight: normal;}
+.pLH_CompanyPhoneAndFax{font-family:Trebuchet MS; color:black;  font-size:10pt; font-weight: normal;}
+.pLH_CompanyEmail{font-family:Trebuchet MS; color:black;  font-size:10pt; font-weight: normal;}
+.pT_HeaderLabel{color:black; font-size:11pt; line-height:18px; font-weight:normal; text-align:right;  font-family:Trebuchet MS; text-align:Right;}
+.pT_HeaderValue{color:black; font-size:11pt; line-height:18px; font-weight:bold; text-align:right;  font-family:Trebuchet MS; text-align:Right;}
+.pT_Printedon{font-family:Trebuchet MS;font-style: italic; text-align:right; color:black; font-size:6pt; font-weight:normal; padding-Left:30px; padding-bottom:3px; padding-top:3px;}
+.pT_PrintTitle{padding-top:10px; padding-bottom:10px; color:black; font-size:24px; font-weight:bold; text-align:right;  font-family:Trebuchet MS; text-align:center; vertical-align:middle;}
+.pT_PrintTitleNoPadding{padding-top:0px; padding-bottom:10px; color:black; font-size:24px; font-weight:bold; text-align:right;  font-family:Trebuchet MS; text-align:center; vertical-align:middle;}
+.pT_TopBar{border:1px solid; font-family:Arial;text-transform: uppercase; font-weight: bold; font-size:12pt; vertical-align:top; padding: 2px 4px; text-align:center;}
+.pT_H1{font-family: Arial; font-size: 9pt; font-weight:normal; border: 1px solid black; padding-left:10px; line-height:20pt}
+.pT_HMedium{font-family: Arial; font-size:9pt; font-weight:bold;}
+.pT_HSmall{font-family: Arial; font-size:9pt; font-weight:bold; }
+.pT_HSmallValue{font-family: Arial; font-size:9pt; font-weight:normal; }
+.pT_PartyName{font-family:Arial; font-weight:normal; font-size: 9pt; border: 1px solid black; padding-left:10px; height:100px; line-height:10pt;vertical-align: top; padding-top:5px}
+.pT_PartyAddress{font-family: Arial; font-size:9pt; vertical-align:top;}
+.pT_Phone{font-family:Arial; font-size:9pt; font-weight:normal;}
+.pT_Email{font-family: Arial; font-size:9pt; vertical-align:top;}
+.pT_MidBar{border:1px solid #000000;font-family:Arial; font-size:8pt; line-height:18px; text-align:center; background-color:white; font-weight:bold;} 
+.pT_MidBarValue{border:1px solid #000000;font-family:Arial; font-size:8pt; height:30px; text-align:center; font-weight:normal;}
+.pT_TextHeader{font-family:Arial; padding:4px;  font-size:8pt;}
+.pT_TextFooter{font-family:Arial; padding:4px;  font-size:8pt;}
+.pT_ListHeader{border:1px solid #000000;font-family:Arial; font-size:9pt;padding:2px; padding-left:10px; padding-right:10px; background-color: white; vertical-align:top; font-weight:bold;} 
+.pT_border{border:1px solid #000000;background-color: white; vertical-align:top; font-weight:bold;} 
+.pT_ListChildHeader{font-family:Arial; font-size:7pt;border:none;background-color: white; vertical-align:top;} 
+.pT_ListHeaderValue{padding-left:10px; padding-right:10px; padding-top: 10px; border-bottom:1px solid white; vertical-align:top; font-family:Arial; font-size:9pt; font-weight:normal;} 
+.pT_ListHeaderValueNoPadding{padding-left:10px; padding-right:10px; padding-top: 0px; border-bottom:1px solid white; vertical-align:top; font-family:Arial; font-size:9pt; font-weight:normal;} 
+.pT_ListChildValue{padding-top:0px; padding-left:0px; padding-bottom:0px; padding-right:10px; border-bottom:1px solid white; vertical-align:top; font-family:Arial; font-size:8pt;font-style: italic;} 
+.pT_PageNumber{font-family:Arial;font-style: italic; text-align:right; color:black; font-size:6pt; font-weight:bold; padding-Left:30px; padding-bottom:3px; padding-top:3px;}
+.pT_NotesField{font-family: Arial; font-size: 8pt; padding-right: 2px; padding-bottom: 0px; padding-left: 2px; font-weight:bold;vertical-align:top;}
+.pT_NotesValue{border:1px solid; font-size: 8pt; border-color:black; color:black;line-height:13px; padding:4px 4px; background-color:white; margin-left:30px; -webkit-border-radius: 2px; -moz-border-radius: 2px; border-radius:2px;}
+.pT_TermsField{font-family: Arial; font-size: 8pt; padding-right: 2px; padding-bottom: 0px; padding-left: 2px; font-weight:bold;vertical-align:top;}
+.pT_TermsValue{border:1px solid; border-color:black; color:black;line-height:normal; padding:4px 4px; background-color:white; margin-left:30px; -webkit-border-radius: 2px; -moz-border-radius: 2px; border-radius:2px; font-size:6pt;font-family: Arial;}
+.pT_SubTotal{font-family:Arial; font-weight:normal; padding-top:0px; padding-right:12px; padding-bottom: 10px; padding-left: 2px; font-size:11px; text-align:right; vertical-align:top; }
+.pT_Balance{font-family:Arial; font-weight:bold; padding-top:0px; padding-right: 12px; padding-bottom: 10px; padding-left: 0px; text-align:right; font-size:12px; color:black;vertical-align:top;}
+.pT_BalanceRed{font-family:Arial; font-weight:normal;  color:#ff0000; font-size:14px; text-align:right;}
+.pT_Signature{font-family:Arial; padding:4px; vertical-align:bottom;}
+</style>
+<style type="text/css" media="print">
+	div.header { display: none }
+	div.header { display: block; position: running(header); }
+	@page {
+		margin-left: 0.25in;
+		margin-right: 0.25in;
+		margin-top: 0.25in;
+		margin-bottom: 0.25in;
+	}
+	table {
+		-fs-table-paginate: paginate;
+	}
+</style>
+<script language='javascript'>
+function ShowPrintForm()
+{
+	//$("#PrintTable").css("position","relative","top","-20px");
+	$("#PrintTable").height(0);
+	$(".Printbar").hide();
+	location.href = location.href + "&IsPrint=Print"
+	//commented below line for chrome update issue fix
+	//window.print();
+}
+function ClearSignatur(Linecount)
+{
+	for (i=0; i<Linecount;i++)
+	{
+		var svg = document.getElementsByTagName('iframe')[i].contentWindow;
+		svg.clearSignature();
+		
+	}
+}
+function SaveSignatre(documentID,PartyID,TransactionID,Linecount)
+{
+	var CRMID;
+	var i;
+	var svglines='';
+	for (i=0; i<Linecount;i++)
+	{
+		var svg = document.getElementsByTagName('iframe')[i].contentWindow;
+		svglines = svglines + " # " + svg.getSignature();
+		
+	}
+	$.post('Print_WhatToExpect_101.aspx?act=WriteCRMLine', {
+			"DocumentID": documentID,
+			"PartyID": PartyID,
+			"TransactionID" : TransactionID,
+			"SubType" : 'System',
+			"Linecount": Linecount,
+			"svglines" : svglines
+		},
+		function(data){
+			document.write(data.responseText);
+		}
+	  );
+}
+</script>
+<div class="screenOnly">
+<form name="formToolbar" method="post" action="./pReceivingWorkSheetCustom.aspx?ID=82627&amp;DocID=58&amp;ShowNumberInPDF=on&amp;IsPrint=Print" id="formToolbar" OnSubmit="javascript:return ValidateForm(this);">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTIxODk4NzkzOWRkMp86YeCYjZMJNTgd0WYwv4ry719D2WqJc7BSjWvHQAA=" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="538F5DBB" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAAmJm8RU8YuNeQORksfwYByjvnQ+bwjDFcKlSVC8iYpg4VoD7aKIfUaQbM7n3ocUQ/PrC5W/Q81M7C+ruGV0SDw6f3wrdBxkUID6SYY+yil8lCHq/IL+p5Z0Pad9Bu1tKHNesvbSzq1djBdvEasGRAQACBwLYzviF4jOS+azuqiRKFeERwBZVFblgwA4SZ5Zc0aOgKQik2sptNs+OS1boVwrzwEG4y1g45Zk/qkmcwLwLw==" />
+</div>
+<input name="top$dbPageSource" type="hidden" id="top_dbPageSource" />
+<input name="top$dbEmailType" type="hidden" id="top_dbEmailType" value="PDF" />
+<input name="top$dbAction" type="hidden" id="top_dbAction" />
+<table class="border borderDark bgLightest hide" width="694" ID="PrintTable">
+
+<tr class="hide Printbar">
+  <td class="padSmall" width=100%>
+    <table width=100%>
+    <tr>
+      <td class="borderRight borderMedium" onmouseover="this.className='borderRight borderMedium bgLight';" onmouseout="this.className='borderRight borderMedium';" width=84>
+        <a class="underlineNever" style="padding:2px 10px 3px 4px; display:block;" href="javascript:ToggleEmail(null); ShowPrintForm();"><img src="../image/icon_print.gif" align='absmiddle' >&nbsp;Print</a>
+      </td>
+      
+      <td id="top_tdEmail" class="borderRight borderMedium" onmouseover="this.className=&#39;borderRight borderMedium bgLight&#39;;" onmouseout="this.className=&#39;borderRight borderMedium&#39;;" width="128">
+        <a id="linkEmail" class="underlineNever" style="padding:2px 10px 3px 10px; display:block;" href="#" onClick="javascript:ToggleEmail(this, this.form);"><img src="../image/icon_email.gif" align='absmiddle' >&nbsp;Email&nbsp;as&nbsp;PDF</a>
+      </td>
+
+	  <td id="top_tdFax" class="borderRight borderMedium" onmouseover="this.className=&#39;borderRight borderMedium bgLight&#39;;" onmouseout="this.className=&#39;borderRight borderMedium&#39;;" width="70">
+        <a id="linkFax" class="underlineNever" style="padding:2px 10px 3px 10px; display:block;" href="#" onClick="javascript:ToggleFax(this, this.form);"><img src="../image/icon_fax.gif" align='absmiddle' >&nbsp;Fax</a>
+      </td>
+
+      <td class="right small bold" style="padding:0px 6px 2px 0px;" width=520>
+        &nbsp; &nbsp;
+        <a href="javascript:self.close();" id="top_linkClose" class="underline">Close</a>
+      </td>
+    </tr>
+		<tr id="trEmailTo" class="bgLight hide">
+      <td class="padRight right top" style="padding-top:6px;">To:</td>
+      <td class="padTop top" colspan=3>
+        <table><tr><td>
+        <input name="top$dbEmailTo" type="text" id="top_dbEmailTo" class=" text required" kind="text" onBlur="Blur(this);" style="width:192px;border:1px solid #666;height:25px;" /> <input name="top$dbEmailBcc" type="text" id="top_dbEmailBcc" class="hide text" kind="text" onBlur="Blur(this);" style="width:192px;border:1px solid #666;height:25px;" /></td><td><span ID="SC1_Container"></span></td><td>
+        <input id="buttonSubmit" type="submit" class="smallButton" style="width:90px;font-size:7pt; height:18px; padding:0px; background:#e2e5e8;" Value="Send">
+        <input type="button" class="smallButton" style="width:44px;font-size:7pt; height:18px; padding:0px; background:#e2e5e8;" Value="Cancel" OnClick="javascript:ToggleEmail(null);"></td></tr></table><br>
+      </td>
+    </tr>
+    <tr id="trEmailSubject" class="bgLight hide">
+      <td class="padSmallest padRight right top">Subject:</td>
+      <td class="padTop" colspan=3><input name="top$dbSubject" type="text" id="top_dbSubject" class=" text" kind="string" onBlur="Blur(this);" style="width:332px;border:1px solid #666;height:25px;" /></td>
+    </tr>
+    <tr id="trEmailBody" class="bgLight hide">
+      <td class="padSmallest padRight right top">Body:</td>
+      <td class="padBottom padTop" colspan=3><textarea name="top$dbBody" rows="5" cols="20" id="top_dbBody" class=" text" kind="text" onBlur="Blur(this);" style="width:332px;border:1px solid #666;">
+</textarea></td>
+    </tr>
+	<tr id="trFaxTo" class="bgLight hide">
+      <td class="padRight right top" style="padding-top:6px;">Fax:</td>
+      <td class="padTop top" colspan=3>
+        <table><tr><td>
+        <input name="top$dbFaxTo" type="text" id="top_dbFaxTo" class=" text" kind="number" onBlur="Blur(this);" style="width:192px;border:1px solid #666;height:25px;" /></td><td class='padBigLeft'>
+        <input id="buttonSubmitFax" type='button' class="smallButton" style="width:50px;font-size:7pt; height:18px; padding:0px; background:#e2e5e8;" OnClick="javascript:document.aspnetForm.submit();" Value="Send">
+        <input type="button" class="smallButton" style="width:44px;font-size:7pt; height:18px; padding:0px; background:#e2e5e8;" Value="Cancel" OnClick="ToggleFax(null);"></td></tr></table><br>
+      </td>
+    </tr>
+    </table>
+  </td>
+</tr>
+</table>
+</form>
+</div>
+<!--Document Start-->
+
+<!-- <table width=694 Style='border-top:1px solid black; border-bottom:2px solid black'>
+	<tR>
+		<tD Style='padding:10px;' width="294"></tD>
+		<tD Class='right' valign="middle" width="400">
+			<table width='100%'>
+				<TR>
+            <td style='padding-right:10px;' class='right'>
+            <table><tR><tD id="top_tdName" class="bold right" Style="font-family:arial, sans-serif; font-size:11pt;"></tD>
+</TR>	
+             <TR><td id="top_tdAddress" class="right" Style="font-family:arial, sans-serif; font-size:9pt;"><br>, </td>
+</tr>
+            </table>	
+          </td>
+          <td style='border-left:1px solid black;width:100px;padding-left:10px;' class='top'>
+                <table><tR><tD id="top_tdTel" class="top" Style="font-family:arial, sans-serif; font-size:9pt;">P: <br></tD>
+
+              </TR>	
+            </table>	
+          </td>
+        </tr>
+				
+			</table>
+		</td>
+	</tR>
+</table>-->
+<table> 
+
+<tr>
+<td>
+<script type="text/javascript">
+	var appendstring = "";
+	
+	function POPostBack() {
+		if (document.getElementById("ShowProductName").checked)
+		{
+			appendstring = appendstring + "&ShowProductName=on";
+		}
+		if (document.getElementById("ShowProductSKU").checked)
+		{
+			appendstring = appendstring + "&ShowProductSKU=on";
+		}
+		if (document.getElementById("ShowSupplierProductName").checked)
+		{
+			appendstring = appendstring + "&ShowSupplierProductName=on";
+		}
+		if (document.getElementById("ShowSupplierProductSKU").checked)
+		{
+			appendstring = appendstring + "&ShowSupplierProductSKU=on";
+		}
+		location.href = "pPO.aspx?HidePricing=&DocID=58&ShowNumberInPDF=on&ID=82627"+ appendstring +"";
+	}
+	function GoPostBack() {
+    
+		if (document.getElementById("HideInventory").checked)
+		{
+			appendstring = appendstring + "&HideInventory=on";
+		}
+		if (document.getElementById("HideUnitPrice").checked)
+		{
+			appendstring = appendstring + "&HideUnitPrice=on";
+		}
+		if (document.getElementById("HidePricing").checked)
+		{
+			appendstring = appendstring + "&HidePricing=on";
+		}		
+		location.href = "pReceivingWorkSheetCustom.aspx?ID=82627&DocID=58&ShowNumberInPDF=on&IsPrint=Print"+ appendstring +"";
+	}
+</script>
+<table width='100%'>
+<tr>
+<td>
+<div style='width:775px;border:0px solid red;page-break-after: auto;'>
+	<div style='width:775px;border:0px solid green;' class='header'><table width='100%'>
+<tr>
+<td style='height:20px;'>
+</td>
+</tr>
+<tr>
+<td class=top>
+<table border=0>
+<tr>
+<td class='pL_Logo'><img src=https://stoneland.stoneprofits.com/fileupload/files/stoneland/2_header-logo.png style='max-height:72px;'></td>
+<td class=top>
+<font class='pLH_CompanyName'>Stoneland Inc</font><br><font class='pLH_CompanyAddress'>11631 Fairgrove Indl Blvd.&nbsp;<br>St. Louis, MO&nbsp;63043<br></font><font class='pLH_CompanyUrl'>P: 314-291-2700&nbsp;F: 314-291-1221</font><font class='pLH_CompanyUrl'></font><font class='pLH_CompanyUrl'></font>
+</td>
+</tr>
+</table>
+</td>
+<td valign=top class=right>
+<table align=right border=0 >
+<tr><td class='right top'><span class='pT_HeaderLabel'> Receiving Worksheet # </span><span class='pT_HeaderValue'>190331</span></td></tr>
+<tr><td class=right><span class='pT_HeaderLabel'>Date: </span><span class='pT_HeaderValue'>Dec 10, 2019</span></td></tr>
+<tr><td class='pT_Printedon' colspan=2>printed on Tuesday, December 17, 2019 5:13 PM</td></tr>
+</table>
+</td>
+</tr>
+<tr><td class=pT_PrintTitle style='text-align: center;' colspan=2>Receiving Worksheet</td></tr>
+</table></div>
+<div style='width:775px;border:0px solid blue;'><table border=0 width=100%>
+<tr>
+<td class='' style='padding-top:25px;'><table width='100%' style='border:1px solid #000000;'>
+<tr>
+<td class='pT_MidBar' Width='33.3333333333333%'>Ship(B/L) Date</td>
+<td class='pT_MidBar' Width='33.3333333333333%'>Shipment Terms</td>
+<td class='pT_MidBar' Width='33.3333333333333%'>Container #</td>
+</tr>
+<tr>
+<td class='pT_MidBarValue' Width='33.3333333333333%'>11/19/2019</td>
+<td class='pT_MidBarValue' Width='33.3333333333333%'>FOB</td>
+<td class='pT_MidBarValue' Width='33.3333333333333%'>UACU3707186</td>
+</tr>
+</table></td></tr></table></div>
+<div style='width:775px;border:0px solid green;margin-top:-1px'><table width=100% width=0><tr>
+<td><table class='borderLeft borderRight borderBottom' width='100%'><tr><td>
+<table width='100%' border='0' bordercolor='red'>
+<tr style='line-height:19px;'>
+<td class='pT_ListHeader' style='border-left: none' width='57%'>Description<span class='HideInventory'>
+<br><table><tr><td style='padding-left:15px;'></td><td width=100%><table width=100% border=0><tr><td width='20%' class='pT_ListChildHeader'>Serial Num</td><td width='20%' class='pT_ListChildHeader'>Slab Number</td><td width='20%' class='pT_ListChildHeader'>Lot</td><td width='20%' class='pT_ListChildHeader'>Bundle</td><td width='20%' class='pT_ListChildHeader'>Supp. Ref</td><td width='20%' class='pT_ListChildHeader'>Bin</td></tr></table></td></tr></table></span></td>
+<td class='pT_ListHeader right' width='18%'>Quantity</td>
+<td class='pT_ListHeader' width='10 %'>Measured Area</td>
+<td class='pT_ListHeader' style='border-right: none' width='28%'>Notes</td>
+</tr>
+<tr style='line-height:13px;'>
+<td class='pT_ListHeaderValue borderRight'>White Smoke (Granite | Polished | 3cm) / Desc: first quality </td>
+<td class='pT_ListHeaderValue right borderRight'>1,087.30 SF</td>
+<td class='borderRight'></td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-1</td>
+<td class='pT_ListChildValue' width='20%'>SL1076568</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13707</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26802</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.14" X 74.8" = 60.33 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-2</td>
+<td class='pT_ListChildValue' width='20%'>SL1076569</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13707</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26802</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.14" X 74.8" = 60.33 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-3</td>
+<td class='pT_ListChildValue' width='20%'>SL1076570</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13707</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26802</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.14" X 74.8" = 60.33 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-4</td>
+<td class='pT_ListChildValue' width='20%'>SL1076571</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13707</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26802</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.14" X 74.8" = 60.33 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-5</td>
+<td class='pT_ListChildValue' width='20%'>SL1076572</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13707</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26802</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.14" X 74.8" = 60.33 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-6</td>
+<td class='pT_ListChildValue' width='20%'>SL1076573</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13707</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26802</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.14" X 74.8" = 60.33 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-7</td>
+<td class='pT_ListChildValue' width='20%'>SL1076574</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13707</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26802</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.14" X 74.8" = 60.33 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-8</td>
+<td class='pT_ListChildValue' width='20%'>SL1076575</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13708</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26803</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.54" X 74.8" = 60.54 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-9</td>
+<td class='pT_ListChildValue' width='20%'>SL1076576</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13708</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26803</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.54" X 74.8" = 60.54 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-10</td>
+<td class='pT_ListChildValue' width='20%'>SL1076577</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13708</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26803</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.54" X 74.8" = 60.54 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-11</td>
+<td class='pT_ListChildValue' width='20%'>SL1076578</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13708</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26803</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.54" X 74.8" = 60.54 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-12</td>
+<td class='pT_ListChildValue' width='20%'>SL1076579</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13708</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26803</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.54" X 74.8" = 60.54 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-13</td>
+<td class='pT_ListChildValue' width='20%'>SL1076580</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13708</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26803</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.54" X 74.8" = 60.54 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-14</td>
+<td class='pT_ListChildValue' width='20%'>SL1076581</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13708</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26803</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.54" X 74.8" = 60.54 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-15</td>
+<td class='pT_ListChildValue' width='20%'>SL1076594</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13709</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26804</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>114.17" X 75.98" = 60.24 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-16</td>
+<td class='pT_ListChildValue' width='20%'>SL1076595</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13709</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26804</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>114.17" X 75.98" = 60.24 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-17</td>
+<td class='pT_ListChildValue' width='20%'>SL1076596</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13709</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26804</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>114.17" X 75.98" = 60.24 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-18</td>
+<td class='pT_ListChildValue' width='20%'>SL1076597</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13709</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26804</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>114.17" X 75.98" = 60.24 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-19</td>
+<td class='pT_ListChildValue' width='20%'>SL1076598</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13709</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26804</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>114.17" X 75.98" = 60.24 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr style='line-height:13px;'>
+<td class='pT_ListHeaderValue borderRight'>White Smoke (Granite | Polished | 3cm) / Desc: H. STD </td>
+<td class='pT_ListHeaderValue right borderRight'>1,494.34 SF</td>
+<td class='borderRight'></td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-20</td>
+<td class='pT_ListChildValue' width='20%'>SL1076599</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13710</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26805</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>115.75" X 75.59" = 60.76 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-21</td>
+<td class='pT_ListChildValue' width='20%'>SL1076600</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13710</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26805</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>115.75" X 75.59" = 60.76 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-22</td>
+<td class='pT_ListChildValue' width='20%'>SL1076601</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13710</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26805</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>115.75" X 75.59" = 60.76 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-23</td>
+<td class='pT_ListChildValue' width='20%'>SL1076602</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13710</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26805</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>115.75" X 75.59" = 60.76 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-24</td>
+<td class='pT_ListChildValue' width='20%'>SL1076603</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13710</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26805</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>115.75" X 75.59" = 60.76 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-25</td>
+<td class='pT_ListChildValue' width='20%'>SL1076604</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13710</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26805</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>115.75" X 75.59" = 60.76 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-26</td>
+<td class='pT_ListChildValue' width='20%'>SL1076605</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13710</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26805</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>115.75" X 75.59" = 60.76 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-27</td>
+<td class='pT_ListChildValue' width='20%'>SL1076606</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13711</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26806</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>114.17" X 76.38" = 60.56 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-28</td>
+<td class='pT_ListChildValue' width='20%'>SL1076607</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13711</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26806</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>114.17" X 76.38" = 60.56 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-29</td>
+<td class='pT_ListChildValue' width='20%'>SL1076608</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13711</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26806</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>114.17" X 76.38" = 60.56 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-30</td>
+<td class='pT_ListChildValue' width='20%'>SL1076609</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13711</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26806</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>114.17" X 76.38" = 60.56 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-31</td>
+<td class='pT_ListChildValue' width='20%'>SL1076610</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13711</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26806</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>114.17" X 76.38" = 60.56 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-32</td>
+<td class='pT_ListChildValue' width='20%'>SL1076611</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13711</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26806</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>114.17" X 76.38" = 60.56 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-33</td>
+<td class='pT_ListChildValue' width='20%'>SL1076612</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13712</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26836</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.93" X 74.8" = 60.74 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-34</td>
+<td class='pT_ListChildValue' width='20%'>SL1076613</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13712</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26836</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.93" X 74.8" = 60.74 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-35</td>
+<td class='pT_ListChildValue' width='20%'>SL1076614</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13712</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26836</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.93" X 74.8" = 60.74 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-36</td>
+<td class='pT_ListChildValue' width='20%'>SL1076615</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13712</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26836</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.93" X 74.8" = 60.74 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-37</td>
+<td class='pT_ListChildValue' width='20%'>SL1076616</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13712</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26836</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.93" X 74.8" = 60.74 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-38</td>
+<td class='pT_ListChildValue' width='20%'>SL1076617</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13712</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26836</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.93" X 74.8" = 60.74 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-39</td>
+<td class='pT_ListChildValue' width='20%'>SL1076618</td>
+<td class='pT_ListChildValue' width='20%'>10011000</td>
+<td class='pT_ListChildValue' width='20%'>13712</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26836</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>116.93" X 74.8" = 60.74 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-40</td>
+<td class='pT_ListChildValue' width='20%'>SL1076619</td>
+<td class='pT_ListChildValue' width='20%'>100300500</td>
+<td class='pT_ListChildValue' width='20%'>13713</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26837</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>117.32" X 75.98" = 61.90 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-41</td>
+<td class='pT_ListChildValue' width='20%'>SL1076620</td>
+<td class='pT_ListChildValue' width='20%'>100300500</td>
+<td class='pT_ListChildValue' width='20%'>13713</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26837</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>117.32" X 75.98" = 61.90 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-42</td>
+<td class='pT_ListChildValue' width='20%'>SL1076621</td>
+<td class='pT_ListChildValue' width='20%'>100300500</td>
+<td class='pT_ListChildValue' width='20%'>13713</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26837</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>117.32" X 75.98" = 61.90 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-43</td>
+<td class='pT_ListChildValue' width='20%'>SL1076622</td>
+<td class='pT_ListChildValue' width='20%'>100300500</td>
+<td class='pT_ListChildValue' width='20%'>13713</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26837</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>117.32" X 75.98" = 61.90 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-44</td>
+<td class='pT_ListChildValue' width='20%'>SL1076623</td>
+<td class='pT_ListChildValue' width='20%'>100300500</td>
+<td class='pT_ListChildValue' width='20%'>13713</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26837</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>117.32" X 75.98" = 61.90 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr>
+<td style='padding-left:25px;' class=borderRight><span class='HideInventory'>
+<table width='100%' border=0>
+<tr>
+<td class='pT_ListChildValue' width='20%'>190331-45</td>
+<td class='pT_ListChildValue' width='20%'>SL1076624</td>
+<td class='pT_ListChildValue' width='20%'>100300500</td>
+<td class='pT_ListChildValue' width='20%'>13713</td>
+<td class='pT_ListChildValue' width='20%'>PAZ26837</td>
+<td class='pT_ListChildValue' width='20%'></td>
+</tr>
+</table></span></td>
+<td class='pT_ListChildValue right borderRight' width='20%'>117.32" X 75.98" = 61.90 SF</td>
+<td class='pT_ListChildValue borderRight' width='10%' style='line-height:25px;'> &nbsp;&nbsp;&nbsp;&nbsp;____X____ </td>
+<td class='pT_ListChildValue padBigLeft' width='30%' style='line-height:25px;'>&nbsp;&nbsp;_______________________</td>
+</tr>
+<tr><td class=borderRight height='10px'></td><td class=borderRight></td><td class=borderRight></td><td class=borderRight></td></tr></table></td></tr></table></td></tr></table></div>
+<div style='width:775px;border:0px solid yellow;'>
+<table border=0><tr><td height='20px' colspan=2></td></tr><tr>
+<td class='left top' width='515'>
+<table  width='100%' style='height:auto;'>
+<tr><td class='pT_NotesField top border'>Terms:</td></tr>
+<tr><td class='pT_NotesValue top'><ul><li style=text-align: justify; font-family: arial; font-size: 7pt; color: rgb(104, 106, 107);><u style=font-weight: bold;>Inspection:</u>&nbsp;Please make sure the bundles are inspected before loading and should be free of &nbsp;Fissures, Cracks, Pit Holes, Thickness Variation etc.&nbsp;</li></ul><ul><li style=text-align: justify; font-family: arial; font-size: 7pt;><u><b>Equipment:</b></u>&nbsp;20 ft. Closed Top Container<br></li></ul><ul><li style=text-align: justify; font-family: arial; font-size: 7pt;><u><b>Max. Wt.:</b></u>&nbsp;21.5 Tons</li></ul><ul><li style=font-family: arial; font-size: 7pt; text-align: justify;><span style=color: rgb(34, 34, 34); font-family: verdana, sans-serif; font-size: small; text-align: start; background-color: rgb(255, 255, 255);>INCLUDE AT LEAST ONE BOX OF 6x6 SAMPLES ON EACH CONTAINER SIMILAR TO SLABS.</span></li></ul><ul><li style=font-family: arial; font-size: 7pt; text-align: justify;><span style=color: rgb(34, 34, 34); font-family: verdana, sans-serif; font-size: small; text-align: start; background-color: rgb(255, 255, 255);>ADD AT LEAST 50 PCS OF EACH COLOR ON CONTAINER IN 6x8 AND 50 PCS IN 4x4.</span>&nbsp;</li><ul style=padding: 0px; margin: 0px 0px 9px 25px; list-style: none; font-family: verdana, arial, helvetica, sans-serif; font-size: 10.6667px; background-color: rgb(255, 255, 255);></ul></ul><ul><ul style=padding: 0px; margin: 0px 0px 9px 25px; list-style: none; font-family: verdana, arial, helvetica, sans-serif; font-size: 10.6667px; background-color: rgb(255, 255, 255);></ul></ul><ul><li style=font-family: arial; font-size: 7pt; text-align: justify;><span style=color: rgb(34, 34, 34); font-family: verdana, sans-serif; font-size: small; text-align: start; background-color: rgb(255, 255, 255);>MEASUREMENT ALLOWANCE OF +2 EACH SIDE, ON PACKING LIST.</span></li></ul></td></tr>
+<tr><td class='padBigBottom'></td></tr>
+</table>
+<table  width='100%' style='height:auto;'>
+</table>
+</td>
+<td class='right top' width='260'><span class='HideTotals'>
+<table width='100%' style='' border=0>
+<tr><td class='pT_SubTotal'>Received By: </td><td class='pT_SubTotal' width=35%>_______________________</td></tr>
+<tr><td class='pT_SubTotal'>Date: </td><td class='pT_SubTotal'>_______________________</td></tr>
+</span></table>
+</td>
+</tr>
+</table></div>
+
+</div>	
+</td>
+</tr>
+</table>
+
+<script language='javascript'>$('.pT_Printedon').html('printed on '+ (new Date()).format('dddd, MMMM dd, yyyy hh:mm t'));</script>
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+</td>
+</tr>
+</table>
+</body>
+</html>
+<style type="text/css">
+table {border-collapse:collapse; border-spacing: 0;}
+.BTH_Label{font-weight:bold;font-family:arial;}
+.BTH_Value{font-family:Arial; font-size:8pt; height:30px; font-weight:normal;}
+.pL_Logo{padding:4px;}
+.pLH_CompanyName{font-family:Trebuchet MS; color:black;  font-size:10pt; font-weight: bold;}
+.pLH_CompanyAddress{font-family:Trebuchet MS; color:black;  font-size:10pt; font-weight: normal;}
+.pLH_CompanyPhoneAndFax{font-family:Trebuchet MS; color:black;  font-size:10pt; font-weight: normal;}
+.pLH_CompanyEmail{font-family:Trebuchet MS; color:black;  font-size:10pt; font-weight: normal;}
+.pT_HeaderLabel{color:black; font-size:11pt; line-height:18px; font-weight:normal; text-align:right;  font-family:Trebuchet MS; text-align:Right;}
+.pT_HeaderValue{color:black; font-size:11pt; line-height:18px; font-weight:bold; text-align:right;  font-family:Trebuchet MS; text-align:Right;}
+.pT_Printedon{font-family:Trebuchet MS;font-style: italic; text-align:right; color:black; font-size:6pt; font-weight:normal; padding-Left:30px; padding-bottom:3px; padding-top:3px;}
+.pT_PrintTitle{padding-top:10px; padding-bottom:10px; color:black; font-size:24px; font-weight:bold; text-align:right;  font-family:Trebuchet MS; text-align:center; vertical-align:middle;}
+.pT_PrintTitleNoPadding{padding-top:0px; padding-bottom:10px; color:black; font-size:24px; font-weight:bold; text-align:right;  font-family:Trebuchet MS; text-align:center; vertical-align:middle;}
+.pT_TopBar{border:1px solid; font-family:Arial;text-transform: uppercase; font-weight: bold; font-size:12pt; vertical-align:top; padding: 2px 4px; text-align:center;}
+.pT_H1{font-family: Arial; font-size: 9pt; font-weight:normal; border: 1px solid black; padding-left:10px; line-height:20pt}
+.pT_HMedium{font-family: Arial; font-size:9pt; font-weight:bold;}
+.pT_HSmall{font-family: Arial; font-size:9pt; font-weight:bold; }
+.pT_HSmallValue{font-family: Arial; font-size:9pt; font-weight:normal; }
+.pT_PartyName{font-family:Arial; font-weight:normal; font-size: 9pt; border: 1px solid black; padding-left:10px; height:100px; line-height:10pt;vertical-align: top; padding-top:5px}
+.pT_PartyAddress{font-family: Arial; font-size:9pt; vertical-align:top;}
+.pT_Phone{font-family:Arial; font-size:9pt; font-weight:normal;}
+.pT_Email{font-family: Arial; font-size:9pt; vertical-align:top;}
+.pT_MidBar{border:1px solid #000000;font-family:Arial; font-size:8pt; line-height:18px; text-align:center; background-color:white; font-weight:bold;} 
+.pT_MidBarValue{border:1px solid #000000;font-family:Arial; font-size:8pt; height:30px; text-align:center; font-weight:normal;}
+.pT_TextHeader{font-family:Arial; padding:4px;}
+.pT_TextFooter{font-family:Arial; padding:4px;}
+.pT_ListHeader{border:1px solid #000000;font-family:Arial; font-size:9pt;padding:2px; padding-left:10px; padding-right:10px; background-color: white; vertical-align:top; font-weight:bold;} 
+.pT_ListChildHeader{font-family:Arial; font-size:7pt;border:none;background-color: white; vertical-align:top;} 
+.pT_ListHeaderValue{padding-left:10px; padding-right:10px; padding-top: 10px; border-bottom:1px solid white; vertical-align:top; font-family:Arial; font-size:9pt; font-weight:normal;} 
+.pT_ListHeaderValueNoPadding{padding-left:10px; padding-right:10px; padding-top: 0px; border-bottom:1px solid white; vertical-align:top; font-family:Arial; font-size:9pt; font-weight:normal;} 
+.pT_ListChildValue{padding-top:0px; padding-left:0px; padding-bottom:0px; padding-right:10px; border-bottom:1px solid white; vertical-align:top; font-family:Arial; font-size:8pt;font-style: italic;} 
+.pT_PageNumber{font-family:Arial;font-style: italic; text-align:right; color:black; font-size:6pt; font-weight:bold; padding-Left:30px; padding-bottom:3px; padding-top:3px;}
+.pT_NotesField{font-family: Arial; font-size: 8pt; padding-right: 2px; padding-bottom: 0px; padding-left: 2px; font-weight:bold;vertical-align:top;}
+.pT_NotesValue{border:1px solid; font-size: 8pt; border-color:black; color:black;line-height:13px; padding:4px 4px; background-color:white; margin-left:30px; -webkit-border-radius: 2px; -moz-border-radius: 2px; border-radius:2px;}
+.pT_TermsField{font-family: Arial; font-size: 8pt; padding-right: 2px; padding-bottom: 0px; padding-left: 2px; font-weight:bold;vertical-align:top;}
+.pT_TermsValue{border:1px solid; border-color:black; color:black;line-height:normal; padding:4px 4px; background-color:white; margin-left:30px; -webkit-border-radius: 2px; -moz-border-radius: 2px; border-radius:2px; font-size:6pt;font-family: Arial;}
+.pT_SubTotal{font-family:Arial; font-weight:normal; padding-top:0px; padding-right:12px; padding-bottom: 10px; padding-left: 2px; font-size:11px; text-align:right; vertical-align:top; }
+.pT_Balance{font-family:Arial; font-weight:bold; padding-top:0px; padding-right: 12px; padding-bottom: 10px; padding-left: 0px; text-align:right; font-size:12px; color:black;vertical-align:top;}
+.pT_BalanceRed{font-family:Arial; font-weight:normal;  color:#ff0000; font-size:14px; text-align:right;}
+.pT_Signature{font-family:Arial; padding:4px; vertical-align:bottom;}
+.border {border:1px solid #000000;}
+.borderTop {border-top:1px solid #000000;}
+.borderRight {border-right:1px solid #000000;}
+.borderBottom {border-bottom:1px solid #000000;}
+.borderLeft {border-left:1px solid #000000;}
+.left {text-align:left;}
+.center {text-align:center;}
+.right {text-align:right;}
+.top {vertical-align:top;}
+.middle {vertical-align:middle;}
+.bottom {vertical-align:bottom;}
+.hide {display:none;}
+</style>
+<!--This is for Client Custom Style Sheet - Rekha 3/14/2014-->
+<link rel='stylesheet' type='text/css' href='stoneland/custom/stoneland/pCustomStyleSheet.css'/>
+
+<script type="text/javascript">
+	
+	$("#HideDetail").click(function(){
+			if (this.checked)
+			{
+				$(".HideDetail").hide();
+			}
+			else
+			{
+				$(".HideDetail").show();
+			}
+	});
+	$("#HideDetailMeasure").click(function(){
+		if (this.checked)
+		{
+			$(".HideDetailMeasure").hide();
+		}
+		else
+		{
+			$(".HideDetailMeasure").show();
+		}
+	});
+	$("#HideInventory").click(function(){
+		if (this.checked)
+		{
+			$(".HideInventory").hide();
+		}
+		else
+		{
+			$(".HideInventory").show();
+		}
+	});
+	$("#HideDetailPricing").click(function(){
+		if (this.checked)
+		{
+			$(".HideDetailPricing").hide();
+		}
+		else
+		{
+			$(".HideDetailPricing").show();
+		}
+	});
+	$("#HideUnitPrice").click(function(){
+		if (this.checked)
+		{
+			$(".HideUnitPrice").hide();
+		}
+		else
+		{
+			$(".HideUnitPrice").show();
+		}
+	});
+	$("#HidePricing").click(function(){
+		if (this.checked)
+		{
+			$(".HidePricing").hide();
+			$(".HideTotals").hide();
+		}
+		else
+		{
+			$(".HidePricing").show();
+			$(".HideTotals").show();
+		}
+	});
+	$("#HideTotals").click(function(){
+		if (this.checked)
+		{
+			$(".HideTotals").hide();
+		}
+		else
+		{
+			$(".HideTotals").show();
+		}
+	});	
+	$("#ShowDiscount").click(function(){
+		if (this.checked)
+		{
+			$(".ShowDiscount").show();
+		}
+		else
+		{
+			$(".ShowDiscount").hide();
+		}
+	});	
+
+	$("#HideUnitPrice").click(function(){
+	if (this.checked)
+	{
+		$(".HideUnitPrice").hide();
+	}
+	else
+	{
+		$(".HideUnitPrice").show();
+	}
+ });
+</script>
