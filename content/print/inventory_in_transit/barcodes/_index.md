@@ -1,4 +1,4 @@
 +++
-title = Barcodes | Inventory In Transit
+title = "Barcodes | Inventory In Transit"
 layout = "printbarcodes"
 +++
