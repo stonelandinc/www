@@ -39,7 +39,7 @@
 		<div id="inventory_in_transit">
 			<br>
 			<form class="form-inline sticky-top justify-content-center" style="background-color: white;">
-  			<div class="form-group form-control-sm">
+  			<div class="form-group form-control-lg">
     			<input class="search form-control" type="search" placeholder="Container # or PO #" /> 
   			</div>
 			</form>
@@ -49,18 +49,18 @@
 	<table class="table">
 		<thead>
 		<tr>
-		 <th scope="col">Container #</th>
-		 <th scope="col">PO/SIPL #</th>
-		 <th scope="col">Print</th>
+		 <th scope="col"><h2><strong>Container #</strong></h2></th>
+		 <th scope="col"><h2><strong>PO/SIPL #</strong></h2></th>
+		 <th scope="col"><h2><strong>Print</strong></h2></th>
 		</tr>
 	    </thead>
 
     	<tbody class="list">
 	    {{ range .Sections }}
 		<tr>
-		 <td class="container_no">{{ upper .Params.Container }}</td>
-		 <td class="po_no">{{ .Params.PO }}</td>
-		 <td><a href="{{ .Params.Barcodeurl }}" class="btn btn-primary btn-sm">Barcodes</a></td>
+		 <td class="container_no"><h2>{{ upper .Params.Container }}</h2></td>
+		 <td class="po_no"><h2>{{ .Params.PO }}</h2></td>
+		 <td><a href="{{ .Params.Barcodeurl }}" class="btn btn-primary btn-lg"><h2>Barcodes</h2></a></td>
 		</tr>
 		{{ end }}
 		{{ partial "filter_print_inventory_in_transit.html" . }}
