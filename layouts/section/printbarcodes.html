@@ -49,18 +49,18 @@
 	<table class="table">
 		<thead>
 		<tr>
-		 <th scope="col"><h2><strong>Container #</strong></h2></th>
-		 <th scope="col"><h2><strong>PO/SIPL #</strong></h2></th>
-		 <th scope="col"><h2><strong>Print</strong></h2></th>
+		 <th scope="col"><h3><strong>Container</strong></h3></th>
+		 <th scope="col"><h3><strong>PO</strong></h3></th>
+		 <th scope="col"><h3><strong>Print</strong></h3></th>
 		</tr>
 	    </thead>
 
     	<tbody class="list">
 	    {{ range .Sections }}
 		<tr>
-		 <td class="container_no"><h2>{{ upper .Params.Container }}</h2></td>
-		 <td class="po_no"><h2>{{ .Params.PO }}</h2></td>
-		 <td><a href="{{ .Params.Barcodeurl }}" class="btn btn-primary btn-lg"><h2>Barcodes</h2></a></td>
+		 <td class="container_no"><h3>{{ upper .Params.Container }}</h3></td>
+		 <td class="po_no"><h3>{{ .Params.PO }}</h3></td>
+		 <td><a href="{{ .Params.Barcodeurl }}" class="btn btn-primary btn-sm"><h3>Barcodes</h3></a></td>
 		</tr>
 		{{ end }}
 		{{ partial "filter_print_inventory_in_transit.html" . }}
