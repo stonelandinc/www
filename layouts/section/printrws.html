@@ -62,7 +62,7 @@
 		<tr>
 		 <td class="container_no"><h2>{{ upper .Params.Container }}</h2></td>
 		 <td class="po_no"><h2>{{ .Params.PO }}</h2></td>
-		 <td><a href="{{ .Params.Barcodeurl }}" class="btn btn-primary btn-lg"><h2>Receiving Worksheet</h2></a></td>
+		 <td><a href="{{ .Params.Receivingworksheeturl }}" class="btn btn-primary btn-lg"><h2>Receiving Worksheet</h2></a></td>
 		</tr>
 		{{ end }}
 		{{ partial "filter_print_inventory_in_transit.html" . }}
