@@ -1,6 +1,6 @@
 +++
 modalname = "calacatta_borgini_1032bor"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/Item_Img_47122_Calacatta_Borgini_1032BOR.jpg"
 origin = ""
 description = "Calacatta Borgini 1032Bor is a engineered stone"
 stonetype = "engineered stone"
