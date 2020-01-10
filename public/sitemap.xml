@@ -6021,10 +6021,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/caxu3271653/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/clhu2386430/</loc>
   </url>
   
@@ -6062,6 +6058,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/local-190241/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/local-200005/</loc>
   </url>
   
   <url>
@@ -6133,10 +6133,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/caxu3271653/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/clhu2386430/</loc>
   </url>
   
@@ -6174,6 +6170,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/local-190241/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/local-200005/</loc>
   </url>
   
   <url>
