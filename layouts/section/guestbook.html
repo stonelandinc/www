@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en-US">
+
+  <head>
+  	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="nofollow, noindex">
+	<meta name="googlebot" content="nofollow, noindex">
+
+	<meta http-equiv="Content-Language" content="en">
+	<link rel="icon" href="/favicon.ico?v=1.1"> 
+  	<!-- Responsivity for older IE -->
+	{{ "<!--[if lt IE 9]>" | safeHTML }}
+  	<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+  	<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	{{ "<![endif]-->" | safeHTML }}
+
+	<!--- CSS FILES -->
+	<!--Bootstrap CSS (140 kb) -->
+	<link rel="stylesheet" href="{{ .Site.BaseURL }}css/bootstrap.min.css">
+	<!--Font Awesome CSS (31 kb) -->
+	<link rel="stylesheet" href="{{ .Site.BaseURL }}css/font-awesome.min.css">
+	<!--Autocomplete CSS (1.5KB) -->
+	<link rel="stylesheet" href="{{ .Site.BaseURL }}css/awesomplete.css">
+	<!--Import custom CSS - style.css (15 kb) -->
+	<link rel="stylesheet" href="{{ .Site.BaseURL }}css/style.css">
+
+	<!-- JAVASCRIPT FILES -->
+	<!--JQuery JS (87 kb) -->
+	<script src="{{ .Site.BaseURL }}js/jquery.min.js"></script>
+	<!--Bootstrap 4.0 + Popper JS (71 kb) -->
+	<script src="{{ .Site.BaseURL }}js/bootstrap.bundle.min.js"></script>
+	<!-- autocomplete js (7.5kb) -->
+	<script src="{{ .Site.BaseURL }}js/awesomplete.min.js"></script>
+</head>
+
+
+
+
+<script type="text/javascript">var submitted=false;</script>
+<iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" 
+  onload="if(submitted) {
+  	window.print();
+  	window.location = '{{ .Site.BaseURL }}guestbook'
+  }">
+</iframe>
+
+
+<div class="container">
+	<div class="row justify-content-center">
+		<div class="col-lg-6">
+		<form id="guestform" action="https://docs.google.com/forms/d/e/1FAIpQLSdIXncdN30sBIk3_CyLUTeQXCA3kV2SdJ4TvkDfv67IxiquyQ/formResponse" method="POST" target="hidden_iframe" onsubmit="submitted=true;" >
+	  <div class="form-group">
+	  	
+
+	  	<!--New or Returning Customer-->
+	  	<div class="form-group">
+	  	  <div class="form-check">
+	  		<input class="form-check-input" type="radio" name="entry.1564189427" id="newcustomer" value="new" checked>
+	  			<label class="form-check-label" for="newcustomer">New Customer</label>
+		  </div>
+		  <div class="form-check">
+	  		<input class="form-check-input" type="radio" name="entry.1564189427" id="returningcustomer" value="returning">
+	  		<label class="form-check-label" for="returningcustomer">Returning Customer</label>
+		  </div>
+		</div>
+
+		<!--Name-->
+		<div class="form-group">
+			<div>
+			<input type="text" class="form-control" name="entry.1207809707" id="customername" aria-describedby="customername" placeholder="Enter Name" required>
+		</div>
+	    </div>
+
+	    <!--Fabricator name-->
+	    <div class="form-group">
+	    	<input type="text" class="awesomplete form-control" id="fabricatorname" name="entry.1382596789" autocomplete="on" placeholder="Enter Fabricator Name" data-list="#fabricatorlist" required/>
+				<ul id="fabricatorlist" style="display:none;">
+					{{ range .Params.Fabricators}}
+					<li><small>{{ . }}</small></li>
+					{{ end }}
+				</ul>
+		</div>
+
+	    <!-- Email-->
+	    <div class="form-group">
+	  		<input type="email" class="form-control" name="entry.842765896" id="email" aria-describedby="emailHelp" placeholder="Enter Email" required>
+	    </div>
+
+	 <!-- Phone-->
+	    <div class="form-group">
+	  		<input type="tel" pattern="[0-9]{10}" class="form-control" name="entry.44321224" id="phone" aria-describedby="phoneHelp" placeholder="Enter Phone" required>
+	    </div>
+
+	    <!--Privacy disclaimer-->
+		<div class="form-group">
+	        <small id="emailHelp" class="form-text text-muted">We never share your details with anyone besides your <strong>chosen fabricator</strong>.</small>
+		</div>
+
+	  
+	  <button type="submit"  class="btn btn-primary">Submit</button>
+	</form>
+</div>
+</div>
+
+</div>
