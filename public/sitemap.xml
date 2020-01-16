@@ -5901,10 +5901,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/local-200005/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu1517515/</loc>
   </url>
   
@@ -5930,6 +5926,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu6658460/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu6962555/</loc>
   </url>
   
   <url>
@@ -6005,10 +6005,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/local-200005/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu1517515/</loc>
   </url>
   
@@ -6034,6 +6030,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu6658460/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu6962555/</loc>
   </url>
   
   <url>
