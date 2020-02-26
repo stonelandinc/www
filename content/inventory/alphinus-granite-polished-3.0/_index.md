@@ -1,6 +1,6 @@
 +++
 modalname = "alphinus"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/48956_Bundle_D_200019.JPG"
 origin = ""
 description = "Alphinus is a granite"
 stonetype = "granite"
