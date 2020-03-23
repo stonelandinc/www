@@ -15,7 +15,7 @@
   	{{ partial "gtm_body.html" . }}
 
     <header>
-    }
+    
     {{ partial "navbar.html" . }}
     </header>
     
@@ -25,6 +25,7 @@
 
     <div class="container">
     
+    <!--remove >
       <div class="bumpdowncenter">
       <h3 id="step-1">How it Works</h3>
         </div>
@@ -58,35 +59,23 @@
             </div>
           </div>
         </div>
-
-        <!--div class="col">
-          <div class="card text-center" style="min-height: 230px;">
-            <h5 class="card-header bg-success text-white">4.</h5>
-            <div class="card-body">
-              This is some text within a card body.
-            </div>
-          </div>
-        </div-->
       </div>
 
       <div class="row">
         <div class="col text-center">
 
-          <h3>Take the first step below!</h3>
+          <h3>Schedule Appointment Below</h3>
 
         </div>
       </div>
-   
+   <--end remove -->
 
 
     <div class="bumpdowncenter">
-      <!--h3>Make an Appointment</h3-->
-    </div>
-    <div id="content">
-      <div class="container text-center">
-      
-        {{ partial "showroomfinder.html" . }}
-        
+      </div>
+      <div id="content">
+        <div class="container text-center">
+          {{ partial "calendly.html" .}}
       </div>
     </div>
   </div>
