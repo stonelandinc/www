@@ -4950,10 +4950,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/cpsu1756016/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/dfsu2033861/</loc>
   </url>
   
@@ -4967,6 +4963,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/fciu2778064/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/fscu7679227/</loc>
   </url>
   
   <url>
@@ -5030,10 +5030,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/cpsu1756016/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/dfsu2033861/</loc>
   </url>
   
@@ -5047,6 +5043,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/fciu2778064/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/fscu7679227/</loc>
   </url>
   
   <url>
