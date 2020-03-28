@@ -78,7 +78,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		fax = "314.291.1221"
 		address = "11631 Fairgrove Industrial Blvd. St. Louis, MO 63043"
 		week_hours = "Monday-Friday: 8a-5p"
-		weekend_hours = "Saturday: 9a-1p"
+		weekend_hours = "Sat-Sun: Closed"
 		map = "https://goo.gl/maps/wQwk6pcS2p62"
 		review = "https://search.google.com/local/writereview?placeid=ChIJf6E4T0Ey34cRpM8lGPiZuB0"
 
@@ -89,7 +89,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		fax = "417.449.4009"
 		address = "2166 N Fox Hollow Dr. W Nixa, MO 65714"
 		week_hours = "Monday-Friday: 8a-4:30p"
-		weekend_hours = "Saturday: By Appointment"
+		weekend_hours = "Sat-Sun: Closed"
 		map = "https://goo.gl/maps/t2KboehqwpN2"
 		review = "https://search.google.com/local/writereview?placeid=ChIJ0yAJSZtlz4cR_7BZNcMuOb4"
 
@@ -100,7 +100,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		fax = "319.248.3519"
 		address = "3515 Dolphin Dr. Iowa City, IA 52240"
 		week_hours = "Monday-Friday: 8a-4:30p"
-		weekend_hours = "Saturday: 10a-12p"
+		weekend_hours = "Sat-Sun: Closed"
 		map = "https://goo.gl/maps/gCugD5191HM2"
 		review = "https://search.google.com/local/writereview?placeid=ChIJxTzw015p5IcRIA5zzFt-n2g"
 
@@ -111,7 +111,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		fax = "859.745.7017"
 		address = "170 Gawthrop Dr. Winchester, KY 40391"
 		week_hours = "Monday-Friday: 8a-5p"
-		weekend_hours = "Saturday: 9a-1p"
+		weekend_hours = "Sat-Sun: Closed"
 		map = "https://goo.gl/maps/amhzrpjS8222"
 		review = "https://search.google.com/local/writereview?placeid=ChIJB5_Oa8KzQ4gRgr_gQj6zKsc"
 
