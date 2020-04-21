@@ -110,8 +110,8 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		tel_tag = "+18597377625"
 		fax = "859.745.7017"
 		address = "170 Gawthrop Dr. Winchester, KY 40391"
-		week_hours = "Mon-Fr: 8a-5p"
-		weekend_hours = "Sat-Sun: Closed"
+		week_hours = "Mon-Thu: 10a-2p"
+		weekend_hours = "Fri-Sat-Sun: Closed"
 		map = "https://goo.gl/maps/amhzrpjS8222"
 		review = "https://search.google.com/local/writereview?placeid=ChIJB5_Oa8KzQ4gRgr_gQj6zKsc"
 
