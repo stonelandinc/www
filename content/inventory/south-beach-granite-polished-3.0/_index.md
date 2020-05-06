@@ -1,6 +1,6 @@
 +++
 modalname = "south_beach"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/50429_Bundle_A_200059.jpg"
 origin = ""
 description = "South Beach is a granite"
 stonetype = "granite"
