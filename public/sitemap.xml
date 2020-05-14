@@ -433,10 +433,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/inventory/azul-fiore-granite-polished-3.0/13810/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/inventory/azul-neveo-granite-polished-3.0/10345/</loc>
   </url>
   
@@ -1146,10 +1142,6 @@
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/brown-fantasy-marble-polished-3.0/11692/</loc>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/inventory/brown-fantasy-marble-polished-3.0/11979/</loc>
   </url>
   
   <url>
@@ -2277,6 +2269,10 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/inventory/galaxy-white-granite-polished-3.0/b-200050/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/inventory/galaxy-white-granite-polished-3.0/c-200050/</loc>
   </url>
   
@@ -2657,10 +2653,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/inventory/giallo-verona-granite-polished-3.0/b-200060/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/inventory/giallo-verona-granite-polished-3.0/c-200060/</loc>
   </url>
   
@@ -2790,6 +2782,14 @@
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/gray-star-granite-polished-3.0/f-200045/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/inventory/gray-star-granite-polished-3.0/f-200054/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/inventory/gray-star-granite-polished-3.0/g-200054/</loc>
   </url>
   
   <url>
@@ -5314,6 +5314,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/white-smoke-granite-polished-3.0/f-200035/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/inventory/white-smoke-granite-polished-3.0/g-200035/</loc>
   </url>
   
   <url>
