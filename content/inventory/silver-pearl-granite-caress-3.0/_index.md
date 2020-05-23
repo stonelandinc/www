@@ -9,5 +9,5 @@ color = "gray"
 thickness = "3.0"
 finish = "caress"
 type = "bundle"
-instock = "true"
+instock = "false"
 +++
