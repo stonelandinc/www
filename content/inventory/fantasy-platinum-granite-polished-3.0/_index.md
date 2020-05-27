@@ -9,5 +9,5 @@ color = "cream-gold"
 thickness = "3.0"
 finish = "polished"
 type = "bundle"
-instock = "true"
+instock = "false"
 +++
