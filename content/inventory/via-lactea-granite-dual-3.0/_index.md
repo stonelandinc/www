@@ -1,6 +1,6 @@
 +++
 modalname = "via_lactea"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/52179_Bundle_D_200144.jpeg"
 origin = ""
 description = "Via Lactea is a granite"
 stonetype = "granite"
