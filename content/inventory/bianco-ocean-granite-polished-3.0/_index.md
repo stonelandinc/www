@@ -1,6 +1,6 @@
 +++
 modalname = "bianco_ocean"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/54352_A_200260.jfif"
 origin = ""
 description = "Bianco Ocean is a granite"
 stonetype = "granite"
