@@ -1,6 +1,6 @@
 +++
 modalname = "white_glimmer"
-img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
+img = "http://67.202.78.112/Fileupload/Files/Stoneland/54999_A200282.jpg"
 origin = ""
 description = "White Glimmer is a granite"
 stonetype = "granite"
