@@ -1,10 +1,10 @@
 +++
-modalname = "crystal_white"
+modalname = "absoluto_white"
 img = "http://67.202.78.104/stonelandweb/image/imgnotBig.png"
 origin = ""
-description = "Crystal White is a engineered stone"
+description = "Absoluto White is a engineered stone"
 stonetype = "engineered stone"
-title = "crystal white"
+title = "absoluto white"
 color = "white"
 thickness = "3.0"
 finish = "polished"
