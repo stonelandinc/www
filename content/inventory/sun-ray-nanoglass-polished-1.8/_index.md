@@ -9,5 +9,5 @@ color = "dark brown"
 thickness = "1.8"
 finish = "polished"
 type = "bundle"
-instock = "false"
+instock = "true"
 +++
