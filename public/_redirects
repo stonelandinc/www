@@ -23,6 +23,8 @@
 /services.php					/inventory/								301
 /contact_us.php					/contact/								301
 /index.php						/										301
+/inventory/*					http://67.202.78.104/stonelandweb/		302
+/inventory/						http://67.202.78.104/stonelandweb/		302
 
 /inventory/delicatus/		/inventory/delicatus-granite/	301
 /inventory/san_mamede/		/inventory/san-mamede-granite/	301
