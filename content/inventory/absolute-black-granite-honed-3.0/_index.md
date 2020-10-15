@@ -9,5 +9,5 @@ color = "black"
 thickness = "3.0"
 finish = "honed"
 type = "bundle"
-instock = "true"
+instock = "false"
 +++
