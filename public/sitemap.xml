@@ -1,9 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>https://www.stonelandinc.com/blog/</loc>
+    <lastmod>2020-03-23T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/blog/covid19/</loc>
+    <lastmod>2020-03-23T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/</loc>
     <lastmod>2020-03-23T00:00:00+00:00</lastmod>
   </url>
   
@@ -54,6 +64,21 @@
   
   <url>
     <loc>https://www.stonelandinc.com/st-louis-mo/buy-granite-countertops/</loc>
+    <lastmod>2018-07-23T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/resources/locations/</loc>
+    <lastmod>2018-07-23T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/resources/</loc>
+    <lastmod>2018-07-23T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/resources/locations/st-louis-mo/</loc>
     <lastmod>2018-07-23T00:00:00+00:00</lastmod>
   </url>
   
@@ -134,11 +159,6 @@
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/black/</loc>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/blog/</loc>
-    <lastmod>2020-03-23T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -446,16 +466,7 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/</loc>
-    <priority>0</priority>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/resources/locations/iowa-city-ia/</loc>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/resources/locations/</loc>
   </url>
   
   <url>
@@ -484,7 +495,6 @@
   
   <url>
     <loc>https://www.stonelandinc.com/print/</loc>
-    <priority>0</priority>
   </url>
   
   <url>
@@ -524,10 +534,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/resources/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/seeyousoon/</loc>
   </url>
   
@@ -536,13 +542,7 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/resources/locations/st-louis-mo/</loc>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/</loc>
-    <lastmod>2020-03-23T00:00:00+00:00</lastmod>
-    <priority>0</priority>
+    <loc>https://www.stonelandinc.com/test/</loc>
   </url>
   
   <url>
@@ -582,6 +582,10 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/maryland-heights-mo/wholesale-granite-distributor/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/resources/locations/maryland-heights-mo/</loc>
   </url>
   
@@ -603,14 +607,6 @@
   
   <url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/yellow/</loc>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/test/</loc>
-  </url>
-  
-  <url>
-    <loc>https://www.stonelandinc.com/maryland-heights-mo/wholesale-granite-distributor/</loc>
   </url>
   
 </urlset>

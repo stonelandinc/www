@@ -78,7 +78,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		fax = "314.291.1221"
 		address = "11631 Fairgrove Industrial Blvd. St. Louis, MO 63043"
 		week_hours = "Mon-Fri: 9a-3p"
-		weekend_hours = "Sat-Sun: Closed"
+		weekend_hours = "Sat: 9a-1p"
 		map = "https://goo.gl/maps/wQwk6pcS2p62"
 		review = "https://search.google.com/local/writereview?placeid=ChIJf6E4T0Ey34cRpM8lGPiZuB0"
 
