@@ -1,0 +1,13 @@
++++
+modalname = "alpine_white"
+img = "http://67.202.78.117/Fileupload/Files/Stoneland/Item_Img_44790_alpine_white.jpg"
+origin = ""
+description = "Alpine White is a granite"
+stonetype = "granite"
+title = "alpine white"
+color = "white"
+thickness = "3.0"
+finish = "polished"
+type = "bundle"
+instock = "true"
++++

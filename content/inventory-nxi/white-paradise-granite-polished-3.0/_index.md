@@ -1,0 +1,13 @@
++++
+modalname = "white_paradise"
+img = "http://67.202.78.117/Fileupload/Files/Stoneland/Item_Img_45309_paradise.jpg"
+origin = ""
+description = "White Paradise is a granite"
+stonetype = "granite"
+title = "white paradise"
+color = ""
+thickness = "3.0"
+finish = "polished"
+type = "bundle"
+instock = "true"
++++

@@ -1,0 +1,13 @@
++++
+modalname = "uba_tuba"
+img = "http://67.202.78.117/Fileupload/Files/Stoneland/Item_Img_45212_uba.jpg"
+origin = ""
+description = "Uba Tuba is a granite"
+stonetype = "granite"
+title = "uba tuba"
+color = "green"
+thickness = "3.0"
+finish = "polished"
+type = "bundle"
+instock = "true"
++++

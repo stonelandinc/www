@@ -1,0 +1,13 @@
++++
+modalname = "salinas_white"
+img = "http://67.202.78.117/Fileupload/Files/Stoneland/Item_Img_45163_salinas_white.jpg"
+origin = ""
+description = "Salinas White is a granite"
+stonetype = "granite"
+title = "salinas white"
+color = "white"
+thickness = "3.0"
+finish = "polished"
+type = "bundle"
+instock = "true"
++++

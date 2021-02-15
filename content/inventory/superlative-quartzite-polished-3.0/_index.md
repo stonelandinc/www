@@ -1,0 +1,13 @@
++++
+modalname = "superlative"
+img = "http://67.202.78.117/Fileupload/Files/Stoneland/Item_Img_45188_Superlative.jpg"
+origin = ""
+description = "Superlative is a quartzite"
+stonetype = "quartzite"
+title = "superlative"
+color = "white"
+thickness = "3.0"
+finish = "polished"
+type = "bundle"
+instock = "true"
++++
