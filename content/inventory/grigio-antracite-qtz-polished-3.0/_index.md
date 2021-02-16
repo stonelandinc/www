@@ -1,0 +1,13 @@
++++
+modalname = "grigio_antracite"
+img = "http://67.202.78.117/Fileupload/Files/Stoneland/Item_Img_5568_TELTOS_GRIGIO_ANTRACITE.jpg"
+origin = ""
+description = "Grigio Antracite is a qtz"
+stonetype = "qtz"
+title = "grigio antracite"
+color = ""
+thickness = "3.0"
+finish = "polished"
+type = "bundle"
+instock = "true"
++++
