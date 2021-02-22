@@ -33,7 +33,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
     order = "1"
 
   [params.links.inventory]
-    link = "http://67.202.78.104/stonelandweb/"
+    link = "https://inventory.stonelandinc.com"
     display = "Real-Time Inventory"
     order = "2"
 
