@@ -5122,10 +5122,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/amfu3122639/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/bmou2150022/</loc>
   </url>
   
@@ -5154,7 +5150,15 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/dryu2122633/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/fciu2209999/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/fciu2647552/</loc>
   </url>
   
   <url>
@@ -5278,10 +5282,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/tcku3613959/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/temu3595680/</loc>
   </url>
   
@@ -5291,6 +5291,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/temu5456940/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/tgbu2653669/</loc>
   </url>
   
   <url>
@@ -5322,10 +5326,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/amfu3122639/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/bmou2150022/</loc>
   </url>
   
@@ -5354,7 +5354,15 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/dryu2122633/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/fciu2209999/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/fciu2647552/</loc>
   </url>
   
   <url>
@@ -5478,10 +5486,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/tcku3613959/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/temu3595680/</loc>
   </url>
   
@@ -5491,6 +5495,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/temu5456940/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/tgbu2653669/</loc>
   </url>
   
   <url>
