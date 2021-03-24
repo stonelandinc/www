@@ -5138,10 +5138,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/caiu2820398/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/caiu3171190/</loc>
   </url>
   
@@ -5194,7 +5190,15 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/gldu3530535/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/hamu1069860/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/inbu3653380/</loc>
   </url>
   
   <url>
@@ -5207,6 +5211,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu2399802/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu2705857/</loc>
   </url>
   
   <url>
@@ -5346,10 +5354,6 @@
   </url>
   
   <url>
-    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/caiu2820398/</loc>
-  </url>
-  
-  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/caiu3171190/</loc>
   </url>
   
@@ -5402,7 +5406,15 @@
   </url>
   
   <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/gldu3530535/</loc>
+  </url>
+  
+  <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/hamu1069860/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/inbu3653380/</loc>
   </url>
   
   <url>
@@ -5415,6 +5427,10 @@
   
   <url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu2399802/</loc>
+  </url>
+  
+  <url>
+    <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu2705857/</loc>
   </url>
   
   <url>
