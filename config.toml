@@ -20,7 +20,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 
 [params]
 
-  sitedescription = "Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 2 other locations in Iowa City, IA and Springfield, MO."
+  sitedescription = "Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 3 other locations in Iowa City, IA, Springfield, MO. and Winchester, KY."
   img = "img/social.jpg"
   resources = "resources/"
 
