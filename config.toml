@@ -83,11 +83,11 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		review = "https://search.google.com/local/writereview?placeid=ChIJf6E4T0Ey34cRpM8lGPiZuB0"
 
 	[params.locations.springfieldmo]
-		name = "Nixa, MO"
+		name = "Springfield, MO"
 		phone = "417.449.4150"
 		tel_tag = "+14174494150"
 		fax = "888.257.8339"
-		address = "2166 N Fox Hollow Dr. W Nixa, MO 65714"
+		address = "6511 W Independence Dr. Springfield, MO 65802"
 		week_hours = "Mon-Fri: 8a-4:30p"
 		weekend_hours = "Sat-Sun: Closed"
 		map = "https://goo.gl/maps/t2KboehqwpN2"
