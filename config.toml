@@ -89,7 +89,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		fax = "888.257.8339"
 		address = "6511 W Independence Dr. Springfield, MO 65802"
 		week_hours = "Mon-Fri: 8a-4:30p"
-		weekend_hours = "Sat-Sun: Closed"
+		weekend_hours = "Sat: 9a-1p"
 		map = "https://goo.gl/maps/49C1eBy9oa1QA91x7"
 		review = "https://search.google.com/local/writereview?placeid=ChIJ0yAJSZtlz4cR_7BZNcMuOb4"
 
