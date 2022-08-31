@@ -5,10 +5,6 @@
     <link>https://www.stonelandinc.com/inventory/dolomite/red/</link>
     <description>Recent content in Red Dolomite Slabs on Stoneland Granite &amp; Quartz | St. Louis, Iowa City &amp; Springfield</description>
     <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    
-	<atom:link href="https://www.stonelandinc.com/inventory/dolomite/red/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <language>en-us</language><atom:link href="https://www.stonelandinc.com/inventory/dolomite/red/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>

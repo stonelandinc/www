@@ -1,688 +1,356 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  
   <url>
     <loc>https://www.stonelandinc.com/blog/</loc>
     <lastmod>2020-03-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/covid19/</loc>
     <lastmod>2020-03-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/</loc>
     <lastmod>2020-03-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/4-home-improvement-projects-should-be-done-professionally/</loc>
     <lastmod>2019-05-14T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/staging-and-selling-your-home/</loc>
     <lastmod>2019-05-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/five-smart-decisions-when-remodeling-an-older-home/</loc>
     <lastmod>2019-02-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/measure-countertop-square-footage/</loc>
     <lastmod>2018-12-03T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/save-money-on-bathroom-remodel/</loc>
     <lastmod>2018-11-15T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/top-10-granite-concerns/</loc>
     <lastmod>2018-11-02T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/granite-stainless-steel-are-the-creme-de-la-creme-of-kitchen-trends/</loc>
     <lastmod>2018-10-29T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/granite-countertops-to-increase-resale-value-of-home-2018/</loc>
     <lastmod>2018-09-22T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/five-most-popular-white-granite-colors/</loc>
     <lastmod>2018-07-24T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/st-louis-mo/buy-granite-countertops/</loc>
     <lastmod>2018-07-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/resources/locations/</loc>
     <lastmod>2018-07-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/resources/</loc>
     <lastmod>2018-07-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/resources/locations/st-louis-mo/</loc>
     <lastmod>2018-07-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/most-popular-quartz-countertop-colors/</loc>
     <lastmod>2018-06-06T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/most-popular-granite-colors-2018/</loc>
     <lastmod>2018-01-31T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/blog/quartzvsgranite/</loc>
     <lastmod>2017-12-02T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/resources/locations/ofallon-mo/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/about/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/beige/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/granite/beige/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/marble/beige/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartz/beige/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/beige/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/cedar-rapids-ia/quartz-countertops/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/st-charles-mo/quartz-countertops-near-st-charles-mo/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/iowa-city-ia/quartz-countertops/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/black/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/granite/black/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/marble/black/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartz/black/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/black/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/blue/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/granite/blue/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/marble/blue/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartz/blue/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/blue/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/brown/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/granite/brown/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/marble/brown/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartz/brown/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/brown/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/resources/locations/cedar-rapids-ia/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/contact/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/-fciu2257404/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/caau2129357/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/caiu6877848/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/caru3664090/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/crxu3322251/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/dryu2122633/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/ipxu3974992/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu1223001/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu1686238/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu1820922/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu1997498/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu2399802/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu2686401/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu2777800/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu2878127/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu3085107/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu3120738/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu5248348/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu5371877/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu5824612/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu5857431/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/medu6449497/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/mscu6213078/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/mscu6511452/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/mscu6518605/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/mscu6694559/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/mscu6948904/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/mscu6970446/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/tclu3022790/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/tclu3031092/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/tclu7643162/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/temu2914037/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/tghu396962-7/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/barcodes/xinu1270300/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/-fciu2257404/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/caau2129357/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/caiu6877848/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/caru3664090/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/crxu3322251/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/dryu2122633/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/ipxu3974992/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu1223001/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu1686238/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu1820922/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu1997498/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu2399802/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu2686401/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu2777800/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu2878127/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu3085107/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu3120738/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu5248348/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu5371877/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu5824612/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu5857431/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/medu6449497/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/mscu6213078/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/mscu6511452/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/mscu6518605/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/mscu6694559/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/mscu6948904/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/mscu6970446/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/tclu3022790/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/tclu3031092/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/tclu7643162/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/temu2914037/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/tghu396962-7/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/xinu1270300/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/creditapp/new/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/cedar-rapids-ia/granite-countertops/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/springfield-mo/granite-showroom/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/granite/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/gray/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/granite/gray/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/marble/gray/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartz/gray/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/gray/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/green/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/granite/green/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/marble/green/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartz/green/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/green/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/guestbook/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/resources/locations/iowa-city-ia/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/marble/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/pink/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/granite/pink/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/marble/pink/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartz/pink/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/pink/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/resources/locations/st-charles-mo/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartz/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/print/inventory_in_transit/receivingworksheets/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/red/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/granite/red/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/marble/red/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartz/red/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/red/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/seeyousoon/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/resources/locations/springfield-mo/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/thanks/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/ofallon-mo/granite-countertops/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/springfield-mo/granite-distributor/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/visit/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/white/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/granite/white/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/marble/white/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartz/white/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/white/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/maryland-heights-mo/wholesale-granite-distributor/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/resources/locations/maryland-heights-mo/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/yellow/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/granite/yellow/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/marble/yellow/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartz/yellow/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/quartzite/yellow/</loc>
   </url>
-  
 </urlset>
