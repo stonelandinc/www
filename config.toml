@@ -18,6 +18,11 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
     category = "categories"
     tag = "tags"
 
+[sitemap]
+  changefreq = 'weekly'
+  filename = 'sitemap.xml'
+  priority = 0.5
+
 [params]
 
   sitedescription = "Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 3 other locations in Iowa City, IA, Springfield, MO. and Winchester, KY."
