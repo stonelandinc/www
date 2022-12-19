@@ -13,8 +13,10 @@ You'll need [hugo] to get this locally running. Clone the git repo.
 
 #### Deployment
 The site is deployed on netlify.com from the `public` folder.
-
+Updating to 20.04
 
 ### Make Changes
 The `layouts` folder is where you'd make changes to the HTML.
+
+
 
