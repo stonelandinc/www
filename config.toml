@@ -120,6 +120,17 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 		map = "https://goo.gl/maps/amhzrpjS8222"
 		review = "https://search.google.com/local/writereview?placeid=ChIJB5_Oa8KzQ4gRgr_gQj6zKsc"
 
+	[params.locations.nashvilletn]
+		name = "Nashville, TN"
+		phone = "615.473.1250"
+		tel_tag = "+16154731250"
+		fax = "888.257.8339"
+		address = "1634 J P Hennessy Dr, La Vergne, TN 37086"
+		week_hours = "Mon-Fri: 9a-5:00p"
+		weekend_hours = "Sat: 9a-1p"
+		map = "https://goo.gl/maps/3U3MuSe21U5ZPRZe7"
+		review = "https://g.page/r/CbaS499T5WnvEBM/review"
+
 [params.employees]
 	
 	[params.employees.lalitkar]
