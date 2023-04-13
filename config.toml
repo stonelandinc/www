@@ -70,7 +70,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
   	houzz = "https://www.houzz.com/pro/dhruv-kar/stoneland-inc"
 
 [params.copyright]
-	text = "© 2020 Stoneland Inc."
+	text = "© 2024 Stoneland Inc."
 
 [params.team]
 	url = "/img/team.jpg"
