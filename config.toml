@@ -1,5 +1,5 @@
 languageCode = "en-us"
-title = "Stoneland Granite & Quartz | St. Louis, Iowa City & Springfield"
+title = "Stoneland Granite & Quartz | Missouri, Kentucky, Tennessee"
 baseURL = "https://www.stonelandinc.com/"
 googleAnalytics = "UA-80606144-2"
 disableHugoGeneratorInject = "true"
@@ -25,7 +25,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 
 [params]
 
-  sitedescription = "Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 3 other locations in Iowa City, IA, Springfield, MO. and Winchester, KY."
+  sitedescription = "Stoneland is the premier distributor of granite, quartz, marble and quartzite based in St. Louis, with 3 other locations in Missouri, Kentucky and Tennessee."
   img = "img/social.jpg"
   resources = "resources/"
 
@@ -141,7 +141,7 @@ disableKinds = ["taxonomy", "taxonomyTerm"]
 
 	[params.employees.muthusundaram]
 		name = "Muthu Sundaram"
-		title = "Vice President"
+		title = "Executive Vice President"
 		linkedin = "https://www.linkedin.com/in/muthu-sundaram-88b30912b/"
 		order = 2
 
