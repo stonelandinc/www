@@ -209,6 +209,10 @@
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url><url>
+    <loc>https://www.stonelandinc.com/customerupdate/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
     <loc>https://www.stonelandinc.com/inventory/dolomite/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>

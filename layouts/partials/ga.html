@@ -1,5 +1,5 @@
 <!-- Google Analytics -->
-{{$gaid := .Site.GoogleAnalytics }}
+{{$gaid := site.Config.Services.GoogleAnalytics.ID }}
 <script>
 (function() {
   if (window.location.hostname === "localhost") {

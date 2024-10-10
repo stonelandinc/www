@@ -1,10 +1,14 @@
 languageCode = "en-us"
 title = "Stoneland Granite & Quartz | Missouri, Kentucky, Tennessee"
 baseURL = "https://www.stonelandinc.com/"
-googleAnalytics = "UA-80606144-2"
 disableHugoGeneratorInject = "true"
 
-disableKinds = ["taxonomy", "taxonomyTerm"] 
+disableKinds = ["taxonomy"] 
+
+
+[services]
+  [services.googleAnalytics]
+    ID = 'UA-80606144-2'
 
 [blackfriday]
   plainIDAnchors = true
