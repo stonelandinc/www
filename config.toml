@@ -73,9 +73,6 @@ disableKinds = ["taxonomy"]
   	youtube = "https://www.youtube.com/channel/UC296BXGZViG3sMJIz6XXogw"
   	houzz = "https://www.houzz.com/pro/dhruv-kar/stoneland-inc"
 
-[params.copyright]
-	text = "© 2024 Stoneland Inc."
-
 [params.team]
 	url = "/img/team.jpg"
 

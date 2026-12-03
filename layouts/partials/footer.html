@@ -12,7 +12,8 @@
       {{ end }}
     </ul>
     <div class="sl-footer__base">
-      <span>{{ .Site.Params.Copyright.Text }}</span>
+      <span>© <span id="sl-year">{{ now.Year }}</span> Stoneland Inc.</span>
+      <script>document.getElementById("sl-year").textContent = new Date().getFullYear();</script>
       <a href="mailto:welcome@stonelandinc.com">welcome@stonelandinc.com</a>
       <a href="{{ .Site.BaseURL }}{{ .Site.Params.Resources }}">Resources</a>
       <ul class="sl-social">
