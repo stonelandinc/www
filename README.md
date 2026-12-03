@@ -6,14 +6,12 @@ You'll need [hugo] to get this locally running. Clone the git repo.
 1. `brew install hugo`
 1. `hugo server` in the folder where `config.toml` sits to get a local server running on localhost:1313.
 
-### Ubuntu 
-
-1. `wget https://github.com/gohugoio/hugo/releases/download/v0.42.2/hugo_0.42.2_Linux-64bit.deb`
-1. `dpkg -i hugo_0.42.2_Linux-64bit.deb`
+### Linux
+Install a current Hugo release from https://github.com/gohugoio/hugo/releases (the site is built with 0.135.0).
 
 #### Deployment
-The site is deployed on netlify.com from the `public` folder.
-Updating to 20.04
+Netlify builds the site with `hugo` on every push to `master` (see `netlify.toml`, which also pins the Hugo version).
+The `public` folder is build output and is not committed.
 
 ### Make Changes
 The `layouts` folder is where you'd make changes to the HTML.

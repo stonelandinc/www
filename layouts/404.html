@@ -1,40 +1,24 @@
 <!doctype html>
 <html lang="en-US">
-
-  <head>
-    {{ partial "head.html" . }}
-  </head>
-
-  <body>
-    <style>
-      body {
-        background-image: url("/img/404.jpg");
-      }
-  </style>
-    {{ partial "gtm_body.html" . }}
-    {{ partial "navbar.html" . }}
-
-    <div class="bumpdowncenter">
-      <h1>{{ .Title }}</h1>
+<head>
+  {{ partial "head.html" . }}
+  {{ partial "fbpixel.html" . }}
+</head>
+<body>
+  {{ partial "gtm_body.html" . }}
+  <header>{{ partial "navbar.html" . }}</header>
+  <main class="sl-wrap">
+    <div class="sl-pagehead">
+      <h1>That page is not here</h1>
+      <p>The link may be old, or the slab may have sold. These will get you back on track.</p>
     </div>
-
-    <div id="content">
-      <div class="container text-center">
-        <br>
-        <br>
-        <a href="/inventory/" class="btn btn-lg btn-primary"><b>Browse Our Catalog</b></a>          
-        <br>
-        <br>
-        <br>
-        <a href="/blog/" class="btn btn-lg btn-primary"><b>Read Our Blog</b></a>
-        <br>
-        <br>
-        <br>
-        <a href="/contact/" class="btn btn-lg btn-primary"><b>Contact Us</b></a>
-
-      </div>
+    <div class="sl-hero__actions">
+      <a class="sl-btn" href="{{ .Site.Params.Links.Inventory.Link }}">See live inventory</a>
+      <a class="sl-btn sl-btn--ghost" href="/visit/">Book a showroom visit</a>
+      <a class="sl-btn sl-btn--ghost" href="/contact/">Contact us</a>
     </div>
-   
-      {{ partial "scripts.html" . }}
+  </main>
+  {{ partial "footer.html" . }}
+  {{ partial "scripts.html" . }}
 </body>
 </html>

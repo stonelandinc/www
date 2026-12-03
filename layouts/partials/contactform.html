@@ -1,102 +1,36 @@
-<div class="col-lg-6">
-  <div class="card" style="min-height: 835px; margin-bottom: 10px;">
-    <div class="card-body">
-      <div class="card-header" style="margin-bottom: 50px;"><div class="card-title"><h3>Send Us a Note</h3></div></div>
-   
+<form class="sl-form" method="POST" action="https://formspree.io/welcome@stonelandinc.com">
+  <input type="hidden" name="_subject" value="New submission!" />
+  <input type="hidden" name="_next" value="{{ .Site.BaseURL }}thanks/" />
+  <input type="hidden" name="_format" value="plain" />
+  <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
 
-    <form method="POST" action="https://formspree.io/welcome@stonelandinc.com">
-
-      <input type="hidden" name="_subject" value="New submission!" />
-      <input type="hidden" name="_next" value="{{ .Site.BaseURL }}thanks/" />
-      <input type="hidden" name="_format" value="plain" />
-      <input type="text" name="_gotcha" style="display:none" />
-
-    <div class="row justify-content-center">
-      <span class="text-left">I am a:&nbsp&nbsp&nbsp&nbsp</span>
-      
-      <div class="radio-inline"><label><input type="radio" name="I am a" value="Homeowner" checked="checked">&nbspHomeowner&nbsp&nbsp&nbsp&nbsp</label></div>
-      
-      <div class="radio-inline"><label><input type="radio" name="I am a" value="Fabricator">&nbspFabricator&nbsp&nbsp&nbsp&nbsp</label></div>
-      
-      <div class="radio-inline"><label><input type="radio" name="I am a" value="Supplier">&nbspSupplier&nbsp&nbsp&nbsp&nbsp</label></div>
-      
-      <div class="radio-inline"><label><input type="radio" name="I am a" value="Other">&nbspOther</label></div>
+  <fieldset>
+    <legend>I am a</legend>
+    <div class="sl-choices">
+      <label><input type="radio" name="I am a" value="Homeowner" checked> Homeowner</label>
+      <label><input type="radio" name="I am a" value="Fabricator"> Fabricator</label>
+      <label><input type="radio" name="I am a" value="Supplier"> Supplier</label>
+      <label><input type="radio" name="I am a" value="Other"> Other</label>
     </div>
-      
-    <div class="row justify-content-center">
-      <div class="form-group col-sm-offset-1 col-sm-5">
-        <label for="fname"></label>
-        <input type="text" class="form-control" id="fname" name="first_name" required="required" placeholder="First Name*">
-      </div>
+  </fieldset>
 
-      <div class="form-group col-sm-5">
-        <label for="lname"></label>
-        <input type="text" class="form-control" id="lname" name="last_name" required="required" placeholder="Last Name*">
-      </div>
-    </div>
-
-      
-    <div class="row justify-content-center">
-      <div class="form-group col-sm-offset-1 col-sm-10">
-        <label for="email"></label>
-        <input type="email" class="form-control" id="email" name="email" required="required" placeholder="Email*">
-      </div>
-    </div>
-    
-    
-    <div class="row justify-content-center">
-      <div class="form-group col-sm-offset-1 col-sm-10">
-        <label for="name"></label>
-        <textarea name="message" id="message" class="form-control" rows="5" required="required"
-        placeholder="Message*"></textarea>
-      </div>
-    </div>
-    
-    <br>
-
-    <div class="row justify-content-center" style="padding-top: 15px;">
-      <span class="text-left">Send to:&nbsp&nbsp&nbsp</span>
-      
-
-      <fieldset class="form-group">
-        <div class="row">
-          <div class="col-sm-12 text-left">
-
-            <div class="form-check">
-            <label class="form-check-label">
-              <input class="form-check-input" type="radio" name="sendto" checked="checked" value="St. Louis, MO">
-              &nbspSt. Louis, MO&nbsp&nbsp&nbsp&nbsp</label>
-            </div>
-
-            <div class="form-check">
-              <label class="form-check-label">
-              <input class="form-check-input" type="radio" name="sendto" value="Springfield, MO">&nbspSpringfield, MO &nbsp&nbsp&nbsp&nbsp</label>
-            </div>
-
-            <div class="form-check">
-            <label class="form-check-label">
-            <input class="form-check-input" type="radio" name="sendto" value="Winchester, KY">&nbspWinchester, KY</label>
-            </div>
-
-
-            <div class="form-check">
-            <label class="form-check-label">
-            <input class="form-check-input" type="radio" name="sendto" value="Winchester, KY">&nbspNashville, TN</label>
-            </div>
-      </div>
-    </div>
-    </fieldset>
+  <div class="sl-pair">
+    <div class="sl-field"><label for="fname">First name</label><input type="text" id="fname" name="first_name" required autocomplete="given-name"></div>
+    <div class="sl-field"><label for="lname">Last name</label><input type="text" id="lname" name="last_name" required autocomplete="family-name"></div>
   </div>
-    
+  <div class="sl-field"><label for="email">Email</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+  <div class="sl-field"><label for="message">Message</label><textarea name="message" id="message" rows="6" required></textarea></div>
 
-  <br>
-
-    <div class="row justify-content-center" style="padding-top: 30px;">
-      <button type="submit" class="btn-lg btn-primary">Submit</button>
+  <fieldset>
+    <legend>Send to</legend>
+    <div class="sl-choices">
+      {{ range $i, $key := slice "stlouismo" "springfieldmo" "winchesterky" "nashvilletn" }}
+      {{ with index $.Site.Params.locations $key }}
+      <label><input type="radio" name="sendto" value="{{ .name }}"{{ if eq $i 0 }} checked{{ end }}> {{ .name }}</label>
+      {{ end }}
+      {{ end }}
     </div>
-  
-  </form>
+  </fieldset>
 
-  </div>
-  </div>
-</div>
+  <button type="submit" class="sl-btn">Send message</button>
+</form>

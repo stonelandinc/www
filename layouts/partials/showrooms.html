@@ -1,0 +1,23 @@
+{{ $site := .site }}{{ $mode := .mode }}
+{{ $cal := dict "stlouismo" "stl" "springfieldmo" "sgf" "winchesterky" "win" "nashvilletn" "bna" }}
+<ul class="sl-ledger">
+  {{ range $key := slice "stlouismo" "springfieldmo" "winchesterky" "nashvilletn" }}
+  {{ with index $site.Params.locations $key }}
+  <li class="sl-ledger__row">
+    <h3>{{ .name }}</h3>
+    <p><a href="{{ .map }}" target="_blank" rel="noopener">{{ .address }}</a></p>
+    <p class="sl-ledger__hours">{{ .week_hours }}<br>{{ .weekend_hours }}</p>
+    <p class="sl-ledger__phone"><a href="tel:{{ .tel_tag }}">{{ .phone }}</a></p>
+    <p class="sl-ledger__act">
+      {{ if eq $mode "book" }}
+      {{ $url := printf "https://calendly.com/stoneland-%s/visit" (index $cal $key) }}
+      <a class="sl-btn" href="{{ $url }}" data-calendly="{{ $url }}">Book a visit</a>
+      {{ else }}
+      <a href="/visit/">Book a visit</a>
+      <a class="sl-ledger__review" href="{{ .review }}" target="_blank" rel="noopener">Leave a review</a>
+      {{ end }}
+    </p>
+  </li>
+  {{ end }}
+  {{ end }}
+</ul>

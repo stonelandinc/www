@@ -1,0 +1,14 @@
+# Netlify builds the site from source; public/ is no longer committed.
+[build]
+  command = "hugo"
+  publish = "public"
+
+[build.environment]
+  HUGO_VERSION = "0.135.0"
+
+# Previews must use their own URL, or they load CSS from the live site.
+[context.deploy-preview]
+  command = "hugo -b $DEPLOY_PRIME_URL"
+
+[context.branch-deploy]
+  command = "hugo -b $DEPLOY_PRIME_URL"

@@ -1,50 +1,30 @@
 <!doctype html>
 <html lang="en-US">
-
-  <head>
-    {{ partial "head.html" . }}
-    {{ partial "fbpixel.html" . }}
-    <script src="https://maps.googleapis.com/maps/api/js?libraries=places&key=GOOGLE_MAPS_API_KEY"></script>
-    <script type="text/javascript" src="{{ .Site.BaseURL }}js/jquery.smartwizard.min.js"></script>
-    <script type="text/javascript" src="{{ .Site.BaseURL }}js/moment.min.js"></script>
-    <script type="text/javascript" src="{{ .Site.BaseURL }}js/flatpicker.min.js"></script>
-
-  </head>
-  
-  <body>
-  	{{ partial "gtm_body.html" . }}
-
-    <header>
-    
-    {{ partial "navbar.html" . }}
-    </header>
-    
-    <div class="bumpdowncenter">
+<head>
+  {{ partial "head.html" . }}
+  {{ partial "fbpixel.html" . }}
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript"></script>
+</head>
+<body>
+  {{ partial "gtm_body.html" . }}
+  <header>{{ partial "navbar.html" . }}</header>
+  <main class="sl-wrap">
+    <div class="sl-pagehead">
       <h1>{{ .Title }}</h1>
+      <p>Pick a showroom to book a time. Bring your cabinet and paint samples, and we will pull the slabs you want to see.</p>
     </div>
-
-    <div class="container">
-    
-  
-
-    <div class="bumpdowncenter">
-      </div>
-      <div id="content">
-        <div class="container text-center">
-          <div class="row">
-            <div class="col">
-              <h3> Create an Appointment</h3>
-            </div>
-          </div>
-          
-          {{ partial "calendly.html" .}}
-      </div>
-    </div>
-  </div>
-
-    {{ partial "footer.html" . }}
-    {{ partial "scripts.html" . }}
-
-
-  </body>
+    {{ partial "showrooms.html" (dict "site" .Site "mode" "book") }}
+  </main>
+  <script>
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('[data-calendly]');
+      if (!a || !window.Calendly) return;   // no Calendly: the link still opens the booking page
+      e.preventDefault();
+      Calendly.initPopupWidget({ url: a.getAttribute('data-calendly') });
+    });
+  </script>
+  {{ partial "footer.html" . }}
+  {{ partial "scripts.html" . }}
+</body>
 </html>

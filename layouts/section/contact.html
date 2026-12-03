@@ -1,36 +1,23 @@
 <!doctype html>
 <html lang="en-US">
-
 <head>
   {{ partial "head.html" . }}
   {{ partial "fbpixel.html" . }}
   {{ partial "organization_sd.html" . }}
 </head>
-
-  <body>
-    {{ partial "gtm_body.html" . }}
- 
-    <header>
-   
-    {{ partial "navbar.html" . }}
-    </header>
-
-    <div class="bumpdowncenter">
-      <h1>{{ .Title }}</h1>
-    </div>
-
-    <div id="content">
-      <div class="container text-center">
-        <div class="row is-flex">
-
-        {{ partial "contactform.html" . }}
-        {{ partial "locations_full.html" . }}
+<body>
+  {{ partial "gtm_body.html" . }}
+  <header>{{ partial "navbar.html" . }}</header>
+  <main class="sl-wrap">
+    <div class="sl-pagehead"><h1>{{ .Title }}</h1></div>
+    <div class="sl-split">
+      {{ partial "contactform.html" . }}
+      <div class="sl-stack">
+        {{ partial "showrooms.html" (dict "site" .Site "mode" "link") }}
       </div>
-      </div>
-
     </div>
-      {{ partial "footer.html" . }}
-   
-      {{ partial "scripts.html" . }}
+  </main>
+  {{ partial "footer.html" . }}
+  {{ partial "scripts.html" . }}
 </body>
 </html>

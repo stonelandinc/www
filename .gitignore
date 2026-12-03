@@ -5,3 +5,5 @@ Icon*
 *.log
 __pycache__
 .vscode/
+public/
+.hugo_build.lock

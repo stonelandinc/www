@@ -1,34 +1,29 @@
-<footer class="footer" style="margin-top: 50px;">
- 
- <div class="container">
-
-   	<!--div class="col-lg-4 col-sm-12 text-center"-->
-    <div class="row" style="text-align: center;">
-     
-	     
-      <div class="col-sm" style="text-align:center;">
-        <ul class="list-inline">
-          <li class="list-inline-item"><a href= "{{ .Site.Params.Social.Facebook }}" target="_blank"><i class="fa fa-facebook sl-blue" aria-hidden="true"></i></a></li>
-          <li class="list-inline-item"><a href="{{ .Site.Params.Social.Twitter }}" target="_blank"><i class="fa fa-twitter sl-blue" aria-hidden="true"></i></a></li>
-          <li class="list-inline-item"><a href="{{ .Site.Params.Social.Pinterest }}" target="_blank"><i class="fa fa-pinterest sl-blue" aria-hidden="true"></i></a></li>
-          <li class="list-inline-item"><a href="{{ .Site.Params.Social.Instagram }}" target="_blank"><i class="fa fa-instagram sl-blue" aria-hidden="true"></i></a></li>
-          <li class="list-inline-item"><a href="{{ .Site.Params.Social.Linkedin }}" target="_blank"><i class="fa fa-linkedin sl-blue" aria-hidden="true"></i></a></li>
-          <li class="list-inline-item"><a href="{{ .Site.Params.Social.Youtube }}" target="_blank"><i class="fa fa-youtube sl-blue" aria-hidden="true"></i></a></li>
-          <li class="list-inline-item"><a href="{{ .Site.Params.Social.Houzz }}" target="_blank"><i class="fa fa-houzz sl-blue" aria-hidden="true"></i></a></li>
-        </ul>
-      </div>
+<footer class="sl-footer">
+  <div class="sl-wrap">
+    <ul class="sl-footer__grid">
+      {{ range $key := slice "stlouismo" "springfieldmo" "winchesterky" "nashvilletn" }}
+      {{ with index $.Site.Params.locations $key }}
+      <li>
+        <strong>{{ .name }}</strong>
+        <a href="tel:{{ .tel_tag }}">{{ .phone }}</a><br>
+        <a href="{{ .map }}" target="_blank" rel="noopener">Directions</a>
+      </li>
+      {{ end }}
+      {{ end }}
+    </ul>
+    <div class="sl-footer__base">
+      <span>{{ .Site.Params.Copyright.Text }}</span>
+      <a href="mailto:welcome@stonelandinc.com">welcome@stonelandinc.com</a>
+      <a href="{{ .Site.BaseURL }}{{ .Site.Params.Resources }}">Resources</a>
+      <ul class="sl-social">
+        <li><a href="{{ .Site.Params.Social.Facebook }}" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+        <li><a href="{{ .Site.Params.Social.Instagram }}" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+        <li><a href="{{ .Site.Params.Social.Pinterest }}" target="_blank" rel="noopener" aria-label="Pinterest"><i class="fa fa-pinterest" aria-hidden="true"></i></a></li>
+        <li><a href="{{ .Site.Params.Social.Linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+        <li><a href="{{ .Site.Params.Social.Youtube }}" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa fa-youtube" aria-hidden="true"></i></a></li>
+        <li><a href="{{ .Site.Params.Social.Houzz }}" target="_blank" rel="noopener" aria-label="Houzz"><i class="fa fa-houzz" aria-hidden="true"></i></a></li>
+        <li><a href="{{ .Site.Params.Social.Twitter }}" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+      </ul>
     </div>
-
-    <div class="row text-center">
-    {{ partial "locations.html" . }}
-    </div>
-
-    <div class="row" style="text-align: center;">
-      <div class="col-sm"><small class="text-muted">{{ .Site.Params.Copyright.Text }}</small></div>
-      <div class="col-sm"><small class="text-muted"><a href="mailto:welcome@stonelandinc.com">welcome@stonelandinc.com</a></small></div>
-      <div class="col-sm"><a href="{{ .Site.BaseURL }}{{ .Site.Params.Resources }}"><small class="text-muted">Resources</small></a></div>
-    </div>
-
   </div>
-
 </footer>

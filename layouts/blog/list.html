@@ -1,49 +1,29 @@
 <!doctype html>
 <html lang="en-US">
-
 <head>
   {{ partial "head.html" . }}
   {{ partial "fbpixel.html" . }}
 </head>
-
 <body>
   {{ partial "gtm_body.html" . }}
-   
-  {{ partial "navbar.html" . }}
-
-   <div class="bumpdowncenter">
-      <h1>{{ .Title }}</h1>
-    </div>
-
-  <div class="container">    
-    <div class="row">
-      <!--SHOWCASE LATEST 5 POSTS ONLY-->
+  <header>{{ partial "navbar.html" . }}</header>
+  <main class="sl-wrap">
+    <div class="sl-pagehead"><h1>{{ .Title }}</h1></div>
+    <ul class="sl-posts">
       {{ range .Paginator.Pages }}
-     
-      <div class="card" style="margin-bottom: 20px;">
-        <div class="card-body">
-    
-          <div class="row">
-            <div class="col-5">
-              <a href="{{ .Permalink }}">
-                <img style="border-radius:5px;" class="img-fluid" src="{{ .Site.BaseURL }}{{ .Params.Img }}"/>
-              </a>
-            </div>         
-          
-            <div class="col-7"><a href="{{ .Permalink }}"><h3>{{ .Title }}</h3></a>{{ .Summary }}</div>          
-          </div>
-         
-      </div>
-    </div>
- {{ end }}
- 
-  </div>
-  <div class="row justify-content-center">
+      <li class="sl-post">
+        <a href="{{ .Permalink }}" tabindex="-1" aria-hidden="true"><img src="{{ .Site.BaseURL }}{{ .Params.Img }}" alt="" loading="lazy"></a>
+        <div>
+          <h2><a href="{{ .Permalink }}">{{ .Title }}</a></h2>
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+          <div class="sl-post__sum">{{ .Summary }}</div>
+        </div>
+      </li>
+      {{ end }}
+    </ul>
     {{ partial "pagination.html" . }}
- </div>
+  </main>
   {{ partial "footer.html" . }}
   {{ partial "scripts.html" . }}
-  
 </body>
-
 </html>

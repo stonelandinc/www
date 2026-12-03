@@ -1,57 +1,28 @@
 <!doctype html>
 <html lang="en-US">
-
 <head>
   {{ partial "head.html" . }}
   {{ partial "fbpixel.html" . }}
   {{ partial "article_sd.html" . }}
 </head>
-
-
 <body>
   {{ partial "gtm_body.html" . }}
-  
-  {{ partial "navbar.html" . }}
-
-  <div class="container">
-  <div class="row">
-  <div class="col-lg-2 col-md-1"></div>
-  <div class="col-lg-8 col-md-10 col-sm-12">
-    <div class="text-center"><h1>{{ .Title }}</h1>
-      <div class="text-center"><h6><i>by {{ .Params.Author }}</i></h6></div>
-      <div style="margin-bottom: 10px;"><small class="text-muted">{{ dateFormat "Jan 02, 2006" .Date }}</small></div>
-
-      </br>
-    </div>
-
-    <div style="margin-bottom: 50px;">
-      <div class="text-center" style="margin-bottom: 30px;"><div class="sharethis-inline-share-buttons"></div></div>
-      
+  <header>{{ partial "navbar.html" . }}</header>
+  <main class="sl-wrap">
+    <article class="sl-article">
+      <div class="sl-pagehead" style="padding-bottom:24px">
+        <h1 style="max-width:none">{{ .Title }}</h1>
+        <p class="sl-meta">{{ with .Params.Author }}By {{ . }}, {{ end }}{{ .Date.Format "January 2, 2006" }}</p>
+      </div>
+      <div style="margin-bottom:28px"><div class="sharethis-inline-share-buttons"></div></div>
       {{ if eq .Params.Showimage "true" }}
-        <img class="img img-fluid center-block" style="border-radius:5px; width: 700px;" src="{{ .Site.BaseURL }}{{ .Params.Img }}" />
-      {{ else }}
-        
+      <figure class="sl-figure" style="margin-bottom:32px"><img src="{{ .Site.BaseURL }}{{ .Params.Img }}" alt=""></figure>
       {{ end }}
-    </div>
-        
-        
-        
-    <p>{{ .Content }}</p>
-
-    <br>
-        
-  </div>
-
-  </div>
-</div>
-
-
-{{ partial "sharethis.html" . }}
-{{ partial "footer.html" . }}
-{{ partial "scripts.html" . }} 
-
-
-
+      <div class="sl-prose">{{ .Content }}</div>
+    </article>
+  </main>
+  {{ partial "sharethis.html" . }}
+  {{ partial "footer.html" . }}
+  {{ partial "scripts.html" . }}
 </body>
-
 </html>

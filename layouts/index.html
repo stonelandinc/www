@@ -1,30 +1,74 @@
 <!doctype html>
 <html lang="en-US">
-
-
 <head>
   {{ partial "head.html" . }}
   {{ partial "fbpixel.html" . }}
   {{ partial "organization_sd.html" . }}
 </head>
-
 <body>
-	{{ partial "gtm_body.html" . }}
-  
+  {{ partial "gtm_body.html" . }}
+  <header>{{ partial "navbar.html" . }}</header>
+  <main>
+    <section class="sl-hero">
+      <div class="sl-hero__text">
+        <h1>Granite, quartz, marble and quartzite, by the slab.</h1>
+        <p class="sl-hero__lede">Stoneland has supplied natural stone to the countertop industry since 1999. See what is in stock today, or walk the slabs at one of our four showrooms.</p>
+        <div class="sl-hero__actions">
+          <a class="sl-btn" href="{{ .Site.Params.Links.Inventory.Link }}">See live inventory</a>
+          <a class="sl-btn sl-btn--ghost" href="/visit/">Book a showroom visit</a>
+        </div>
+      </div>
+      <div class="sl-hero__photo">
+        <img src="{{ .Site.BaseURL }}img/carousel/1.jpg" alt="Kitchen island with a pale granite countertop on walnut cabinets">
+      </div>
+    </section>
 
-<header>
-  
-  {{ partial "navbar.html" . }}
-</header>
+    <section class="sl-section">
+      <div class="sl-wrap">
+        <div class="sl-section__head">
+          <h2>Four materials, one yard</h2>
+          <a href="{{ .Site.Params.Links.Inventory.Link }}">Browse every slab in stock</a>
+        </div>
+        <ul class="sl-rack">
+          <li class="sl-slab sl-slab--granite">
+            <h3>Granite</h3>
+            <p>One of the hardest natural stones on earth. It resists heat and stains, lasts for decades, and works indoors and out. It remains the most popular choice for kitchen countertops.</p>
+          </li>
+          <li class="sl-slab sl-slab--quartzite">
+            <h3>Quartzite</h3>
+            <p>A natural stone that stands up to weather and extremes of temperature, so it suits outdoor use. It needs sealing to protect it from moisture, etching and staining.</p>
+          </li>
+          <li class="sl-slab sl-slab--marble">
+            <h3>Marble</h3>
+            <p>Softer than granite, and chosen for its veining and colour. A good fit for wall coverings, tabletops, floors, vanity tops, showers, tub decks and window sills.</p>
+          </li>
+          <li class="sl-slab sl-slab--quartz">
+            <h3>Quartz</h3>
+            <p>An engineered material: natural quartz fused with resins, polymers and pigments into an extremely hard, non-porous surface that never needs sealing.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
 
+    <section class="sl-section sl-band">
+      <div class="sl-wrap sl-band__grid">
+        <img src="{{ .Site.BaseURL }}img/jumbotron2_small.jpg" alt="Stone blocks being cut at a quarry" loading="lazy">
+        <div>
+          <h2>Bought at the source, bundle by bundle</h2>
+          <p>We source most of our stone directly from quarry-owned factories, and buy in bulk from the same quarries and the same bundles. That keeps colour and pattern consistent from one slab to the next.</p>
+          <a href="/about/">About Stoneland</a>
+        </div>
+      </div>
+    </section>
 
-	{{ partial "carousel.html" . }}
-
-
-
+    <section class="sl-section" style="padding-bottom:0">
+      <div class="sl-wrap">
+        <div class="sl-section__head"><h2>Showrooms</h2></div>
+        {{ partial "showrooms.html" (dict "site" .Site "mode" "link") }}
+      </div>
+    </section>
+  </main>
   {{ partial "footer.html" . }}
   {{ partial "scripts.html" . }}
-  
 </body>
-
 </html>
