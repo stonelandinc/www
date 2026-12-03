@@ -7,12 +7,13 @@
 <body>
   {{ partial "gtm_body.html" . }}
   <header>{{ partial "navbar.html" . }}</header>
-  <main class="sl-wrap">
+  <main class="sl-wrap"><div class="sl-narrow">
     <div class="sl-pagehead"><h1>{{ .Title }}</h1></div>
     <figure class="sl-figure"><img src="{{ .Site.Params.Team.Url }}" alt="The Stoneland team"></figure>
     <div class="sl-prose">{{ .Content }}</div>
     <h2 style="margin:clamp(40px,6vw,72px) 0 20px">Team</h2>
     <ul class="sl-people">{{ partial "employees.html" . }}</ul>
+  </div>
   </main>
   {{ partial "footer.html" . }}
   {{ partial "scripts.html" . }}
